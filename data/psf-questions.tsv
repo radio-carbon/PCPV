@@ -1,0 +1,2730 @@
+# PSF question bank — hand-written sentences. Format: <ID> TAB <sentence with [answer]> [TAB <cue>]
+# [a|b] = both accepted; [a~b] = b is left unscored; [Ø] = no preposition. See src/core/import/bank.ts.
+# ---- Adjective + preposition
+B0030	Parents are naturally concerned [about|for] the safety of their children on busy roads.
+B0034	The police found that the robbery was closely connected [with|to] an earlier theft in the same street.
+B0040	The new hospital wing is dedicated [to] the treatment of children.
+B0041	Soil that is deficient [in] nitrogen rarely yields a good crop.
+B0084	The crowd grew impatient [for] the result of the match.
+B0115	This style of weaving is peculiar [to] a few villages in Assam.
+B0126	The doctor explained that her headaches were related [to] lack of sleep.
+B0131	The new variety of wheat is highly resistant [to] drought.
+B0133	In our school the prefects are directly responsible [to] the headmistress.
+B0147	The teacher's remarks were specific [to] the last chapter of the book.
+B0149	All visitors to the island are subject [to] a health inspection on arrival.
+B0157	The players looked tired [from] three hours of practice in the sun.
+B0169	Kerala's backwaters are abundant [in] fish and birdlife.
+B0170	Is the revised timetable acceptable [to] all the teachers?
+B0171	A treasurer is accountable [to] the members of the club for every rupee spent.
+B0172	A good surveyor must be accurate [in] his measurements.
+B0173	After a year in the town I became well acquainted [with] its narrow lanes.
+B0174	The old tailor was adept [at|in] mending torn clothes.
+B0175	One small lamp was hardly adequate [for|to] such a large hall.
+B0176	Their farm lies adjacent [to] the railway line.
+B0177	The old nurse was affectionate [towards|toward|to] every child in the ward.
+B0178	Her feeling for the stray dog was something akin [to] pity.
+B0179	The villagers were alarmed [at|by] the sudden rise of the river.
+B0180	Such luxury was alien [to] the simple life of the monks.
+B0181	A good captain is always alive [to] the mood of his team.
+B0182	In spring the garden is alive [with] bees and butterflies.
+B0183	Many children are allergic [to] peanuts.
+B0184	The committee proved amenable [to] our suggestion.
+B0185	Everyone was amused [at|by] the puppy's attempts to climb the stairs.
+B0186	The farmers are apprehensive [of|about] another year without rain.
+B0187	Choose a gift appropriate [for|to] the occasion.
+B0188	My uncle is not averse [to] a cup of tea after dinner.
+B0189	Few people were awake [to] the importance of the discovery at the time.
+B0190	Regular exercise is beneficial [to] both mind and body.
+B0192	His early years in business were beset [with|by] money troubles.
+B0193	The valley is blessed [with] fertile soil and a mild climate.
+B0194	Love made her blind [to] the truth about him.
+B0195	The old soldier has been deaf [in] one ear since the war.
+B0197	We boarded a train bound [for] Chennai.
+B0198	A doctor is bound [by] an oath to help the sick.
+B0199	The clerks were busy [with] the accounts when I called.
+B0200	Investors are cautious [about|of] putting money into new companies.
+B0201	My sister is clever [at] making toys out of waste paper.
+B0202	In size, the new stadium is comparable [to|with] the one in Kolkata.
+B0204	He found the quiet of the countryside congenial [to] his temperament.
+B0205	The witness's account was consistent [with] the facts already known.
+B0206	At the wedding, the bride's brother was conspicuous [by] his absence.
+B0207	The poet Kalidasa was probably contemporary [with] the Gupta kings.
+B0208	Are you contented [with] your present salary?
+B0209	Contrary [to] what the doctors feared, she recovered quickly.
+B0210	Is it convenient [for|to] your father to see me on Monday?
+B0211	A lawyer must be conversant [with] the latest changes in the law.
+B0212	Two officials were convicted [of] taking bribes.
+B0213	The jury was not convinced [of] the truth of his story.
+B0214	The shopkeeper was courteous [to|towards] every customer.
+B0216	The stepmother in the story was cruel [to] the orphan girl.
+B0217	The king remained deaf [to] the cries of his people.
+B0218	This old watch is very dear [to] me because it was my grandfather's.
+B0220	The firm is desirous [of] expanding its business abroad.
+B0221	These crates of mangoes are destined [for] the export market.
+B0222	The desert is almost destitute [of] vegetation.
+B0223	Lack of sleep is detrimental [to] a student's performance.
+B0224	The landscape was devoid [of] any sign of life.
+B0225	Being new to the school, she felt diffident [about] asking questions.
+B0226	The public was disgusted [with|at|by] the waste of money.
+B0227	Why are you dissatisfied [with] your marks?
+B0228	The question of cost is quite distinct [from] the question of safety.
+B0230	The city was once eminent [for] its scholars and libraries.
+B0231	Her life seemed empty [of] purpose after the children left home.
+B0232	The tourists were enamoured [of|with] the beauty of the lake.
+B0233	The region is richly endowed [with] forests and rivers.
+B0234	After ten years of service, a worker is entitled [to] a pension.
+B0235	The hotel charges two thousand rupees a night, exclusive [of] meals.
+B0236	As a boy he was fascinated [by|with] the stars.
+B0237	One careless stroke proved fatal [to] the batsman's hopes of a century.
+B0239	Flushed [with] victory, the army marched on the capital.
+B0240	The idea of telling a lie was foreign [to] her.
+B0241	We were fortunate [in] our choice of guide.
+B0242	Any attempt to cross the river at night is fraught [with] risk.
+B0243	The young violinist is gifted [with] a perfect ear for music.
+B0245	The emperor was greedy [for] more land.
+B0246	The whole nation was grieved [at|by] the loss of its beloved leader.
+B0247	These rough roads are hard [on] the tyres.
+B0248	Speak a little louder, please; the old lady is hard [of] hearing.
+B0249	The scientist was honoured [with] a gold medal by the university.
+B0250	After the long silence, the public was hungry [for] news.
+B0251	Half the class is ill [with] influenza this week.
+B0253	This raincoat is impervious [to] water.
+B0254	I am inclined [to|towards] the view that he is innocent.
+B0255	We are deeply indebted [to] our teachers.
+B0257	A good dictionary is indispensable [to|for] a student of languages.
+B0258	Several passengers were found to be infected [with] the virus.
+B0259	The kitchen was infested [with] cockroaches.
+B0260	A love of freedom is inherent [in] human nature.
+B0261	Too much sugar is injurious [to] the teeth.
+B0262	The cat sat intent [on|upon] the bird in the tree.
+B0263	The two families have been intimate [with] each other for generations.
+B0264	The new manager is intolerant [of] any delay.
+B0265	Only close relatives were invited [to] the ceremony.
+B0266	She was irritated [by|with|at] her brother's constant teasing.
+B0267	Though older, he is junior [to] her in the office.
+B0268	The officer who gave the order was senior [to] everyone else present.
+B0269	The discovery of fire was anterior [to] the invention of the wheel.
+B0270	The host was lavish [with|in] his hospitality.
+B0271	Low-lying areas are liable [to] floods during the monsoon.
+B0272	Parents are liable [for] the debts of their minor children in some countries.
+B0273	The offer is limited [to] the first hundred customers.
+B0274	He sat by the window, lost [in] a book.
+B0275	Her bangles are made [of] pure gold.
+B0276	Butter and cheese are made [from] milk.
+B0277	The statue was made [by] a sculptor from Jaipur.
+B0278	Mindful [of] the danger, the climbers roped themselves together.
+B0279	A watchman who is negligent [of|in] his work puts everyone at risk.
+B0281	Darjeeling is noted [for] its tea.
+B0282	A soldier must be obedient [to] his commanding officer.
+B0283	We are greatly obliged [to] the librarian for finding the book.
+B0284	Absorbed in the game, the boys were oblivious [of|to] the gathering storm.
+B0288	Overcome [with|by] emotion, the winner could hardly speak.
+B0289	The truth was painful [to] the whole family.
+B0291	My father is particular [about] punctuality.
+B0292	The witness was positive [about|of] the colour of the car.
+B0293	The old sage was possessed [of] remarkable patience.
+B0294	A judge must not be prejudiced [against] either party.
+B0295	The minister was too preoccupied [with] the election to notice.
+B0296	How many members were present [at] the annual function?
+B0297	Tired drivers are prone [to] error.
+B0298	The new clerk is quick [at] learning the office routine.
+B0299	His ideas are remote [from] the realities of village life.
+B0300	The thief seemed repentant [of] his crime and begged for mercy.
+B0301	The museum is replete [with] relics of the Mughal age.
+B0302	The pupils were respectful [to|towards] the visiting inspector.
+B0303	The company has not been responsive [to] its customers' complaints.
+B0304	Speed on this bridge is restricted [to] thirty kilometres an hour.
+B0305	The peepal tree is sacred [to] Buddhists.
+B0306	Scientists remain sceptical [about|of] the claim.
+B0307	No computer is completely secure [against|from] hackers.
+B0308	Visitors were shocked [at|by] the condition of the hospital.
+B0309	He has never been shy [of] hard work.
+B0310	The minister remained silent [on|about] the question of prices.
+B0312	The old town of Varanasi is steeped [in] tradition.
+B0313	Will fifty rupees be sufficient [for] the bus fare?
+B0314	Sandy soil is suitable [for|to] growing groundnuts.
+B0315	The camel is well suited [to|for] life in the desert.
+B0316	Young plants are susceptible [to] frost.
+B0317	As a child I was terrified [of] the dark.
+B0318	The young recruits were thirsty [for] adventure.
+B0319	A teacher should be tolerant [of] honest mistakes.
+B0320	The film is remarkably true [to] the novel.
+B0321	Her mother felt uneasy [about] the long delay.
+B0322	The water in this well is unfit [for] drinking.
+B0323	The peacock in the fable was vain [of] his feathers.
+B0324	The retired judge is deeply versed [in] constitutional law.
+B0325	The umpire was vexed [at] the players' behaviour.
+B0326	The essay was void [of] any original thought.
+B0327	Coastal villages are vulnerable [to] cyclones.
+B0328	Many of the candidates were weak [in|at] grammar.
+B0329	The travellers grew weary [of] the endless desert.
+B0330	If you are hungry, you are welcome [to] whatever is in the kitchen.
+B0331	The reformer was zealous [for|in] the cause of education.
+B0333	The coach was annoyed [with] the players for arriving late.
+B0333	The coach was annoyed [at] the delay in starting the match.
+B0334	The tourists were amazed [at] the size of the banyan tree.
+B0336	The inspector was satisfied [with] the condition of the school.
+B0337	The whole staff is engaged [in] preparing for the annual day.
+B0338	The shelves were lined [with] old leather-bound books.
+B0339	The artist's name is known [to] every schoolchild in Bengal.
+B0340	The old fort is certainly [worth] a visit.
+B0340	Is this film [worth] seeing a second time?
+H0029	The dry climate is ideally suited [to|for] the growing of cotton.
+H0039	Tagore is widely regarded [as] one of India's greatest poets.
+# ---- Adverb + preposition
+K0592	Please send your certificates along [with] the application form.
+K0593	A copy of the report, together [with] a covering letter, was posted yesterday.
+K0595	I have no relatives in this city apart [from] an elderly aunt.
+K0599	The doctor advised him to stay away [from] fried food.
+K0603	The hotel stands close [to] the beach.
+K0610	The fare, inclusive [of] all taxes, comes to nine hundred rupees.
+K0611	In the photograph my mother is standing next [to] the bride.
+K0612	Three of the eggs fell out [of] the basket and broke.
+K0614	The match will be played regardless [of] the weather.
+K0615	The rules were changed subsequent [to] the accident.
+K0617	In the final, our boys came up [against] the defending champions.
+K0622	I prefer to walk rather [than] wait for a crowded bus.
+K0622	She chose to resign rather [than] accept an unfair transfer.
+K0623	The shop sells nothing other [than] books and stationery.
+K0625	The journey takes between two and three hours, depending [on|upon] the traffic.
+K0626	The rupee has fallen relative [to] the dollar.
+K0627	The enquiry was held pursuant [to] the rules of the service.
+K0628	The players did some stretching preparatory [to] the match.
+# ---- Pronoun / clause syntax
+P0002	The old lady lives [by] herself in that large house.
+P0004	The clerk [to] whom I handed the form has gone home.
+P0004	Is that the village [in] which your grandfather was born?
+P0005	This is the friend I was travelling [with] when the train broke down.
+P0005	Have you found the keys you were searching [for]?
+P0006	Which club does your brother play [for]?
+P0006	[From] whom did you borrow this dictionary?
+P0007	What do you need a hammer [for]?
+P0007	What is the weather [like] in Shimla in May?
+P0008	The matter will be looked [into] by a committee of teachers.
+P0008	Nobody likes being shouted [at] in front of others.
+P0009	The poor man has no house to live [in].
+P0009	The lonely child had no friends to play [with].
+P0010	Neither [of] us had seen the film before.
+P0010	Several [of] them have already left for the station.
+P0011	She invited twenty guests, most [of] whom arrived late.
+P0011	He wrote three novels, the last [of] which won a national award.
+P0012	Everything depends [on|upon] how much money we can collect.
+P0012	The brothers quarrelled [about|over] who should inherit the house.
+P0013	He was made captain in spite [of] the fact that he was the youngest player.
+P0013	The teacher drew our attention [to] the fact that the examination was only a week away.
+P0015	No one [but|except] her mother understood the child's fears.
+P0015	A girl [like] her deserves every encouragement.
+P0016	It was [on] a Sunday that the accident happened.
+P0016	It was [from] his grandmother that he learnt these old stories.
+P0017	The bus may be full, [in] which case we shall have to walk.
+P0017	She lived in Paris for ten years, [during] which time she wrote two books.
+P0018	The two brothers rarely speak [to] each other.
+P0018	After the match the players shook hands [with] one another.
+# ---- Complex prepositions
+I0026	[From] the farmer's point of view, a late monsoon is a disaster.
+I0026	From the point [of] view of safety, the old bridge should be closed.
+K0009	He built up his business [at] the expense of his health.
+K0009	The jokes were made at the expense [of] the new boy.
+K0013	Heavy stones were lifted by means [of] a crane.
+K0017	The old couple stayed together [for] the sake of their children.
+K0017	For the sake [of] peace, he agreed to withdraw his complaint.
+K0020	The will was drawn up [in] accordance with the old man's wishes.
+K0020	In accordance [with] the rules, mobile phones are not allowed in the hall.
+K0021	In addition [to] his salary, he earns a little from private tuition.
+K0023	Mrs Rao was left in charge [of] the junior classes.
+K0026	The judge decided in favour [of] the tenant.
+K0028	In the light [of] what you have told me, I shall change my plans.
+K0029	The new timetable is in line [with] the wishes of the parents.
+K0031	He asked for nothing in return [for] all his trouble.
+K0033	In terms [of] population, Uttar Pradesh is the largest state.
+K0034	In the event [of] a tie, the prize will be shared.
+K0036	The telephone rang in the middle [of] the night.
+K0039	Instead [of] flowers, the guests brought books for the school library.
+K0043	The school was closed on account [of] the heavy snowfall.
+K0045	The captain accepted the trophy on behalf [of] the whole team.
+K0048	She was refused entry on the grounds [of] her age.
+K0050	The old bridge is [on] the verge of collapse.
+K0050	Several rare birds are on the verge [of] extinction.
+K0055	Prior [to] the invention of printing, books were copied by hand.
+K0061	With regard [to] the fees, no decision has yet been taken.
+K0061	[With|In] regard to your complaint, we have asked the manager for a report.
+K0093	The tank was filling at the rate [of] ten litres a minute.
+K0094	The old house was sold at a price [of] forty lakh rupees.
+K0096	Without an umbrella we were at the mercy [of] the weather.
+K0097	The meeting was postponed at the request [of] the chairman.
+K0098	Success at the cost [of] one's health is not worth having.
+K0099	The prisoners suffered terribly at the hands [of] their captors.
+K0105	The witness's story was at odds [with] the evidence.
+K0106	The management has been [at] loggerheads with the union for months.
+K0106	The two brothers are at loggerheads [with] each other over the property.
+K0119	Your conduct is at variance [with] your promises.
+K0136	By dint [of] sheer perseverance, she mastered the violin.
+K0137	He is entitled to vote by virtue [of] his age.
+K0151	The building was demolished by order [of] the municipal council.
+K0152	This programme is brought to you by courtesy [of] the state tourism board.
+K0162	A small temple stands by the side [of] the road.
+K0176	She did not speak for fear [of] being laughed at.
+K0177	Many crops died for want [of~for lack of] water.
+K0184	The notice was translated for the benefit [of] those who could not read English.
+K0185	A committee was set up for the purpose [of] revising the syllabus.
+K0263	The mice lived in constant fear [of] the cat.
+K0284	A dinner was given in honour [of] the visiting team.
+K0285	The young men left the village in search [of] work.
+K0288	In response [to] public demand, the exhibition was extended by a week.
+K0289	The farmer offered two sacks of rice in exchange [for] the calf.
+K0290	The vice-captain will play in place [of] the injured captain.
+K0291	The workers were offered shares in lieu [of] a bonus.
+K0292	In view [of] his long service, he was allowed to retire on full pay.
+K0293	The bridge collapsed in consequence [of] the floods.
+K0294	In the course [of] a long life, he visited more than fifty countries.
+K0295	The plan was dropped in the face [of] strong opposition.
+K0297	We found ourselves in the midst [of] a noisy crowd.
+K0298	Many cruel things have been done in the name [of] religion.
+K0299	My grandfather is in the habit [of] taking a walk before breakfast.
+K0300	They dug deeper in the hope [of] finding water.
+K0301	The manuscript is now in the possession [of] the national library.
+K0302	Prices rose sharply in the wake [of] the war.
+K0304	Such rude behaviour is hardly in keeping [with] the traditions of this school.
+K0305	A good leader is always in step [with] public opinion.
+K0306	The ship lost touch with the shore and was no longer in contact [with] the coastguard.
+K0307	Life in a village is quiet in comparison [with|to] life in a city.
+K0308	The minister is travelling to Delhi in connection [with] the new dam.
+K0309	The police worked in conjunction [with] the fire brigade to rescue the passengers.
+K0310	The committee was [in] full agreement with the proposal.
+K0310	On this point I find myself in agreement [with] the previous speaker.
+K0313	The Earth is very small in relation [to] the Sun.
+K0314	No tax is payable in respect [of] the first two lakh rupees of income.
+K0315	The punishment should be in proportion [to] the offence.
+K0316	The factory was rebuilt in conformity [with] the new safety rules.
+K0317	The date of the sports day was fixed in consultation [with] the parents.
+K0318	The police suspected that the watchman was in league [with] the burglars.
+K0319	Luggage in excess [of] twenty kilos must be paid for.
+K0320	The crowd marched on in defiance [of] the ban.
+K0321	The wolf in the fable came in the guise [of] a harmless sheep.
+K0375	On the basis [of] these results, the doctor changed the treatment.
+K0376	The delay was due to carelessness [on] the part of the clerk.
+K0376	There was no objection on the part [of] the parents.
+K0377	On the eve [of] the festival the whole town was lit up.
+K0378	A new airport is being built on the outskirts [of] the city.
+K0379	The firm was on the point [of] closing down when help arrived.
+K0381	Sweets were distributed on the occasion [of] Independence Day.
+K0382	The boy stayed at home on the pretext [of] illness.
+K0383	The bank lent him the money on the strength [of] his father's name.
+K0398	The scientist was on the brink [of] a great discovery.
+K0432	The boy took to gambling under the influence [of] bad company.
+K0446	The spy crossed the border under cover [of] a heavy fog.
+K0447	[Under] the new law, every child must attend school.
+K0449	The novelist Mary Ann Evans published her books under the name [of] George Eliot.
+K0452	The society was formed [with] a view to helping poor students.
+K0452	He bought the land with a view [to] building a school on it.
+K0453	I am writing [with] reference to your advertisement in today's paper.
+K0453	With reference [to] your enquiry, the goods were dispatched on Friday.
+K0454	The two reports differ with respect [to] the cause of the fire.
+K0455	The whole class passed with the exception [of] two boys.
+K0457	She went to Delhi with the intention [of] studying law.
+K0590	Each child was given work according [to] his ability.
+K0597	The house was built as [per] the architect's plan.
+K0598	The new fares will apply as [from|of] the first of April.
+K0598	As [of|from] next Monday, the library will close at six.
+K0600	The roads were blocked because [of] a landslide.
+K0601	But [for] the timely arrival of the fire brigade, the whole street would have burnt down.
+K0602	By reason [of] his long experience, he was chosen to lead the expedition.
+K0604	The essay was good except [for] a few spelling mistakes.
+K0605	The children were made to stand in front [of] the class.
+K0606	There is a narrow lane in [between] the two buildings.
+K0606	He ate nothing in [between] breakfast and dinner.
+K0607	The rule is relaxed in the case [of] students who live far away.
+K0608	In consideration [of] his age, the judge reduced the sentence.
+K0609	In common [with] most boys of his age, he is fond of cricket.
+K0613	The train was two hours late owing [to] a signal failure.
+K0616	Thanks [to] the new bridge, the journey now takes only an hour.
+K0618	The school has two hundred girls as opposed [to] only eighty boys.
+K0619	Many families lost their homes as a consequence [of] the earthquake.
+K0620	By comparison [with] last year's paper, this one was easy.
+K0621	Wild animals such [as] tigers and leopards are protected by law.
+K0621	Root vegetables, such [as] carrots and radishes, grow well in sandy soil.
+K0624	The street was deserted save [for] a solitary policeman.
+K0629	She reads novels purely for the sake [of] improving her English.
+K0630	He poured the milk [into] a jug and set it on the table.
+K0630	The old watchman stayed awake [throughout] the long winter night.
+# ---- Core uses of prepositions (the row's meaning is shown as a cue)
+M0002	I bought this second-hand bicycle [for] eight hundred rupees.
+M0002	The farmer exchanged his cow [for] two goats.
+M0003	The delegates have already started [for] the airport.
+M0004	The road runs straight [for] nearly ten miles.
+M0005	The boy was punished [for] telling lies.
+M0009	She left home early [in] order to catch the first bus.
+M0012	The match was played [in] pouring rain.
+M0013	He was released [on] condition that he reported to the police every week.
+M0015	How many women are there [on] the selection committee?
+M0017	Have you read his latest book [on] Indian birds?
+M0021	The potter shaped a little horse out [of] wet clay.
+M0021	Her dress was made out [of] an old silk sari.
+M0023	We were all [under] the impression that the shop closed at six.
+M0024	Nobody [under|below] eighteen is allowed to drive a car.
+M0026	The dam burst, [with] the result that three villages were flooded.
+M0027	The price of petrol will rise [with] effect from midnight tonight.
+M0027	She has been appointed principal with effect [from] the first of June.
+M0028	The police are looking for a tall man [with] a scar on his cheek.
+M0029	The old woman was stirring the soup [with] a wooden spoon.
+M0030	The child was trembling [with] fear.
+M0030	Standing in the snow, the beggar shivered [with] cold.
+M0033	She passed the examination [without] ever attending a coaching class.
+M0035	The temple is [over] a thousand years old.
+M0039	The train leaves at ten minutes [to] six.
+M0039	It was five [to] midnight when the guests finally left.
+M0041	The dispute was laid [before] the village council.
+M0041	The accused will appear [before] the judge on Monday.
+M0043	It rained heavily all [through] the month of July.
+M0044	The waves dashed [against] the rocks.
+M0045	The white sails stood out clearly [against] the dark blue sea.
+M0046	Have you insured your house [against] fire?
+M0048	There are stalls all [along] the road to the temple.
+M0052	I am sick [of] hearing the same excuse every day.
+M0053	The pyramids [of] Egypt attract visitors from all over the world.
+M0054	It was very kind [of] you to help the old man across the road.
+M0054	How careless [of] him to leave the door unlocked!
+M0056	We have not heard from him [since] last Diwali.
+M0056	She has been working in this office [since] 2015.
+M0057	The shop does not open [until|till] half past nine.
+M0059	The baby slept [like] a log all night.
+M0059	It is [unlike] her to be late; something must have happened.
+M0060	The car was travelling at ninety kilometres [per~an~a] hour.
+M0061	The parcel was sent from Delhi to Kochi [via] Bengaluru.
+M0062	The minister left the hall [amid|amidst] shouts of protest.
+M0062	The little hut stood [amid|amidst] tall pine trees.
+M0063	The lights stayed on [throughout] the night.
+M0065	They live in the house directly [opposite] ours.
+M0066	Please wait [outside] the principal's room until you are called.
+M0066	It was so cold that we stayed [inside] the house all day.
+M0067	The police wish to speak to you [regarding|concerning] the accident.
+M0067	She wrote a long letter [concerning|regarding] her son's progress at school.
+M0068	[Considering] the difficulty of the paper, the results are very good.
+M0069	The tour costs ten thousand rupees, [including] food and travel.
+M0069	There were forty people on the bus, not [including] the driver and the conductor.
+M0070	The match went on, the rain [notwithstanding].
+M0071	[Barring] any last-minute changes, the results will be out on Friday.
+M0072	The officer was suspended [pending] the outcome of the inquiry.
+M0073	Everyone [but|except] the youngest child had gone to bed.
+M0073	The shop is open every day [except|but] Sunday.
+M0074	No one in the class runs faster [than] her.
+M0075	We drove past mile [upon|on] mile of sugarcane fields.
+M0076	The hunter aimed his gun [at] the tiger.
+M0077	Petrol is now selling [at] over a hundred rupees a litre.
+M0078	Everyone was surprised [at] his sudden decision to resign.
+M0078	The children were delighted [at] the news of a holiday.
+M0079	The two countries have been [at] war for three years.
+M0080	The journey will take two hours [at] most.
+M0081	The answers must be written [in] ink, not pencil.
+M0082	After the failure of his business he was deeply [in] debt.
+M0083	The two brothers are alike [in] appearance but not in character.
+M0084	A fly was sitting [on] the ceiling.
+M0085	The bus drivers have been [on] strike since Monday.
+M0086	A cow can live [on] grass alone.
+M0087	The government has put a heavy tax [on] tobacco.
+M0087	The army made a surprise attack [on] the enemy's camp.
+M0088	The old fisherman lived in a hut [by] the sea.
+M0090	The thieves got into the shop [by] a side window.
+M0090	The procession went [past|by] our house at about noon.
+M0091	You should not judge a man [by] his clothes.
+M0092	Would you like to come to the fair [with] us?
+M0093	The nurse handled the injured child [with] great care.
+M0094	The mountain tops were covered [with] snow.
+M0095	India is playing [with|against] Australia in the final.
+M0096	The swallows return [with] the spring.
+M0098	The old man planted mango trees [for] his grandchildren.
+M0099	The driver was fined five hundred rupees [for] speeding.
+M0100	Only ten members voted [for] the proposal; thirty voted against it.
+M0101	These shoes are too small [for] me.
+M0102	The injured man was taken [to] hospital at once.
+M0103	The principal handed the trophy [to] the captain.
+M0104	The children were wet [to] the skin when they reached home.
+M0105	[To] my great relief, the lost purse was found.
+M0106	The prince is heir [to] the throne.
+M0107	Our team won the match by three goals [to] one.
+M0108	She is not used [to] travelling alone at night.
+M0109	The office is open [from] ten o'clock in the morning.
+M0111	Flour is made [from] wheat.
+M0112	Can you tell a crow [from] a raven?
+M0113	The poor child was weak [from] hunger.
+M0113	I could tell [from] his accent that he came from Kerala.
+M0114	The handle [of] the door has come off.
+M0115	Would you like a slice [of] bread?
+M0116	He retired at the age [of] sixty.
+M0117	The construction [of] the bridge took four years.
+M0118	The medicine cured him [of] his cough.
+M0119	I have never heard [of] such a strange custom.
+M0119	The patient complained [of] a pain in his chest.
+M0120	The children were excited [about] the school picnic.
+M0121	The village is [about|around] five kilometres from the main road.
+M0121	Toys were scattered [about|around] the floor of the nursery.
+M0122	I was just [about] to telephone you when you arrived.
+M0123	A lamp hung [over|above] the dining table.
+M0123	He wore a raincoat [over] his school uniform.
+M0124	The thief climbed [over] the wall and escaped.
+M0124	They are building a new bridge [over|across] the river.
+M0125	The journey took [over] six hours.
+M0126	Our team won an easy victory [over] the visitors.
+M0127	The two neighbours quarrelled [over|about] a boundary wall.
+M0127	There is no need to worry [over|about] such a small matter.
+M0128	The cat was hiding [under|beneath|underneath] the bed.
+M0128	We took shelter [under|beneath] a large banyan tree.
+M0129	The proposal is still [under] discussion.
+M0131	The children ran [into] the house when it began to rain.
+M0131	She put the letter [into|in] an envelope and sealed it.
+M0132	The novel has been translated [into] twelve languages.
+M0132	The caterpillar changes [into] a butterfly.
+M0133	I bumped [into] a lamp-post in the dark.
+M0134	A committee will look [into] the causes of the accident.
+M0135	The actor stepped [onto|on to] the stage to loud applause.
+M0135	The books fell off the shelf [onto|on to|on] the floor.
+M0136	The burglar got in [through] an open window.
+M0136	The river flows [through] the middle of the town.
+M0137	The children sat [through] the whole three-hour film without a sound.
+M0137	Go [through] your answers carefully before you hand in the paper.
+M0138	The old man walked slowly [across] the road.
+M0138	My uncle lives just [across] the street from us.
+M0139	We drove [along] the coast from Goa to Mangaluru.
+M0139	Soldiers were posted all [along] the border.
+M0141	The teacher divided the sweets [among|amongst] the forty children.
+M0141	She felt shy [among|amongst] so many strangers.
+M0142	There is a regular bus service [between] Pune and Mumbai.
+M0143	The ball rolled [beyond] the boundary line.
+M0144	You must reply to this letter [within] seven days.
+M0144	The school is [within] walking distance of our house.
+M0145	Plants cannot live [without] sunlight.
+M0147	The temperature fell [below] zero last night.
+M0149	Wash your hands [before] every meal.
+M0149	He stood [before] the gate, waiting to be let in.
+M0150	The dog ran [after] the postman.
+M0150	The baby was named [after] his grandfather.
+M0152	The old man climbed slowly [up] the stairs.
+M0152	Tears ran [down] her cheeks as she listened.
+M0153	The wind blew his cap [off] his head.
+M0153	The ship lay at anchor two miles [off] the coast.
+M0154	The children sat [round|around] the fire listening to stories.
+M0154	We walked [round|around] the lake before breakfast.
+M0155	The bride stood [beside|by~next to] her father in the photograph.
+M0155	My troubles seem small [beside] yours.
+# ---- Common errors / confusables
+L0001	[In] my opinion, this is the shortest route to the station.
+L0001	The scheme is, [in] my view, bound to fail.
+L0008	This must remain a secret [between] you and me.
+L0008	Just [between] ourselves, the manager is about to resign.
+L0018	[At] last the long-awaited rain arrived.
+L0018	We argued for hours, but [in] the end we agreed.
+L0026	Please listen [to] the announcement carefully.
+L0026	She was listening [to] the radio when the lights went out.
+L0027	The children looked [at] the pictures in the book.
+L0027	Why are you looking [at] me like that?
+L0029	There is a post office quite [near~close to~by~beside] our school.
+L0029	Do not stand so [near~close to] the edge of the cliff.
+L0030	'You must be tired.' '[On] the contrary, I feel quite fresh.'
+L0030	The work is hard; [on] the other hand, it is well paid.
+L0031	There is a strong possibility [of] snow tonight.
+L0031	Is there any possibility [of] getting tickets for the match?
+L0036	The bank refused his request [for] a loan.
+L0038	'I am tired,' she said [to] her mother.
+# ---- Preposition + noun / fixed phrases
+I0002	The rules of the competition are set out [in] black and white on the notice board.
+I0040	The young cook found the right amount of salt [by] trial and error.
+K0001	When the engine stopped in the middle of the desert, the driver was [at] a loss what to do.
+K0002	The medicine did not help him [at] all.
+K0002	Are you [at] all interested in joining the choir?
+K0003	The work seemed difficult [at] first, but it soon became easy.
+K0004	You should drink [at] least eight glasses of water a day.
+K0004	The hall can seat two hundred people [at] most.
+K0005	The teacher picked five boys [at] random to answer the questions.
+K0006	Houses built on the river bank are [at] risk during the monsoon.
+K0007	It is hard to find a good cook [at|on] short notice.
+K0008	The honour of the school is [at] stake in tomorrow's final.
+K0010	I am sorry; I took your umbrella [by] mistake.
+K0010	Penicillin was discovered almost [by] accident.
+K0011	Of all the rivers of India, the Ganga is [by] far the most sacred.
+K0011	This is [by] far the cheapest shop in the market.
+K0012	Every child in the class had learnt the national anthem [by] heart.
+K0012	The old priest knew hundreds of verses [by] heart.
+K0014	The examination was [by] no means easy.
+K0015	After his retirement he settled in his village [for] good.
+K0016	The notice on the gate said that the bungalow was [for] sale.
+K0016	Tickets for the concert go [on] sale tomorrow morning.
+K0019	He left [in] such a hurry that he forgot his keys.
+K0022	The rent must be paid one month [in] advance.
+K0024	The twins look alike but have very little [in] common.
+K0024	What do bats have [in] common with birds?
+K0025	With the river rising fast, the whole village was [in] danger.
+K0025	The old wall is [in] danger of falling down.
+K0027	Children, [in] general, learn languages faster than adults.
+K0030	The whole team played well, the goalkeeper [in] particular.
+K0032	He lost his job, his house and his savings; [in] short, he was ruined.
+K0035	Cheap goods often prove expensive [in] the long run.
+K0037	I have not been [in] touch with my old classmates for years.
+K0037	Please keep [in] touch while you are abroad.
+K0038	The police searched the forest for the missing child [in] vain.
+K0044	The shop sells, [on] average, two hundred loaves a day.
+K0046	The dry forest caught fire and was soon [on] fire from end to end.
+K0047	I am sure she left the book behind [on] purpose.
+K0049	[On] the one hand I need the money; on the other, I hate the work.
+K0049	The flat is small; [on] the other hand, it is close to the school.
+K0051	There were a few mistakes, but [on] the whole it was a good essay.
+K0052	The telephone directory is hopelessly out [of] date.
+K0052	A doctor must keep [up] to date with new medicines.
+K0053	The public telephone at the station is always out [of] order.
+K0054	Without money, a holiday abroad is out [of] the question.
+K0054	Going out in this storm is quite out [of] the question.
+K0059	The teacher soon brought the noisy class [under] control.
+K0059	The lorry went out [of] control and crashed into a wall.
+K0060	The minister is [under] pressure to resign.
+K0063	After a long search, the lost child was found [at] last.
+K0064	There are no vacancies in the school [at] present.
+K0065	The doctor is seeing another patient [at] the moment.
+K0066	The old man is [at] times forgetful.
+K0067	Passengers must wear their seat belts [at] all times.
+K0069	It is hard to listen and write [at] the same time.
+K0070	[At] one time my grandfather owned half the village.
+K0071	The film was not very good, but [at] any rate the songs were pleasant.
+K0072	The secret must be kept [at] all costs.
+K0073	The repairs will cost five thousand rupees [at] best.
+K0073	[At] worst, we shall have to cancel the trip.
+K0074	The new girl did not feel [at] ease among so many strangers.
+K0075	The enquiry found that the signalman was [at] fault.
+K0076	Always keep a first-aid box close [at] hand.
+K0077	In spite of his stern looks, the headmaster is a child [at] heart.
+K0080	The committee discussed the matter [at] length before deciding.
+K0081	I am not [at] liberty to tell you the name of the winner.
+K0082	Take the papers home and study them [at] leisure.
+K0082	On Sundays the family breakfasts [at] leisure.
+K0083	The whole library was placed [at] the scholar's disposal.
+K0083	I have a free afternoon, so I am entirely [at] your disposal.
+K0084	With three children ill at once, the poor mother was [at] her wits' end.
+K0084	The farmers were [at] their wits' end when the rains failed again.
+K0085	After years of fighting, the two neighbours are finally [at] peace.
+K0086	Do not disturb your father while he is [at] work.
+K0089	An experienced teacher can see [at] a glance which pupils are confused.
+K0090	The lion followed the herd [at] a distance.
+K0091	Farmers were forced to sell their crop [at] a loss.
+K0092	The train rushed through the station [at] full speed.
+K0095	Please call at the office [at] your convenience.
+K0095	You may return the books [at] your own convenience.
+K0100	It was clear [at] the outset that the scheme would fail.
+K0101	The repairs will begin next week [at] the earliest.
+K0102	The church bells rang out [at] midnight.
+K0103	Children hunt for chocolate eggs [at] Easter.
+K0104	The baby stopped crying [at] the sound of its mother's voice.
+K0107	Because of the strike, work at the port is [at] a standstill.
+K0108	Our long wait was [at] an end when the gates finally opened.
+K0109	The old clerk can read for hours [at] a stretch.
+K0110	Members may borrow books from the library [at] will.
+K0111	The hawker was calling out his wares [at] the top of his voice.
+K0111	We sang the school song [at] the top of our voices.
+K0112	The captain holds the trophy [at] arm's length for the photographers.
+K0113	After three defeats, the team's spirits were [at] a low ebb.
+K0114	The government changed its mind [at] the eleventh hour.
+K0115	The singer was not [at] her best last night.
+K0115	The garden is [at] its best in February.
+K0116	The question [at] issue is whether the school should move.
+K0117	With an experienced captain [at] the helm, the team is confident.
+K0118	The new medicine keeps the disease [at] bay.
+K0120	Buses leave for the airport [at] regular intervals.
+K0121	The family was [at] breakfast when the telegram arrived.
+K0122	There is someone [at] the door; please see who it is.
+K0122	A crowd was waiting [at] the bus stop.
+K0123	[At] this stage it is too early to say who will win.
+K0124	If you want to bring a friend, [by] all means do so.
+K0125	The crowd grew restless, but [by] and by the speaker arrived.
+K0126	The people of this town are, [by] and large, friendly to strangers.
+K0128	I do not know his name; I only know him [by] sight.
+K0129	The fire was started [by] design, not by chance.
+K0129	Nothing in this garden is accidental; every tree was planted [by] design.
+K0130	The police had to remove the protesters [by] force.
+K0131	The invitation was delivered [by] hand.
+K0132	The results will be sent to you [by] email.
+K0133	Most customers now prefer to pay [by] card.
+K0134	The desert is hot [by] day and very cold after dark.
+K0134	The city looks beautiful [by] night.
+K0135	The noise of the crowd died away [by] degrees.
+K0139	I met your brother yesterday; [by] the way, he asked after you.
+K0140	The little girl tied her shoelaces all [by] herself.
+K0140	I do not like eating in restaurants [by] myself.
+K0141	[By] rights, the house belongs to the elder son.
+K0142	Shops are obliged [by] law to give a receipt.
+K0143	The three sisters nursed their sick mother [by] turns.
+K0144	The sudden shower caught the picnickers [by] surprise.
+K0145	The old engine ran [by] fits and starts.
+K0146	The landlord means to get the tenants out [by] hook or by crook.
+K0147	The population of the city has grown [by] leaps and bounds.
+K0148	Cloth is sold [by] the metre.
+K0149	Hurry up; the film will have started [by] now.
+K0150	In those days travellers reached England [by] sea.
+K0153	Folk tales were handed down [by] word of mouth.
+K0154	Have you [by] any chance seen my spectacles?
+K0155	The elder brother is talkative; the younger, [by] contrast, hardly speaks.
+K0156	A triangle, [by] definition, has three sides.
+K0157	The doctor sees patients [by] appointment only.
+K0158	Children once learnt their multiplication tables [by] rote.
+K0159	The climbers escaped the avalanche [by] the skin of their teeth.
+K0159	Our team won the match [by] the skin of its teeth.
+K0160	The speeding lorry missed the child [by] a hair's breadth.
+K0161	[By] all accounts, the new film is a great success.
+K0163	Little [by] little, the patient regained his strength.
+K0163	The soldiers marched four abreast, side [by] side.
+K0164	The policeman seized the pickpocket [by] the collar.
+K0165	No king can rule [for] ever.
+K0166	Nobody knows [for] sure how the fire started.
+K0167	[For] a moment I thought he was going to faint.
+K0168	The school will remain in the old building [for] the present.
+K0169	Some metals, gold [for] example, do not rust.
+K0170	Why don't you cook the dinner yourself [for] a change?
+K0171	The boys threw stones into the pond just [for] fun.
+K0171	She reads history books [for] pleasure.
+K0173	Bicycles are available [for] hire near the lake.
+K0173	There is a large shop [for] rent on the main road.
+K0174	[For] all her efforts, she could not win the scholarship.
+K0175	You may throw the old chair away, [for] all I care.
+K0178	The fine weather did not last [for] long.
+K0179	Listen to me [for] once instead of arguing.
+K0180	Last winter the children saw snow [for] the first time.
+K0181	The doctor forbade him sweets [for] his own good.
+K0181	Children are sometimes punished [for] their own good.
+K0182	The road is, [for] the most part, in good repair.
+K0183	The factory is here to stay, [for] better or for worse.
+K0186	You may go to the film if you like; [for] my part, I shall stay at home.
+K0187	My uncle drives a taxi [for] a living.
+K0188	The old clock has not worked [for] years.
+K0189	The accident left him lame [for] life.
+K0190	The Indian Space Research Organisation is called ISRO [for] short.
+K0191	The antique vase was sold [for] a song at the auction.
+K0192	The boys went swimming; as [for] the girls, they played badminton.
+K0193	The witness repeated the conversation word [for] word.
+K0193	Do not translate the passage word [for] word.
+K0194	The child reads remarkably well [for] his age.
+K0194	That was a very good painting [for] a beginner.
+K0195	There are strong arguments both for and [against] building the dam.
+K0196	It is wise to check your tyres from time [to] time.
+K0197	The boy promised to be more careful from then [on].
+K0198	The artist drew the old fort [from] memory.
+K0199	Farmers know [from] experience when the rains will come.
+K0200	After the fire, the family had to build their house [from] scratch.
+K0201	After the manager left, the business went from bad [to] worse.
+K0202	The dog shook itself and wet us from head [to] foot.
+K0203	The gypsies wandered from place [to] place.
+K0204	Many labourers earn so little that they live from hand [to] mouth.
+K0205	I wish you every success [from] the bottom of my heart.
+K0205	She apologised from the bottom [of] her heart.
+K0206	The temple bells could be heard [from] afar.
+K0207	The play was dull from start [to] finish.
+K0208	The poor woman toiled from morning [till|until|to] night.
+K0209	The patient's condition varies from day [to] day.
+K0210	The guide knew the history of the fort from A [to] Z.
+K0211	The plan was a failure [from] the outset.
+K0212	The problem is far [from] simple.
+K0212	Far [from] being angry, the teacher laughed at the joke.
+K0213	The sun came out from [behind] the clouds.
+K0213	A snake crept out [from] under the stone.
+K0214	Everyone thought he was rich; [in] fact, he was deeply in debt.
+K0215	The guide explained the history of the palace [in] detail.
+K0216	Write your name [in] full at the top of the page.
+K0217	His success was due [in] part to good luck.
+K0218	The two leaders met [in] private before the conference.
+K0219	The gift was bought [in] secret as a surprise for their mother.
+K0220	The minister came [in] person to open the new school.
+K0221	The doctor examined each child [in] turn.
+K0222	The result of the match was [in] doubt until the last minute.
+K0223	The farmer was so heavily [in] debt that he had to sell his land.
+K0224	Umbrellas are much [in] demand during the monsoon.
+K0226	A ship [in] difficulties sent out a signal for help.
+K0227	The dog was limping and clearly [in] pain.
+K0227	Are you [in] any pain now?
+K0228	The little girl was [in] tears over her broken doll.
+K0229	Romeo fell [in] love with Juliet at first sight.
+K0230	After the party the kitchen was [in] a terrible mess.
+K0231	The books were returned [in] poor condition.
+K0232	Arrange these words [in] alphabetical order.
+K0233	This old well is no longer [in] use.
+K0234	I am sorry, sir; we have no blue ink [in] stock.
+K0235	Oranges are cheapest when they are [in] season.
+K0236	That style of coat was [in] fashion twenty years ago.
+K0237	The president has been [in] office for two years.
+K0239	The workers are paid [in] cash every Saturday.
+K0240	The offer must be confirmed [in] writing.
+K0241	The two stories are [in] some ways alike.
+K0242	I do not need the book now; [in] any case, I have read it twice.
+K0243	'I have lost my ticket.' '[In] that case you will have to buy another.'
+K0244	With so many helpers, the hall was cleaned [in] no time.
+K0245	Your application will be considered [in] due course.
+K0246	The bus leaves in an hour; [in] the meanwhile, let us have some tea.
+K0248	[In] conclusion, let me remind you of the main points of my talk.
+K0249	The shop is closing down; [in] other words, we shall all lose our jobs.
+K0250	That, [in] a nutshell, is the whole story.
+K0251	The scheme looked simple on paper, but [in] practice it was hard to run.
+K0251	We agree [in] principle, though the details must still be settled.
+K0252	He seems confident, but [in] reality he is very nervous.
+K0253	The ban on plastic bags comes [in] force next month.
+K0254	Work on the new bridge is already [in] progress.
+K0255	It is thrilling to watch a great batsman [in] action.
+K0256	Decisions taken [in] haste are often regretted.
+K0257	After the holidays the students began to study [in] earnest.
+K0258	Many a true word is spoken [in] jest.
+K0259	The shopkeeper bought the stolen goods [in] good faith, believing them to be genuine.
+K0260	What a patient tells a doctor is told [in] confidence.
+K0262	The mother cried out [in] horror when she saw the snake.
+K0264	The patient was [in] low spirits after the operation.
+K0265	Do not ask him for a favour now; he is [in] a bad mood.
+K0266	The old man had been [in] poor health for some years.
+K0267	She began to write poetry [in] her teens.
+K0267	Many people take up gardening [in] old age.
+K0268	The tree was cut down [in] the prime of its life.
+K0269	[In] my view, children should not be given so much homework.
+K0270	The journey took six hours [in] all.
+K0271	The match will, [in] all likelihood, be postponed.
+K0272	Wild flowers grow [in] plenty on these hills.
+K0273	Hotels buy their vegetables [in] bulk.
+K0276	In March the mango trees are [in] blossom.
+K0276	The garden looks lovely when the roses are [in] flower.
+K0277	It is not safe to walk alone [in] the dark.
+K0278	There was not a single house [in] sight.
+K0279	Thunder rumbled [in] the distance.
+K0280	On warm nights the villagers sleep [in] the open.
+K0281	Both drivers insisted that they were [in] the right.
+K0282	The bank is now [in] a position to lend more money.
+K0282	Only the headmaster is [in] a position to grant you leave.
+K0283	It is [in] everybody's interest to keep the town clean.
+K0283	The road was closed in the interests [of] public safety.
+K0287	Thousands of students marched [in] protest at the rise in fees.
+K0296	Nothing was decided in the absence [of] the chairman.
+K0303	The lifeguard reached the drowning boy [in] the nick of time.
+K0311	The dam was built in cooperation [with] the neighbouring state.
+K0312	The south of the country is green, in contrast [to|with] the dry north.
+K0322	The teacher is, [in] a sense, a second parent.
+K0323	Money is not evil [in] itself.
+K0324	During the war, sugar was [in] short supply.
+K0233	The old textbook has been replaced and is no longer [in] use.
+K0325	The clerk found himself [in] a fix when the cash box went missing.
+K0326	With the elections only a week away, change is [in] the air.
+K0328	The judge said the crime had been planned and carried out [in] cold blood.
+K0329	The thieves broke into the bank [in] broad daylight.
+K0330	By October the harvest was [in] full swing.
+K0331	Bad habits should be nipped [in] the bud.
+K0332	The contractor disappeared and left the house-owner [in] the lurch.
+K0333	There is a pleasant surprise [in] store for you this evening.
+K0334	She was [in] two minds whether to study science or commerce.
+K0335	The army is now [in] control of the capital.
+K0336	Borrowing money may help [in] the short term, but it is no solution.
+K0337	No one knows what will happen [in] the future.
+K0338	We expected a large crowd, but [in] the event only twenty people came.
+K0339	The pupils came up to the blackboard [in] turns.
+K0340	The report is useful [in] so far as it gives the latest figures.
+K0341	The two brothers are alike [in] that both love music.
+K0342	Only one [in] five of the candidates passed the test.
+K0342	Nine out [of] ten doctors recommend regular exercise.
+K0343	A policeman who is [off] duty does not wear his uniform.
+K0344	The soldier came home [on] leave for the festival.
+K0345	The workers went [on] strike for higher wages.
+K0346	The crown jewels are [on] show at the museum.
+K0347	The painting is [on] loan to the national gallery.
+K0348	The shop has several new models [on] offer this month.
+K0349	Please do not hang up; I shall put you [on] hold for a moment.
+K0350	We have fifty copies of the textbook [on] order.
+K0351	There were two hundred passengers [on] board the ship.
+K0352	The watchman stood [on] guard outside the bank all night.
+K0352	A wise traveller is always [on] his guard against cheats.
+K0353	Forest guards are always [on] the alert for signs of fire.
+K0354	The dacoits were [on] the run from the police for months.
+K0356	The number of tigers in the reserve is [on] the rise.
+K0357	The economy seems to be [on] the mend after two bad years.
+K0359	Be at the gate at seven o'clock [on] the dot.
+K0360	The radio station is [on] the air twenty-four hours a day.
+K0361	I shall not have any cake, thank you; I am [on] a diet.
+K0362	The headmaster is away [on] a tour of the northern schools.
+K0362	Our class is going [on] a picnic to the lake next Saturday.
+K0363	She never borrows money [on] principle.
+K0364	You must not, [on] any account, leave the baby alone in the house.
+K0365	The river has [on] occasion risen above the level of the bridge.
+K0366	The film will be shown again [on] demand.
+K0367	Many farmers buy their seed [on] credit and pay after the harvest.
+K0369	The minister is [on] record as saying that fares will not rise.
+K0371	I was going to buy the red one, but [on] second thoughts I chose the blue.
+K0372	His plan seemed foolish at first, but [on] reflection I saw its merits.
+K0373	Both candidates are good, but [on] balance I prefer the younger one.
+K0374	The two brothers have not been [on] speaking terms for years.
+K0384	She bought the ticket [on] the spur of the moment.
+K0385	The thief crept upstairs [on] tiptoe.
+K0386	The old woman lives [on] her own in a small cottage.
+K0386	Can you solve the puzzle [on] your own, or do you need help?
+K0387	There are dark clouds [on] the horizon for the tea industry.
+K0388	The first item [on] the agenda is the annual report.
+K0389	The festival is celebrated [on] a grand scale in Kolkata.
+K0390	The rooms are cleaned [on] a daily basis.
+K0390	Milk is supplied to the school [on] a regular basis.
+K0391	He resigned [on] impulse and regretted it the next day.
+K0392	I disliked the man [on] sight.
+K0393	Extra staff were [on|at] hand to deal with the rush.
+K0394	The children were [on] edge before the results were announced.
+K0395	The whole family was kept [on] tenterhooks until the telegram came.
+K0396	After the quarrel, their friendship was [on] the rocks.
+K0397	I know the answer; it is [on] the tip of my tongue.
+K0397	Her name was [on] the tip of his tongue, but he could not recall it.
+K0399	If you think money brings happiness, you are [on] the wrong track.
+K0400	To celebrate the opening, the owner announced that the sweets were [on] the house.
+K0401	Something seems to be [on] his mind; he has hardly spoken all day.
+K0401	The coming examination weighed heavily [on] her mind.
+K0402	The runner was so out [of] breath that he could not speak.
+K0403	When the factory closed, hundreds of workers were thrown out [of] work.
+K0403	He has been [out] of work since the mill shut down and cannot pay his rent.
+K0404	The shop cannot supply the umbrellas you ordered because they are out [of] stock.
+K0404	The novel has been [out] of print for years, so you will find it only in a library.
+K0405	Strawberries are expensive now because they are out [of] season.
+K0406	The mangoes on the top branch were out [of] reach.
+K0408	The doctors say the worst is over and the child is out [of] danger.
+K0408	Once the ship reached the harbour, the crew were [out] of danger.
+K0409	It took the farmer five years to get out [of] debt.
+K0410	In summer the family eats out [of] doors, under the mango tree.
+K0412	A modern glass building would look out [of] place in this old street.
+K0413	Do not expect me to win; I am badly out [of] practice.
+K0414	The singer sounded terrible because she was out [of] tune.
+K0414	One soldier was marching [out] of step with the rest.
+K0415	Living abroad for so long, he had fallen out [of] touch with his old friends.
+K0415	The old leader no longer understands young voters; he is quite [out] of touch.
+K0416	The baby has been out [of] sorts since morning and will not eat.
+K0417	The cancelled flight left every passenger out [of] pocket.
+K0418	The farmhouse stands in a lonely place, quite out [of] the way.
+K0419	The poor woman was out [of] her mind with worry.
+K0419	Have you gone [out] of your senses, giving away all your money?
+K0420	The river bank is out [of] bounds to the younger children.
+K0421	One day, out [of] the blue, he announced that he was leaving the country.
+K0422	Typewriters have gone out [of] use since computers arrived.
+K0422	It was quite [out] of character for such a gentle man to lose his temper.
+K0423	The watchman reported that he had seen nothing out [of] the ordinary.
+K0424	Business is improving, but the firm is not out [of] the woods yet.
+K0425	The shopkeeper was fined for selling cigarettes to boys who were [under] age.
+K0426	Three men have been placed [under] arrest in connection with the theft.
+K0427	The fort came [under] attack from three sides.
+K0428	The main road is [under] repair, so traffic has been diverted.
+K0429	The cause of the fire is still [under] investigation.
+K0430	The second half of the match was already [under] way when we arrived.
+K0431	I think that, [under|in] the circumstances, we should postpone the trip.
+K0433	The orchestra played [under] the direction of a famous conductor.
+K0433	The army fought bravely under the command [of] General Thimayya.
+K0434	The spy travelled [under] the guise of a merchant.
+K0435	A witness who lies [under] oath can be sent to prison.
+K0436	The guards are [under] orders to let no one in.
+K0437	The injured player was kept [under] observation for two days.
+K0438	The bridge gave way [under] the strain of the heavy traffic.
+K0438	People often make mistakes when they are [under] stress.
+K0439	The cashier came [under] suspicion when the money disappeared.
+K0440	[Under] no circumstances will the school allow cheating.
+K0441	The boy grumbled [under] his breath as he picked up the litter.
+K0441	She was singing softly [under] her breath while she worked.
+K0442	The jewels are kept [under] lock and key in the bank.
+K0443	She stayed at home because she was a little [under] the weather.
+K0444	The official resigned [under] a cloud after the scandal.
+K0445	The cat stole the fish from right [under] the cook's nose.
+K0445	The answer was [under] my nose all the time, but I did not see it.
+K0448	The patient is [under] the care of a heart specialist.
+K0448	The orphaned boy grew up [under] the care of his grandparents.
+K0450	You are [under] no obligation to buy anything in the shop.
+K0450	Having accepted his help, I felt under an obligation [to] him.
+K0456	The blind man crossed the road with the help [of] a schoolboy.
+K0458	The villagers demanded [with] one voice that the road be repaired.
+K0459	The returning soldiers were welcomed [with] open arms.
+K0460	She loved her country [with] all her heart.
+K0460	I hope [with] all my heart that you will succeed.
+K0461	The old man sold his family home [with] a heavy heart.
+K0462	Our school came through the inspection [with] flying colours.
+K0463	Advertisements should always be taken [with] a grain of salt.
+K0464	After a mild December, winter returned [with] a vengeance.
+K0465	[With|For] all her wealth, she lives very simply.
+K0466	[With] respect, madam, I cannot agree with your decision.
+K0467	The old postman delivers the letters every morning [without] fail.
+K0468	This is, [without] a doubt, the worst storm in fifty years.
+K0469	The injured must be taken to hospital [without] delay.
+K0470	Every one of the guests, [without] exception, praised the food.
+K0471	The teacher gave the class a test [without] notice.
+K0472	The speaker went on for two hours [without] a pause.
+K0473	The soldier was punished for being absent [without] leave.
+K0474	She took the letter, read it, and walked away [without] a word.
+K0475	Prices seem to rise and fall [without] rhyme or reason.
+K0476	The soldiers obeyed the order [without] question.
+K0477	The firemen fought for an hour, [without] success, to save the barn.
+K0478	The mountain village is now within reach [of] the main road.
+K0479	Children should be given freedom, but [within] limits.
+K0480	There are three shops [within] walking distance of the hostel.
+K0481	Do not discuss the matter while the children are [within] earshot.
+K0482	A sensible family always lives [within] its means.
+K0482	The holiday was well [within] our means, so we booked it at once.
+K0483	The landlord was [within] his rights in asking for the rent.
+K0483	The firm has always acted [within] the law.
+K0484	The evidence proved [beyond] doubt that the accused was guilty.
+K0484	That she is the best player in the school is [beyond] dispute; no one questions it.
+K0485	The suffering of the refugees was [beyond] words.
+K0486	The crowd grew so angry that it was soon [beyond] the control of the police.
+K0486	By the time the fire brigade came, the flames had spread [beyond] control and nothing could be saved.
+K0487	After twenty years abroad, he found his village changed [beyond] recognition.
+K0488	A car is [beyond] the means of most villagers.
+K0488	Do not buy things that are [beyond] your means.
+K0489	The top shelf is [beyond] my reach; please fetch a stool.
+K0489	The summit remained [beyond] the reach of the tired climbers.
+K0490	The Taj Mahal is a building of beauty [beyond] compare.
+K0491	Why anyone would climb that mountain in winter is [beyond] me.
+K0491	The puzzle was [beyond] the understanding of a small child.
+K0492	Cheating a blind beggar is conduct that is quite [beyond] the pale.
+K0493	Because of the rains, the building of the school has fallen [behind] schedule.
+K0494	A teacher who never reads new books soon falls [behind] the times.
+K0495	The judge put the forger [behind] bars for five years.
+K0496	The match seemed friendly, but there was a bitter quarrel [behind] the scenes.
+K0497	It is mean to laugh at a friend [behind] his back.
+K0497	The children ate the sweets [behind] their mother's back.
+K0498	The committee took its decision [behind] closed doors.
+K0499	The trekkers needed food, warm clothes and, [above] all, a good guide.
+K0500	Rainfall this year was well [above] average, and the rivers are in flood.
+K0500	His marks were [below] average, so he was asked to repeat the test.
+K0501	The treasurer's accounts were open and [above] board.
+K0502	A judge must be a person [above] suspicion.
+K0503	Parts of the Netherlands lie [below] sea level and are protected by dykes.
+K0503	Mount Everest rises nearly nine thousand metres [above] sea level.
+K0504	The workers were given a gift over and [above] their wages.
+K0505	The team's performance in the second half was [below] the mark.
+K0506	Mocking his stammer was hitting [below] the belt.
+K0507	Water turns to ice when the temperature drops [below] zero.
+K0507	It was so cold in Leh that the thermometer showed ten degrees [below] freezing.
+K0508	Such a spiteful remark is [beneath] contempt.
+K0508	The proud nobleman thought it [beneath] his dignity to work for a living.
+K0509	I shall finish the book [over] the weekend.
+K0510	The two friends settled their quarrel [over] a cup of tea.
+K0511	The whole school was [over] the moon when the team won the trophy.
+K0512	The teacher explained the rule over and [over] again.
+K0513	The singer is known all [over] the world.
+K0514	Spending a lakh of rupees on a birthday cake is really [over] the top.
+K0515	The professor's talk on physics went right [over] the children's heads.
+K0515	Most of the jokes in the play were [over] my head.
+K0516	The news of the victory was announced [over] the radio.
+K0517	Speaking [off] the record, the official admitted that mistakes had been made.
+K0518	Please keep to the subject; you are wandering [off] the point.
+K0518	We are discussing the cost, so your remarks about the colour are [off] the point.
+K0519	You look rather [off] colour; are you feeling ill?
+K0520	The sudden attack caught the garrison [off] its guard.
+K0520	The lawyer's clever question threw the witness [off] his guard.
+K0521	The real thief confessed, and the servant was [off] the hook.
+K0522	The hotel is small and well [off] the beaten track.
+K0523	The old part of the fort is [off] limits to visitors.
+K0524	They have been friends off and [on] for twenty years.
+K0525	[To] the delight of the children, the circus stayed another week.
+K0526	The success of the scheme depends [to] a great extent on the weather.
+K0527	Keep your answers brief and [to] the point.
+K0528	We have received no reply [to] date.
+K0529	The anxious father paced [to] and fro outside the operating theatre.
+K0530	I have answered all your questions to the best [of] my ability.
+K0531	On holiday we slept, ate and read [to] our hearts' content.
+K0531	The guests were invited to eat [to] their heart's content.
+K0532	The recipe must be followed [to] the letter.
+K0533	If you have a complaint, say it [to] my face.
+K0533	No one dared to call the bully a coward [to] his face.
+K0534	The doctors tried every remedy, but all [to] no avail.
+K0535	The mystery of the missing ship remains unsolved [to] this day.
+K0536	It is greatly [to] her credit that she finished the race in spite of her injury.
+K0536	The boy, [to] his credit, returned the purse he had found.
+K0537	She lived her short life [to] the full.
+K0538	The actor played the part of the villain [to] perfection.
+K0539	The lawyer tore the witness's story [to] shreds.
+K0541	The room was furnished exactly [to] her taste.
+K0541	If the food is not [to] your liking, we can order something else.
+K0542	Keep a pencil and paper [to] hand during the lecture.
+K0543	Sri Lanka lies [to] the south of India.
+K0544	Whether we go by bus or by train is up [to] you.
+K0544	It is [up] to the captain to choose the team.
+K0545	The puppy is very quiet; I wonder what mischief he is up [to].
+K0545	Those two have been whispering all morning; they must be [up] to something.
+K0546	Shopkeepers all over the city are [up] in arms about the new tax.
+K0547	Two days after the operation the patient was up and [about].
+K0550	The rain was heavy at first, but [after] a while it eased.
+K0551	The shop is not allowed to sell goods [after] hours.
+K0552	Year [after] year the swallows return to the same nest.
+K0552	The guests arrived one [after] another.
+K0553	She loves books as much as I do; she is a girl [after] my own heart.
+K0553	The new coach, who believes in hard training, is a man [after] the captain's own heart.
+K0554	The sky darkened, and [before] long it began to pour.
+K0555	The magician made the coin vanish [before] our very eyes.
+K0555	The old bridge was swept away [before] the villagers' eyes.
+K0556	A true friend stays with you [through] thick and thin.
+K0557	She is an honest woman through and [through].
+K0558	The passengers were delayed [through] no fault of their own.
+K0558	Many children go hungry through no fault [of] their own.
+K0559	Copying in an examination is [against] the rules.
+K0560	The girl was married off [against] her will.
+K0560	He left school [against] his father's wishes.
+K0561	With only an hour left, the students were racing [against] the clock to finish the paper.
+K0562	The injured climber survived [against] all odds.
+K0563	The hospital's emergency ward is open [round|around] the clock.
+K0563	Guards watch the palace [round|around] the clock.
+K0564	There is a good bakery just [round|around] the corner.
+K0565	His letter sounds cheerful, but if you read [between] the lines you can tell he is homesick.
+K0566	This is strictly [between] ourselves; do not tell anyone.
+K0567	The museum has, [among|amongst] other things, a fine collection of coins.
+K0568	The government has cut spending [across] the board.
+K0569	The detective suspected the butler all [along].
+K0569	We now see that she was right all [along].
+K0570	Shops in this town are, [as] a rule, closed on Sundays.
+K0571	The roads were flooded; [as] a result, many people could not reach work.
+K0572	'Do you know Mr Sen?' 'As a matter [of] fact, he is my uncle.'
+K0573	The train from Howrah was, [as] usual, half an hour late.
+K0574	The country [as] a whole is short of water.
+K0575	'May I borrow your pen?' '[Of] course you may.'
+K0576	The weather has been very changeable [of] late.
+K0577	Nobody forced him; he resigned [of] his own accord.
+K0577	The dog came back home [of] its own accord.
+K0578	The reply was [of] necessity brief, since there was little time.
+K0579	When the prince came [of] age, he was crowned king.
+K0580	The young couple want a house [of] their own.
+K0580	Every child in the hostel has a cupboard [of] his own.
+K0581	Is that tall boy a cousin [of] yours?
+K0582	She moved to Pune ten years ago and has lived there ever [since].
+K0583	The road will remain closed [until|till] further notice.
+K0583	All flights have been cancelled [until|till] further notice.
+K0584	With the examinations close [at] hand, the students stopped playing.
+K0585	The singer was popular once, but she is now [past] her best.
+K0585	The injured bird was [past] hope by the time we found it.
+K0586	It is next [to] impossible to get a ticket for the final.
+K0586	After paying the rent, the family had next [to] nothing left.
+K0587	A small boat was moored [alongside] the ship.
+K0587	The treasure lay buried [beneath|underneath|under] the floor of the old hut.
+K0588	Seven [plus] five makes twelve.
+K0588	Twenty [minus] eight leaves twelve.
+K0589	Once [upon] a time there was a poor woodcutter who lived near a forest.
+K0589	[Upon] my word, I have never seen such a large mango!
+# ---- Noun + preposition
+C0005	Recent advances [in] medicine have made the disease curable.
+C0005	The clerk asked his employer for an advance [on] his salary.
+C0015	The Red Cross has made an appeal [for] blankets and warm clothing.
+C0015	The prisoner's lawyer has filed an appeal [against] the sentence.
+C0020	The newspaper published a sharp attack [on] the government's policy.
+C0021	The climbers made a second attempt [at] the summit the next morning.
+C0026	The campaign has increased public awareness [of] the dangers of smoking.
+C0027	The government has imposed a ban [on] the sale of fireworks.
+C0030	The old farmer never lost his belief [in] hard work.
+C0030	Her belief [in] her son's innocence was unshaken.
+C0031	Few people doubt the benefits [of] regular exercise.
+C0031	The new library will be of great benefit [to] the whole town.
+C0033	Three companies have made a bid [for] the contract to build the bridge.
+C0033	The city is preparing its bid [for] the next Commonwealth Games.
+C0034	Scientists have made a major breakthrough [in] the treatment of malaria.
+C0035	The students started a campaign [for] cleaner streets.
+C0036	There were ten candidates [for] a single vacancy.
+C0037	The good harvest gave the villagers cause [for] celebration.
+C0041	There has been a sudden change [in] the weather.
+C0041	The doctor noticed a slight change [in] the patient's condition.
+C0042	After the long journey, a change [of] clothes was most welcome.
+C0042	Please inform the post office of your change [of] address.
+C0044	We were given a choice [between] tea and coffee.
+C0044	The shop offers a wide choice [of] fabrics.
+C0045	After the accident, the passengers made a claim [for] damages.
+C0045	The younger prince had no claim [to] the throne.
+C0047	The principal praised the teachers for their commitment [to] the school.
+C0048	The essay draws a comparison [between] village life and city life.
+C0052	The treaty ended a long conflict [between] the two nations.
+C0053	The police found no connection [between] the two robberies.
+C0054	The famine was a direct consequence [of] the failure of the rains.
+C0056	There is a striking contrast [between] the old town and the new.
+C0057	Every family made a contribution [to|towards] the flood relief fund.
+C0059	The rising cost [of] living worries every family.
+C0060	The floods caused a crisis [in] the supply of drinking water.
+C0061	Scientists are still searching for a cure [for] cancer.
+C0063	Fishermen face the danger [of] sudden storms.
+C0063	Stray dogs are a danger [to] children playing in the street.
+C0064	There was a lively debate [on|about|over] school uniforms.
+C0065	The shopkeeper reminded him of his debt [of] two thousand rupees.
+C0066	The umpire's decision [on|about] the appeal was final.
+C0067	Doctors have reported a decline [in] cases of polio.
+C0068	The passengers were annoyed by the delay [in] announcing the platform.
+C0070	The country's dependence [on|upon] the monsoon makes farming uncertain.
+C0071	The traveller wrote a vivid description [of] the desert at night.
+C0072	The refugees expressed a desire [for] peace.
+C0075	The old lady has difficulty [in] climbing stairs.
+C0075	Many learners have difficulty [with] English spelling.
+C0076	One disadvantage [of] the new house is its distance from the school.
+C0077	The class held a discussion [about|on] the causes of pollution.
+C0078	The two villages have a long-standing dispute [over|about] grazing rights.
+C0079	Loud music can have a harmful effect [on] hearing.
+C0081	The new teacher is full of enthusiasm [for] her subject.
+C0082	Two stone lions guard the entrance [to] the palace.
+C0083	The broken lock was clear evidence [of] a burglary.
+C0084	The Taj Mahal is a fine example [of] Mughal architecture.
+C0085	Most verbs form the past tense with '-ed', but 'go' is an exception [to] the rule.
+C0087	Dr Salim Ali was a world-famous expert [on] Indian birds.
+C0087	We need the advice of an expert [in] company law.
+C0088	The teacher gave a clear explanation [of] the theorem.
+C0089	Long exposure [to] loud noise can damage the ears.
+C0090	The failure [of] the monsoon ruined the crops.
+C0090	His failure [in] the examination came as a shock to his parents.
+C0092	The fear [of] failure keeps many people from trying.
+C0093	The lawyer charges a fee [for] every consultation.
+C0094	The doctor devoted her life to the fight [against] tuberculosis.
+C0095	The constitution guarantees freedom [of] speech.
+C0095	The new well brought the villagers freedom [from] thirst.
+C0096	There is a wide gap [between] the rich and the poor.
+C0096	The goats escaped through a gap [in] the fence.
+C0099	The drought had a severe impact [on] the price of vegetables.
+C0100	There has been a marked improvement [in] the boy's behaviour.
+C0101	The new bus service is a great improvement [on|over] the old one.
+C0102	The hot weather led to an increase [in] the sale of ice cream.
+C0103	The union accepted an increase [of] two hundred rupees a month.
+C0104	The stars were once thought to have an influence [on|over] human lives.
+C0108	The state has announced a large investment [in] new roads.
+C0109	The whole class received an invitation [to] the headmaster's farewell party.
+C0110	The police are looking into the clerk's involvement [in|with] the fraud.
+C0112	The guide had a thorough knowledge [of] the forest paths.
+C0113	Lack [of] sleep makes it hard to concentrate.
+C0114	The government has set a limit [on] the number of visitors to the sanctuary.
+C0115	Researchers have shown a clear link [between] poverty and illness.
+C0116	The poet's love [of] nature is evident in every line.
+C0116	Nothing can equal a mother's love [for] her child.
+C0117	Every member [of] the team received a medal.
+C0121	Illiteracy is the greatest obstacle [to] development.
+C0122	The headmaster has a high opinion [of] the new teacher.
+C0123	The exhibition gave young artists an opportunity [for] showing their work.
+C0123	I should like to take this opportunity [of] thanking all the helpers.
+C0124	The school encourages participation [in] debates and quizzes.
+C0125	From childhood he had a passion [for] collecting stamps.
+C0127	The survey showed a clear preference [for] morning classes.
+C0129	The price [of] onions has doubled in a month.
+C0131	There is a problem [with] the brakes of this bicycle.
+C0131	The city has not solved the problem [of] traffic jams.
+C0132	The pupil has made good progress [in] mathematics this term.
+C0132	The talks marked real progress [towards|toward] a settlement.
+C0133	The bank asked for proof [of] address before opening the account.
+C0134	A helmet offers some protection [against|from] head injuries.
+C0135	What was your father's reaction [to] the news of your success?
+C0135	The simple style was a reaction [against] the showy fashions of the previous age.
+C0136	Nobody could discover the reason [for] the engine's failure.
+C0136	The manager demanded to know the reason [for] his absence.
+C0137	My grandmother gave me her recipe [for] mango pickle.
+C0138	The new road has brought about a reduction [in] travelling time.
+C0138	The shop is offering a reduction [of] twenty per cent on all shoes.
+C0140	The teacher has a friendly relationship [with] her pupils.
+C0140	The lesson explained the relationship [between] plants and insects.
+C0141	Too much reliance [on|upon] calculators weakens mental arithmetic.
+C0142	Honey and ginger is an old remedy [for] a cough.
+C0144	The restaurant has a reputation [for] excellent food.
+C0145	The principal turned down the students' request [for] a holiday.
+C0146	The institute carries out research [into|on] tropical diseases.
+C0147	Some insects have developed resistance [to] the common sprays.
+C0148	The players showed great respect [for] the umpire's decisions.
+C0151	His success is the result [of] years of hard work.
+C0152	The heavy rain caused a rise [in] the level of the river.
+C0152	The workers were granted a rise [of] five hundred rupees a month.
+C0153	Washing your hands reduces the risk [of] infection.
+C0153	The leaking gas cylinder was a serious risk [to] the whole building.
+C0156	The villagers joined the search [for] the lost cattle.
+C0157	There is an acute shortage [of] doctors in rural areas.
+C0158	I can see no similarity [between] the two handwritings.
+C0160	The river is the main source [of] water for the town.
+C0162	We wish you every success [in] your new career.
+C0163	The explorers carried a week's supply [of] food.
+C0165	The whole village felt deep sympathy [for] the widow.
+C0166	The boy showed an early talent [for] mimicry.
+C0167	In Rajasthan he acquired a taste [for] spicy food.
+C0167	Our neighbour has excellent taste [in] furniture.
+C0168	The government has reduced the tax [on] medicines.
+C0169	Prices have a tendency [to] rise before festivals.
+C0170	Plastic waste is a serious threat [to] marine life.
+C0170	The village lives under the constant threat [of] floods.
+C0171	The child is receiving treatment [for] asthma.
+C0171	The society campaigns against the cruel treatment [of] animals.
+C0172	The latest trend [in] children's books is the picture story.
+C0173	The farmers have had trouble [with] wild elephants this year.
+C0174	The people have lost their trust [in] the old leaders.
+C0175	The course gives students a basic understanding [of] how computers work.
+C0176	India's victory [over] the champions surprised everyone.
+C0177	The minister gave his views [on|about] the new education policy.
+C0177	Our hotel room had a splendid view [of] the mountains.
+C0178	The President's visit [to] the flood-hit areas lasted two days.
+C0179	Walking is a pleasant way [of] keeping fit.
+C0179	Email is the quickest way [of] sending documents.
+C0180	The shopkeeper was the only witness [to] the robbery.
+C0181	The lake attracts an abundance [of] bird life in winter.
+C0182	The children had a great affection [for] their old nurse.
+C0183	Bengali has a close affinity [with] Assamese.
+C0184	The treaty created an alliance [between] the two kingdoms.
+C0185	She has always had a burning ambition [for] success on the stage.
+C0186	There is no known antidote [to|for] this poison.
+C0187	The villagers made no secret of their antipathy [to|towards] the new landlord.
+C0188	The long walk gave us a good appetite [for] dinner.
+C0189	The test measures a child's aptitude [for] mathematics.
+C0190	The builder could give no assurance [of] finishing the work on time.
+C0191	The old sailor never lost his attachment [to] the sea.
+C0192	The teacher keeps a record of every pupil's attendance [at] school.
+C0193	Many children have an aversion [to] bitter medicine.
+C0194	Young children have an astonishing capacity [for] learning languages.
+C0196	The nurse was full of compassion [for] the wounded soldiers.
+C0197	The airline paid compensation [for] the lost luggage.
+C0198	There is keen competition [for] places in the best colleges.
+C0199	Strict compliance [with] traffic rules would save many lives.
+C0200	The minister sent his condolences [on] the death of the great singer.
+C0201	The new classrooms were built in conformity [with|to] the government's plan.
+C0202	Out of consideration [for] the patients, visitors are asked to speak softly.
+C0203	The soldier showed his contempt [for] danger by walking calmly across the field.
+C0204	After a week of hospital food, he had a craving [for] his mother's cooking.
+C0205	The cold weather brought a drop [in] the number of visitors.
+C0206	The last ten years have seen a steady growth [in] the population of the town.
+C0207	The nurse was awarded a medal for her devotion [to] the sick.
+C0208	The coach praised the team's dedication [to] daily practice.
+C0209	The dog's loyalty [to] its master was touching.
+C0210	Such dirty streets are a disgrace [to] the city.
+C0211	The cat showed its dislike [of|for] water by leaping out of the tub.
+C0212	She could not hide her distaste [for] gossip.
+C0213	Experts have expressed doubt [about~as to] the safety of the old bridge.
+C0214	Every citizen owes a duty [to|towards] the country.
+C0215	The duty [on] imported cars is very high.
+C0216	The forest guard told us of his narrow escape after an encounter [with] a bear.
+C0218	Reading was her only escape [from] the dullness of village life.
+C0219	The pupils' esteem [for] their old headmaster never faded.
+C0220	Students from poor families may claim exemption [from] the examination fee.
+C0222	The job requires some familiarity [with] computers.
+C0223	Grandmother has a special fondness [for] her youngest grandchild.
+C0224	The minister had a genius [for] remembering names.
+C0225	The flood victims showed their gratitude [to] the volunteers.
+C0226	The new building is in perfect harmony [with] the old ones around it.
+C0227	Gandhiji's hatred [of] violence shaped the freedom movement.
+C0228	Heavy luggage is a hindrance [to] a traveller.
+C0229	The older members made no secret of their hostility [to|towards] the new rules.
+C0231	Low prices give farmers little incentive [to] grow more.
+C0232	The public's indifference [to] the litter in the streets is depressing.
+C0233	The judge will head the inquiry [into] the collapse of the bridge.
+C0234	He left the town with the intention [of] never returning.
+C0235	The newspaper published an interview [with] the winning captain.
+C0236	The summer camp was my first introduction [to] mountain climbing.
+C0237	There can be no justification [for] cruelty to animals.
+C0238	The puppy soon took a liking [for|to] the postman.
+C0239	The soldier at the border had a deep longing [for] home.
+C0240	The king's greed [for] gold was his ruin.
+C0241	The dismissed clerk bore malice [towards|toward|against] his former employer.
+C0242	Our bowlers were no match [for] their batsmen.
+C0243	The judge showed mercy [to|towards] the young offender.
+C0244	Though he lives in Mumbai, he is a native [of] Kashmir.
+C0245	The floods showed the necessity [for|of] a stronger embankment.
+C0246	The garden was ruined by years of neglect [of] the trees and hedges.
+C0247	The army demands complete obedience [to] orders.
+C0248	Having borrowed the money, he felt an obligation [to] his uncle.
+C0249	The plan was dropped because of the villagers' opposition [to] the new factory.
+C0250	The school runs the canteen in partnership [with] a local bakery.
+C0251	A good nurse must have patience [with] difficult patients.
+C0252	After a long war, the two states are finally at peace [with] each other.
+C0254	The new headmistress soon won popularity [with|among] the pupils.
+C0255	A famous historian wrote the foreword [to] the book.
+C0256	The law forbids prejudice [against] any person on grounds of religion.
+C0257	The streets were decorated in preparation [for] the festival.
+C0258	The border incident was only a pretext [for] war.
+C0259	Experience in teaching is a necessary qualification [for] this job.
+C0261	The expedition set out on a quest [for] the source of the river.
+C0262	The driver showed little regard [for] the safety of his passengers.
+C0265	The boy was full of remorse [for] having hurt his friend.
+C0266	There is a close resemblance [between] the two sisters.
+C0267	The defeated king swore to take revenge [on] his enemies.
+C0268	The author is writing a sequel [to] her first novel.
+C0269	Do not become a slave [to|of] your mobile phone.
+C0270	The defeat was a blot [on] the team's fine record.
+C0271	Our school has a subscription [to] three daily newspapers.
+C0272	The board has not yet chosen a successor [to] the retiring chairman.
+C0273	The eldest son was heir [to] the family estate.
+C0274	The villagers showed no surprise [at] the stranger's arrival.
+C0275	The guard's suspicion [of] the stranger proved to be justified.
+C0276	The plate of sweets on the table was too great a temptation [to] the hungry children.
+C0277	The beautiful temple is a testimony [to] the skill of its builders.
+C0278	By selling the plans to the enemy, the officer became a traitor [to] his regiment.
+C0280	Many old people become victims [of] fraud.
+C0281	The project was abandoned for want [of] money.
+C0282	Even at eighty, she has not lost her zest [for] life.
+C0283	The tourists hoped for a glimpse [of] a tiger.
+C0284	A translator needs a perfect mastery [of] two languages.
+C0285	My grandfather is in the habit [of] rising at five.
+C0287	Cycling is a cheap means [of] getting to work.
+C0288	A high temperature is a common symptom [of] influenza.
+C0289	Success in this game is largely a question [of] practice.
+C0290	Nobody has yet found a solution [to] the problem of plastic waste.
+C0291	The electricity board has sent us a bill [for] nine hundred rupees.
+C0293	The headmaster had a meeting [with] the parents about the new timetable.
+C0294	The shopkeeper is honest in all his dealings [with] his customers.
+C0295	On the wall hung a map [of] India.
+C0296	We are reading a play [by] Shakespeare this term.
+C0297	The professor delivered a lecture [on|about] the history of Indian railways.
+C0298	The report shows a fall [in] the number of road accidents.
+C0299	There is a great demand [for] trained nurses.
+C0300	The court has ordered a ban [on] loudspeakers after ten at night.
+C0301	The villagers have complete confidence [in] their new doctor.
+C0302	Have you sent a reply [to] the invitation?
+# ---- Partitive / N + of + N
+G0083	The college offers a wide range [of] courses.
+G0083	The market sells a broad range [of] spices from every part of India.
+I0003	The watchman carried a large bunch [of] keys.
+I0012	A flock [of] sheep was grazing on the hillside.
+I0012	A swarm [of] bees settled on the mango tree.
+I0018	The child spent his pocket money on a bar [of] chocolate.
+I0023	Knowing that the children were safe gave the parents peace [of] mind.
+I0025	The reporter was waiting for an important piece [of] news.
+I0028	Before buying the house, we discussed the pros and cons [of] living so far from the city.
+I0028	The class debated the pros and cons [of] school uniforms.
+I0030	Clean air and water are essential to a good quality [of] life.
+I0031	The two governments have begun a new round [of] talks.
+I0034	Without a compass, he had to rely on his sense [of] direction.
+I0037	Education usually leads to a higher standard [of] living.
+I0037	The standard [of] living in the villages has improved since the canal was built.
+I0038	In her present state [of] mind, she should not be left alone.
+L0006	A large number [of] students took part in the march.
+L0006	The recipe needs only a small amount [of] sugar.
+# ---- Phrasal-prepositional verbs (the row's meaning is shown as a cue)
+D0013	After a long engagement, the actor broke up [with] his fiancée.
+D0031	At first my father opposed the trip, but he has come round [to~around to] our way of thinking.
+D0038	For the school play, Ravi dressed up [as] an old sage.
+D0041	Many poor children drop out [of] school to help their parents.
+D0045	The two partners fell out [with] each other over money.
+D0053	It is hard to get by [on] such a small pension.
+D0058	The teacher never gives in [to] pressure from parents.
+D0085	Pupils must log in [to~on to~into~onto] the school website to see their marks.
+D0085	I could not log [in|on~into~onto] to my email this morning because I had forgotten the password.
+D0095	The family will move out [of] the old house next month.
+E0005	Once you have signed the contract, you cannot back out [of] it.
+E0008	Before the tour of France, the team brushed up [on] their French.
+E0012	The nurse told the patient to carry on [with] the same medicine.
+E0013	On Sunday I shall catch up [on] the letters I ought to have answered.
+E0016	The inspector comes every month to check up [on] the work of the school.
+E0018	The new manager comes across [as] a friendly, sensible person.
+E0020	Half the team has come down [with] influenza.
+E0021	The umpire came in [for] a good deal of blame after the match.
+E0022	The explorers came up [against] a wall of ice.
+E0023	Nobody could come up [with] a better suggestion.
+E0025	The government has promised to crack down [on] tax evasion.
+E0026	The doctor told him to cut down [on] fried food.
+E0028	Many countries have done away [with] the death penalty.
+E0030	My aunt often drops in [on] us on Sunday evenings.
+E0032	He refuses to face up [to] the fact that he is no longer young.
+E0033	If the shop fails, she can always fall back [on] her teaching experience.
+E0036	I missed the meeting; could you fill me in [on] what was decided?
+E0036	The secretary filled the new member [in] on the rules of the club.
+E0037	The new boy soon fitted in [with] the rest of the class.
+E0038	The new teacher gets on [with~along with] all her colleagues.
+E0038	Do you get [along|on] with your neighbours?
+E0040	The boy thought he could get away [with] copying, but the teacher noticed.
+E0041	After the interval, let us get back [to] the main subject.
+E0042	It is time we got down [to] some serious revision.
+E0044	The headmaster told the staff to get on [with] the preparations for sports day.
+E0045	She tried to get out [of] attending the dull meeting.
+E0047	I have been meaning to mend the fence, but I have not got round [to~around to] it.
+E0049	The teacher explained it three times, but she could not get through [to] the boy.
+E0050	After three failures, the coach almost gave up [on] the young bowler.
+E0051	The committee decided to go along [with] the chairman's proposal.
+E0052	A gentleman never goes back [on] a promise.
+E0057	In spite of the danger, the climbers went through [with] their plan.
+E0064	The little boy had to run to keep up [with] his father.
+E0065	The book describes the events that led up [to] the Revolt of 1857.
+E0065	In the weeks leading [up] to the examination, the library was always full.
+E0066	The young batsman has lived up [to] his father's reputation.
+E0069	When I look back [on] my school days, I remember them fondly.
+E0070	We should never look down [on] those who do manual work.
+E0072	The children are looking forward [to] the summer holidays.
+E0073	The doctor promised to look in [on] the patient again in the evening.
+E0075	Drivers should look out [for] children near the school gate.
+E0077	Young cricketers look up [to] the great players of the past.
+E0079	The team played hard in the second half to make up [for] their earlier mistakes.
+E0080	The new hotel does not measure up [to] the standards we expected.
+E0082	The boy bravely owned up [to] his mistake.
+E0085	The injured runner had to pull out [of] the race.
+E0086	The boy would never have stolen the mangoes if his friends had not put him up [to] it.
+E0087	The teacher put the boy's poor marks down [to] laziness.
+E0088	Passengers have to put up [with] long delays during the fog.
+E0090	Halfway through the journey, the car ran out [of] petrol.
+E0096	Thirty students have signed up [for] the computer course.
+E0098	You must learn to stand up [for] your rights.
+E0103	A good doctor never talks down [to] his patients.
+E0105	When I think back [to] that summer, I can still smell the mangoes.
+E0108	I shall be very late tonight, so please do not wait up [for] me.
+E0108	The anxious mother waited [up] for her son until midnight.
+E0109	The hero of the story walks out [on] his family to seek his fortune.
+E0110	Swimmers should watch out [for] strong currents.
+E0111	All these small expenses add up [to] a large sum.
+E0113	In the end, success boils down [to] hard work.
+E0118	I hate visiting the dentist, so let us get it over [with] quickly.
+E0119	The whole of Saturday was given over [to] cleaning the house.
+E0126	Thieves made away [with] the temple jewels during the night.
+E0127	The trader tried to pass the glass beads off [as] diamonds.
+E0134	The vice-captain will stand in [for] the injured captain.
+E0135	A true friend sticks up [for] you when others criticise you.
+E0136	The son took the business over [from] his father.
+E0136	Mrs Rao will take [over] from Mr Das as class teacher next term.
+# ---- Phrasal verbs with an adverb particle (the row's meaning is shown as a cue)
+D0001	The management backed [down] when the workers threatened to strike.
+D0002	The figures back [up] the scientist's claim.
+D0003	I lost a week's work because I had not backed [up] my documents.
+D0004	The boxer blacked [out] for a few seconds after the punch.
+D0005	Could you blow [up] the tyres of my bicycle?
+D0006	The soldiers blew [up] the bridge to stop the enemy.
+D0007	The talks between the two sides broke [down] over the question of wages.
+D0008	The washing machine has broken [down] again.
+D0009	The report breaks the total cost [down] into wages, materials and transport.
+D0010	Someone broke [in] and stole the computers while the office was closed.
+D0011	The girl broke [off] her engagement a week before the wedding.
+D0012	The Second World War broke [out] in 1939.
+D0014	What brought [about] this sudden change in his behaviour?
+D0015	The good harvest helped to bring [down] the price of rice.
+D0016	The date of the examination has been brought [forward] by a week.
+D0017	The widow worked hard to bring [up] her three children.
+D0018	The matter was brought [up] at the last staff meeting.
+D0019	The manager is out; could you call [back] after lunch?
+D0020	The union has called [off] the strike.
+D0021	The nurse tried to calm the frightened child [down].
+D0022	The band carried [on] playing in spite of the rain.
+D0023	The scientists carried [out] a series of experiments.
+D0024	After a month in hospital, she has a lot of lessons to catch [up] on.
+D0025	The guests checked [in] at the hotel late at night.
+D0026	Guests are requested to check [out] before eleven o'clock.
+D0027	Before buying the old car, have a mechanic check it [out].
+D0028	A visit from her friends cheered the patient [up].
+D0029	Please clear [up] the mess in the kitchen before you leave.
+D0030	The truth about the missing money came [out] at last.
+D0032	I am sorry I cannot come; something urgent has come [up].
+D0033	The editor crossed [out] the last sentence of the report.
+D0034	The doctor advised him to cut [down] the amount of salt he eats.
+D0035	The telephone was cut [off] because the bill had not been paid.
+D0036	The young couple bought an old cottage and did it [up].
+D0037	The court case dragged [on] for years.
+D0039	The old man dropped [off] in his armchair after lunch.
+D0040	Could you drop this parcel [off] at the post office on your way?
+D0042	Shall we cook tonight or eat [out]?
+D0043	If you go on spending like this, you will end [up] penniless.
+D0044	Their plan fell [apart] when the money ran short.
+D0046	The sale of the house fell [through] because the buyer changed his mind.
+D0047	It took the detective a week to figure [out] who had stolen the necklace.
+D0048	Fill [in] the blanks with suitable prepositions.
+D0049	Every applicant must fill [out] a form in triplicate.
+D0050	The attendant filled [up] the tank of the car.
+D0051	The police are trying to find [out] who started the fire.
+D0052	A good teacher knows how to get difficult ideas [across] to young children.
+D0054	Everyone got [up] when the national anthem was played.
+D0055	The shop is giving [away] a free pen with every notebook.
+D0056	The spy's nervous manner gave him [away] at the border.
+D0057	Have you given [back] the book you borrowed from the library?
+D0059	After twenty miles the old engine finally gave [out].
+D0060	She gave [up] her job to look after her sick mother.
+D0061	The puzzle was so hard that I gave [up] after an hour.
+D0063	A bomb went [off] near the railway station.
+D0064	Do not eat that fish; it has gone [off].
+D0066	The festival goes [on] for ten days.
+D0067	My parents rarely go [out] in the evenings.
+D0068	Suddenly all the lights went [out].
+D0069	What do you want to be when you grow [up]?
+D0070	The minister handed [in] his resignation this morning.
+D0071	Volunteers were handing [out] food packets to the flood victims.
+D0072	The line is busy; would you like to hang [on]?
+D0073	The boys hang [out] near the tea stall after school.
+D0074	Take off your wet coat and hang it [up] behind the door.
+D0075	Could you hold [on] for a moment while I find a pen?
+D0076	Two masked men held [up] the bank yesterday.
+D0077	Tell the children to hurry [up]; the bus is waiting.
+D0078	Walk more slowly; the little ones cannot keep [up].
+D0079	The festival will kick [off] with a concert on Friday evening.
+D0080	Our team was knocked [out] in the first round of the tournament.
+D0081	Many workers were laid [off] when the orders stopped coming.
+D0082	The selectors left [out] the best bowler in the side.
+D0083	The team captain never lets his supporters [down].
+D0084	The doctor asked the patient to lie [down] on the couch.
+D0086	The sign on the mountain road warned drivers to look [out] for falling rocks.
+D0087	If you do not know the telephone number, look it [up] in the directory.
+D0088	Things are looking [up] for the tea industry after two bad years.
+D0089	In the fog we could just make [out] the shape of a ship.
+D0090	The whole story was made [up]; none of it was true.
+D0091	The brothers shook hands and made [up] after their quarrel.
+D0092	Eleven players make [up] a cricket team.
+D0093	The clerk mixed [up] the two parcels and sent each to the wrong address.
+D0094	The new tenants will move [in] on the first of the month.
+D0096	The old king passed [away] peacefully in his sleep.
+D0097	When you have read the notice, please pass it [on] to the next class.
+D0098	The sight of blood made her pass [out].
+D0099	The farmer could not pay [back] the money he had borrowed.
+D0100	The months of practice paid [off] when she won the gold medal.
+D0101	It took them twenty years to pay [off] the loan on the house.
+D0102	The school bus picks [up] the children at half past seven.
+D0103	The mother picked [up] the crying baby and comforted it.
+D0104	Children pick [up] new games very quickly.
+D0105	The wind picked [up] in the afternoon, and the kites flew high.
+D0106	The captain played [down] his own part in the victory.
+D0107	The guide pointed [out] the oldest building in the town.
+D0108	The driver pulled [over] to let the ambulance pass.
+D0109	The clerk put [away] the files and locked the cupboard.
+D0110	Several members put [forward] suggestions for raising money.
+D0111	The long queue put many people [off], and they went home.
+D0112	The meeting has been put [off] until next Friday.
+D0113	The school is putting [on] a play at the end of term.
+D0114	The actor put [on] a false beard for the part.
+D0115	Please put [out] the lamp before you go to bed.
+D0116	Friends in Delhi put us [up] for the weekend.
+D0117	The council has put [up] a statue of the poet in the park.
+D0118	The doctor could not rule [out] the possibility of an infection.
+D0119	Time ran [out] before I could finish the last question.
+D0120	By noon the bakery had sold [out] of bread.
+D0121	The illness set him [back] several months in his studies.
+D0122	The pilgrims set [off] on their long journey before sunrise.
+D0123	The minister's remark set [off] a storm of protest.
+D0124	The engineers set [up] the equipment before the experiment.
+D0125	The noisy class settled [down] when the headmaster walked in.
+D0126	The little girl was eager to show [off] her new bicycle.
+D0127	We waited an hour, but the plumber never showed [up].
+D0128	The engineers shut [down] the machine for repairs.
+D0129	The illness has slowed him [down] a good deal.
+D0130	It took the clerk all morning to sort [out] the old files.
+D0131	If you disagree with the plan, now is the time to speak [up].
+D0132	The new machines have speeded [up] the work of the factory.
+D0133	The class split [up] into four groups for the project.
+D0134	Among the many essays, hers stood [out] for its clear style.
+D0135	The children were allowed to stay [up] until midnight on New Year's Eve.
+D0136	The chairman stepped [down] after twenty years in office.
+D0137	Please turn [off] the tap; water is being wasted.
+D0138	It was getting dark, so she switched [on] the lamp.
+D0139	The shoes were too tight, so I took them [back] to the shop.
+D0140	The lecture was so long that the students could not take it all [in].
+D0141	Fasten your seat belts; the aircraft is about to take [off].
+D0142	The new mobile phone really took [off] and sold a million in a month.
+D0143	She took a week [off] to look after her mother.
+D0144	The hotel takes [on] extra staff during the tourist season.
+D0145	The young lawyer took [on] the case that nobody else wanted.
+D0146	When the manager retires, his deputy will take [over].
+D0147	Many people take [up] yoga to keep fit.
+D0148	Homework takes [up] most of my evening.
+D0149	Do not throw [away] this chance to study abroad.
+D0150	The pupils tidied [up] the classroom after the party.
+D0151	Try the shoes [on] before you buy them.
+D0152	The school is trying [out] a new timetable this term.
+D0153	The bank turned [down] his request for a loan.
+D0154	The room is too hot; could you turn the heater [down]?
+D0155	A large crowd turned [out] to watch the parade.
+D0156	The stranger turned [out] to be an old friend of my father's.
+D0157	It is rather cold in here; shall I turn the heating [up]?
+D0158	The missing keys turned [up] under the sofa.
+D0159	The noise of the storm woke the whole household [up].
+D0160	Mother warmed [up] the leftover rice for supper.
+D0162	Looking after six children wears her [out] by evening.
+D0163	Their plan to start a shop did not work [out].
+D0164	The players work [out] for two hours before breakfast.
+D0165	The detective soon worked [out] who the thief was.
+D0166	The policeman wrote [down] the number of the car.
+D0167	The treasurer checked the figures twice, but they would not add [up].
+D0168	He was too shy to ask the girl [out].
+D0169	The angry crowd backed [off] when the police arrived.
+D0170	Later events bore [out] the truth of her warning.
+D0171	The widow bore [up] bravely after her loss.
+D0172	A sudden gust of wind blew [out] the lamp.
+D0173	Stay indoors until the storm blows [over].
+D0174	Watch the pan, or the soup will boil [over].
+D0175	One province broke [away] and formed a separate state.
+D0176	The army broke [through] the enemy's lines at dawn.
+D0178	The crowd was broken [up] by a sudden shower of rain.
+D0179	His small shop brings [in] about twenty thousand rupees a month.
+D0180	The crisis brought [out] the best in her.
+D0181	At first he refused, but we soon brought him [round|around] to our point of view.
+D0182	Overwork brought [on] a serious illness.
+D0183	Nobody expected the young team to win, but they brought it [off] in style.
+D0184	Three shops burnt [down] before the fire brigade arrived.
+D0185	The dry leaves were burnt [up] in a few minutes.
+D0186	If you work day and night like this, you will burn yourself [out].
+D0187	When she heard that her dog had been found, the little girl burst [out] crying.
+D0188	Speculators bought [up] all the land near the new airport.
+D0189	When the child's fever rose, the parents called [in] a doctor.
+D0191	Thousands of young men were called [up] during the war.
+D0192	The young actress carried [off] the difficult role with great confidence.
+D0193	Do not get carried [away] by the salesman's promises.
+D0194	The unfinished business was carried [over] to the next meeting.
+D0195	Only strong leadership could carry such reforms [through].
+D0196	The snake casts [off] its old skin every year.
+D0197	The teacher explained the trick twice before the class caught [on].
+D0198	The watchman told the idle boys to clear [off|out].
+D0199	After the party, we cleared [away] the rubbish from the lawn.
+D0200	Many small cinemas have closed [down] in recent years.
+D0201	Nobody knows how the mistake came [about].
+D0202	We were about to give up when a bus came [along].
+D0204	Why not come [round|around] for tea on Sunday?
+D0205	The injured cyclist fainted and did not come [to] for several minutes.
+D0206	The police appealed for anyone who had seen the accident to come [forward].
+D0207	The swallows come [back] to the same nest every spring.
+D0208	The cheap toy came [apart] the first time the child played with it.
+D0209	Several old houses came [down] in the earthquake.
+D0210	Long hair for men came [in] during the 1960s.
+D0211	You must come [over] and see our new house one evening.
+D0212	Let him cool [down] before you try to reason with him.
+D0213	I do not want to play cards tonight, so you can count me [out].
+D0214	The officials tried to cover [up] the loss of the files.
+D0215	The drowning man cried [out] for help.
+D0216	A lorry cut [in] sharply in front of our car.
+D0218	The butcher cut [up] the meat into small pieces.
+D0219	The dinosaurs died [out] millions of years ago.
+D0219	Many old customs are dying [out] in the villages.
+D0221	The lecture was so dull that several students dozed [off].
+D0223	The child drew [back] in fear when the dog barked.
+D0224	The speaker drew [out] his talk for nearly two hours.
+D0225	On Republic Day the whole town dresses [up] in its best clothes.
+D0226	The villagers lit fires to drive the wild elephants [away|out|off].
+D0227	I shall drop [by|in|round] tomorrow to return your book.
+D0228	In a year of drought, even the largest rivers dry [up].
+D0229	Wait until the traffic eases [off] before you set out.
+D0230	The sound of the footsteps slowly faded [away].
+D0231	Sales of woollen clothes fall [off] in summer.
+D0232	The two friends fell [out] over a trifling matter.
+D0233	The soldiers were ordered to fall [in] for inspection.
+D0234	If you miss too many classes, you will fall [behind].
+D0235	Under heavy fire, the troops fell [back] to the river.
+D0236	The vase fell [over] and broke.
+D0237	The carpenter fixed [up] the broken shelf in no time.
+D0238	The doctor followed [up] the treatment with a second visit.
+D0241	The driver stopped the bus and told everyone to get [out].
+D0242	We hope to get [away] to the hills for a few days in May.
+D0243	What time did you get [back] from the wedding last night?
+D0244	How is the new boy getting [along] at school?
+D0245	In business, those who take risks often get [ahead].
+D0246	Since his accident, the old man gets [about|around] with the help of a stick.
+D0247	Do not let one bad result get you [down].
+D0248	The old classmates get [together] once a year.
+D0249	The besieged town finally gave [in] to the enemy.
+D0250	The fire gave [off] thick black smoke.
+D0251	Drivers on the side road must give way [to] traffic on the main road.
+D0252	The pain will go [away] if you rest for a while.
+D0253	After the holidays the children went [back] to school.
+D0256	New blocks of flats are going [up] all over the town.
+D0257	The ship struck a rock and went [under] within minutes.
+D0258	The postman goes [round|around] the village every morning.
+D0259	The retiring captain handed [over] the keys of the club to his successor.
+D0260	These stories have been handed [down] from generation to generation.
+D0261	Do not hang [about|around] in the corridor; go to your classroom.
+D0262	When volunteers were called for, nobody hung [back].
+D0263	The judge heard the witness [out] without interrupting once.
+D0264	When the shop is busy, the owner's son helps [out] at the counter.
+D0265	When the bully pushed him, the small boy hit [back].
+D0266	The police struggled to hold [back] the crowd.
+D0268	The buyers decided to hold [off] until prices fell.
+D0269	The decision has been held [over] until the chairman returns.
+D0270	The two sides met again to iron [out] their differences.
+D0271	The student jotted [down] a few notes during the talk.
+D0272	If you keep [on] trying, you are sure to succeed.
+D0273	The doctor advised him to keep [away] from crowded places.
+D0274	The witness was accused of keeping [back] important facts.
+D0275	The notice on the gate said, 'Private land: keep [out].'
+D0275	Draw the curtains to keep [out] the afternoon sun.
+D0276	Speak softly and keep your voice [down]; the baby is asleep.
+D0277	The boys who had not done their homework were kept [in] after school.
+D0278	The noisy customers were kicked [out] of the restaurant.
+D0280	Let us knock [off] early today and go to the match.
+D0282	A wise man lays [by|aside] something for his old age.
+D0283	She laid [out] her clothes for the journey on the bed.
+D0284	In their hurry to catch the train, they left the tickets [behind].
+D0285	Since it was his first offence, the headmaster let the boy [off].
+D0287	The guard would not let us [in] without a pass.
+D0288	We shall start as soon as the storm lets [up].
+D0289	The passengers lined [up] to board the bus.
+D0290	The poet is dead, but his songs live [on].
+D0291	The dangerous prisoner was locked [up] for life.
+D0292	A crowd looked [on] as the firemen fought the blaze.
+D0293	The lawyer looked [over] the agreement before we signed it.
+D0294	Hearing footsteps behind her, she looked [round|around].
+D0295	Looking [back], I see that leaving the village was a mistake.
+D0295	The old soldier often looks [back] on his army days with pride.
+D0296	The nurse looks [in] every evening to check on the old lady.
+D0297	A good farmer looks [ahead] and stores grain for a bad year.
+D0298	The boys made [off] as soon as they saw the gardener.
+D0299	Before he died, the old man made [over] all his land to his daughter.
+D0300	There was no bread, so we had to make do [with] rice.
+D0301	The teacher mapped [out] the term's work for the class.
+D0302	If you leave early, you will miss [out] on the fireworks.
+D0303	The printer missed [out] a whole paragraph from the article.
+D0304	The flat is empty because the last tenants moved [out] a month ago.
+D0305	The gypsies stayed for a week and then moved [on].
+D0306	The police have narrowed [down] the search to two streets.
+D0307	The secretary noted [down] the names of all those present.
+D0308	Employees may opt [out] of the pension scheme if they wish.
+D0309	It was getting dark, so the workmen packed [up] and went home.
+D0310	I was sitting at the window, watching the people pass [by].
+D0311	The elections passed [off] without any trouble.
+D0312	Though he was the most senior clerk, he was passed [over] for promotion.
+D0313	The roof was patched [up] with sheets of tin until it could be properly mended.
+D0314	The tenant was told to pay [up] or leave the house.
+D0315	The government plans to phase [out] the use of plastic bags.
+D0316	Unanswered letters piled [up] while he was ill.
+D0317	The reporters could not pin the minister [down] on the date of the election.
+D0318	The radio will not work until you plug it [in].
+D0319	After the earthquake, offers of help poured [in] from every state.
+D0320	We could not play because the rain was pouring [down].
+D0321	Although the path was steep, the pilgrims pressed [on] towards the shrine.
+D0322	The clerk printed [out] the list of successful candidates.
+D0323	The dangerous wall will have to be pulled [down].
+D0324	The driver pulled [up] at the traffic lights.
+D0325	The patient was very ill, but good nursing helped him to pull [through].
+D0326	Few people thought she could win the election, but she pulled it [off].
+D0327	The villagers pulled [together] to rebuild the school after the flood.
+D0328	Each month he puts [by|aside] part of his salary for his daughter's education.
+D0330	The workers put [in] ten hours a day to finish the bridge on time.
+D0331	The minister put his case [across] very clearly on television.
+D0332	The match has been put [back] to next Saturday because of the rain.
+D0333	The operator put the caller [through] to the right department.
+D0334	The mechanic took the engine apart and put it [together] again.
+D0335	Several members put [forth] arguments against the proposal.
+D0336	Hundreds of people queued [up] outside the cinema.
+D0337	The headmaster read [out] the results at morning assembly.
+D0338	Ring me [up] as soon as you reach home.
+D0339	I must ring [off] now; someone is at the door.
+D0340	The new headmistress was determined to root [out] bullying.
+D0341	The cowboys rounded [up] the cattle before nightfall.
+D0342	The chief guest rounded [off] the evening with a short speech.
+D0343	The teacher rubbed [out] the sums on the blackboard.
+D0344	When the tiger appeared, the villagers ran [away].
+D0345	The old man was run [down] by a speeding motorcycle.
+D0346	The torch will not work; the batteries have run [down].
+D0347	Be careful when you cross, or a car may run you [over].
+D0348	The boys ran [off] when they heard the watchman's whistle.
+D0349	In a few months the young man had run [up] heavy debts.
+D0350	The children saved [up] their pocket money to buy their mother a present.
+D0351	The whole family went to the airport to see her [off].
+D0352	There is no need to get up; I can see myself [out].
+D0353	The bankrupt firm had to sell [off] its lorries.
+D0355	Have you sent [in] your application for the scholarship?
+D0356	The lighthouse sends [out] a beam that can be seen for miles.
+D0357	The shop sent the faulty radio [back] to the makers.
+D0358	The doctors operated quickly before infection could set [in].
+D0360	The traders set [out] their goods on the pavement.
+D0361	The higher court set [aside] the judgment of the lower court.
+D0362	The witness set [down] in writing everything he had seen.
+D0363	The speaker set [forth] his views on education at some length.
+D0364	The hungry boys sat down at the table and set [to].
+D0365	It took the family a few weeks to settle [in] after the move.
+D0366	You pay for the tickets now, and we can settle [up] later.
+D0367	The thief ran through the lanes to shake [off] the policemen chasing him.
+D0368	Before buying a computer, it is wise to shop [around|round].
+D0369	The servant opened the door and showed the visitor [in].
+D0370	The rude man told the hawker to shut [up] and go away.
+D0371	The teacher singled [out] two essays to read to the class.
+D0372	The patient was strong enough to sit [up] in bed.
+D0373	Please sit [down]; the doctor will see you in a moment.
+D0373	The audience sat [down] again after the national anthem.
+D0374	Having done her part, she could sit [back] and watch the others work.
+D0375	The injured captain had to sit [out] the rest of the match.
+D0376	The bank slipped [up] and credited the money to the wrong account.
+D0377	The cat slipped [away] while nobody was looking.
+D0378	Few people dared to speak [out] against the dictator.
+D0379	The contract spells [out] the duties of each partner.
+D0380	The map was spread [out] on the table.
+D0381	Weeds sprang [up] all over the garden after the rain.
+D0382	The government is determined to stamp [out] the disease.
+D0383	How can you stand [by] and watch a child being beaten?
+D0384	The policeman asked the crowd to stand [back] and give the injured man air.
+D0385	The old soldier stood [up] and saluted the flag.
+D0386	The guard stood [aside] to let the minister enter.
+D0387	We started [off|out] for the station before sunrise.
+D0388	With a small loan, she started [up] a tailoring business.
+D0390	When the talks failed, the government stepped [in].
+D0391	The factory has stepped [up] production to meet the demand.
+D0392	The old leader agreed to step [aside] in favour of a younger man.
+D0393	A nail was sticking [out] of the plank.
+D0394	The speech stirred [up] anger among the workers.
+D0395	Before the cyclone, people stocked [up] with candles and food.
+D0396	On the way to Kolkata we stopped [off|over] at Varanasi for a day.
+D0397	The doctor was struck [off] for neglecting his patients.
+D0398	The editor struck [out] the whole paragraph.
+D0399	The band struck [up] a lively tune as the guests arrived.
+D0400	At the end of the lesson, the teacher summed [up] the main points.
+D0401	Many farmers have switched [over] from wheat to vegetables.
+D0402	After the festival, the workers took [down] the decorations.
+D0403	If you take three [away] from ten, seven remains.
+D0404	The boy took his toy car [apart] to see how it worked.
+D0405	The news of her resignation took everyone [aback].
+D0406	With his grey beard, I took the young actor [for] an old man.
+D0407	The dentist took [out] two of her teeth.
+D0408	The partners talked the proposal [over] before signing the agreement.
+D0409	The child was punished for talking [back] to his mother.
+D0410	The crowd tore [down] the posters of the defeated candidate.
+D0411	In a rage, he tore [up] the contract.
+D0412	The storm tore the roof [off] the cowshed.
+D0413	The children were told [off] for picking the flowers.
+D0414	The two paintings are so alike that only an expert can tell them [apart].
+D0415	I need a few days to think [over] your offer.
+D0416	The boys thought [up] a clever excuse for being late.
+D0417	Before you resign, think the matter [through] carefully.
+D0418	It is time to throw [out] these broken chairs.
+D0419	The smell of the rotten fish made him want to throw [up].
+D0420	It took her a week to throw [off] the fever.
+D0421	Could you lend me a little money to tide me [over] until the end of the month?
+D0423	The thieves fled because someone had tipped them [off].
+D0424	The mechanic topped [up] the oil in the engine.
+D0425	The spacecraft touched [down] safely in the desert.
+D0426	After years of searching, she tracked [down] her lost brother.
+D0427	Many people trade [in] their old cars when they buy new ones.
+D0428	She turned [away] so that nobody would see her tears.
+D0429	The climbers were forced to turn [back] by a snowstorm.
+D0430	The driver turned the car [round|around] and drove home.
+D0431	The nurse turned the patient [over] onto his side.
+D0432	The escaped prisoner turned himself [in] to the police.
+D0433	The noisy boys were turned [out] of the library.
+D0434	Remember to turn [out] the lights before you go to bed.
+D0435	The travellers had used [up] all their water by noon.
+D0436	The workers walked [out] when their demand was refused.
+D0437	The villagers lit fires to ward [off] the cold.
+D0438	After dinner the children helped to wash [up].
+D0439	Heavy rain washed [away] the topsoil from the fields.
+D0440	The milkman was fined for watering [down] the milk.
+D0441	The excitement of the new toy soon wore [off].
+D0442	The waves have worn [away] the rocks at the foot of the cliff.
+D0443	The speaker grew tired as the afternoon wore [on].
+D0444	The judge weighed [up] the evidence on both sides.
+D0445	The passengers whiled [away] the long journey telling stories.
+D0446	The new captain soon won the players [over].
+D0447	The company was wound [up] after years of losses.
+D0448	The party began to wind [down] after midnight.
+D0449	The flood wiped [out] three villages.
+D0450	She worked [off] the heavy lunch with a long walk.
+D0451	The speaker worked the crowd [up] into a fury.
+D0452	After the accident, the car was written [off].
+D0453	The doctor wrote [out] a prescription for the patient.
+D0454	Please write [back] as soon as you receive this letter.
+D0455	The reporter wrote [up] the interview for the morning paper.
+D0456	With this lens you can zoom [in] and photograph a bird on a distant tree.
+# ---- Preposition contrasts (each sentence fixes one member of the contrast by its context)
+J0001	There were [about|around] fifty people in the hall.
+J0001	The children ran [about|around] the garden all afternoon.
+J0002	The boy swam [across] the river to the opposite bank.
+J0002	The train passed [through] a long, dark tunnel.
+J0004	We walked [along] the beach from one end to the other.
+J0004	A fallen tree lay [across] the road and blocked the traffic.
+J0005	I shall meet you [at] the bus stop at five.
+J0005	She has lived [in] Chennai all her life.
+J0006	The train leaves [at] half past six.
+J0006	My birthday falls [on] the tenth of May.
+J0006	The school reopens [in] June.
+J0007	What do you usually do [at|on] the weekend?
+J0007	We are going to the hills [at|on] the weekend if the weather holds.
+J0008	Is your father [at] home this evening?
+J0009	The children are [at|in] school until three o'clock every day.
+J0009	The parents' meeting will be held [at|in] the school on Saturday.
+J0010	He joined the army [at] the age of eighteen.
+J0011	[At] the beginning of the lesson, the teacher took attendance.
+J0011	[In] the beginning I found the work hard, but it grew easier.
+J0012	The hero dies [at] the end of the story.
+J0012	We waited an hour for him, and [in] the end we went home.
+J0013	The teacher's desk is [at] the front of the classroom.
+J0013	A tall man sat [in] front of me, and I could not see the screen.
+J0013	Put the suitcase [on] top of the cupboard.
+J0014	The family sat down [at] the table and began to eat.
+J0014	Leave the newspaper [on] the table when you have read it.
+J0015	My mother is [at] work until five every day.
+J0015	The manager has gone to Delhi [on] business.
+J0016	The flight was cancelled because [of] fog.
+J0016	His failure was due [to] carelessness.
+J0016	Owing [to] the strike, no buses are running today.
+J0017	The sun disappeared [behind] a cloud.
+J0017	The latecomers found seats [at] the back of the hall.
+J0017	The children sat [in] the back of the car.
+J0018	Come and sit [beside|by~next to] me on the sofa.
+J0018	[Besides] cricket, he plays football and hockey.
+J0019	The Rajdhani Express runs [between] Delhi and Mumbai.
+J0019	The prize money was divided [among|amongst] the five winners.
+J0020	You must hand in your essays [by] Friday at the latest.
+J0020	The shop stays open [until|till] nine o'clock every night.
+J0021	The window was broken [by] a naughty boy.
+J0021	The burglar opened the lock [with] a piece of wire.
+J0022	We travelled to Agra [by] train.
+J0022	The pilgrims came all the way [on] foot.
+J0023	[By] the time the doctor arrived, the patient had recovered.
+J0023	[By] the time you receive this letter, I shall be in London.
+J0024	[Despite|Notwithstanding~In spite of] his injury, he finished the race.
+J0024	In spite [of] the heavy rain, the match went on.
+J0025	Nobody spoke [during] the meal.
+J0025	The telephone rang twice [during~in] the night.
+J0026	All the boys [except|but~apart from~except for] Rahul passed the test.
+J0026	[Apart|Aside] from a slight headache, I feel quite well.
+J0027	We waited at the station [for] three hours.
+J0027	Several people fell asleep [during] the lecture.
+J0028	It has been raining [for] three days without a break.
+J0028	I have not seen him [since] last Christmas.
+J0029	The office is open [from] nine to five.
+J0029	The festival lasts from Monday [to|till|until] Saturday.
+J0030	The children are playing [in] the garden.
+J0030	The frog jumped [into] the pond with a splash.
+J0031	My aunt lives [at] 24 Church Road.
+J0031	There is a good bookshop [in|on] Park Street.
+J0032	There is an old armchair [in] the corner of the room.
+J0032	The bus stops [at|on] the corner of our street.
+J0033	It is dangerous to play cricket [in|on] the street.
+J0033	I met an old friend [in|on] the street yesterday.
+J0034	Hurry up; the train will leave [in] ten minutes.
+J0034	The form must be returned [within] a week of the date of issue.
+J0034	[After] three days in hospital, he was allowed to go home.
+J0035	We went to the station [in] a taxi.
+J0035	There were fifty passengers [on] the bus.
+J0036	Who is the man [in] this photograph?
+J0036	The answer is given [on] page forty.
+J0037	[In] case of fire, break the glass and press the button.
+J0037	In case [of] difficulty, telephone this number.
+J0038	The notice was written [in] Hindi and English.
+J0038	She answered [in] a low voice.
+J0039	After the accident he spent a month [in] hospital.
+J0039	My grandfather is [in] hospital for an operation on his eye.
+J0040	The form must be completed [in] ink.
+J0040	Sign your name [with] a ballpoint pen.
+J0041	Nobody can tell what will happen [in] the future.
+J0041	[In] future, please ask before you borrow my bicycle.
+J0042	The milkman comes early [in] the morning.
+J0042	Owls hunt [at] night.
+J0042	The match will be played [on] Sunday afternoon.
+J0043	Kashmir is [in] the north of India.
+J0044	The children love playing [in] the rain.
+J0044	We rested [in] the shade of a banyan tree.
+J0045	There was not a cloud [in] the sky.
+J0045	The children sat cross-legged [on] the floor.
+J0046	Luckily we reached the station just [in] time to catch the train.
+J0046	The express always leaves [on] time, exactly as the timetable says.
+J0047	My brother works [as] a guide during the holidays.
+J0047	He swims [like] a fish.
+J0048	Is there a bank [near] here?
+J0048	In class I sit next [to] my best friend.
+J0049	The cat is asleep [on] the roof.
+J0049	The monkey leapt from the tree [onto|on to] the wall.
+J0050	The family is away [on] holiday in Kerala.
+J0050	Where did you go [on] holiday last year?
+J0051	Our classroom is [on] the second floor.
+J0051	The doctor's clinic is [on] the ground floor of the building.
+J0052	The post office is [on] the left, next to the bank.
+J0052	At the crossroads, turn [to] the right.
+J0053	A large clock hangs [on] the wall of the hall.
+J0053	There is a hole [in] the wall through which the mice come.
+J0054	We stopped for tea [on] the way to Shimla.
+J0054	Please move your chair; it is [in] the way.
+J0055	We watched the final [on] television.
+J0055	She has been [on] the phone for an hour.
+J0056	The chemist's shop is directly [opposite] the hospital.
+J0056	The teacher stood [in] front of the class.
+J0057	She took the letter out [of] the envelope.
+J0057	The children were playing [outside] the house.
+J0058	The aeroplane flew high [above] the clouds.
+J0058	She spread a clean cloth [over] the table.
+J0059	It is twenty minutes [past] nine.
+J0059	The bus leaves at a quarter [to] eight.
+J0060	This cloth is [for] cleaning the windows.
+J0060	I went to the market [to] buy vegetables.
+J0061	We walked [to] the temple and offered prayers there.
+J0061	The child ran [towards|toward] his mother with open arms.
+J0062	The puppy was hiding [under|beneath|underneath] the table.
+J0062	Miners work far [below|beneath|under] the surface of the earth.
+J0063	Many villagers died [of|from] cholera that year.
+J0063	The soldier died [from|of] his wounds.
+J0063	Bhagat Singh died [for] his country.
+J0063	Thousands died [in] the earthquake.
+J0064	She lives [with] her grandparents.
+J0064	The villagers live [on] rice and fish.
+J0064	He lives [at] 14 Station Road.
+J0065	The nurse looks [after] the patients in the ward.
+J0065	I am looking [for] my spectacles; have you seen them?
+J0065	The police are looking [into] the complaint.
+J0066	We called [on] our old teacher last Sunday.
+J0066	The ship calls [at] Kochi on its way to Colombo.
+J0066	The situation calls [for] immediate action.
+J0067	I agree [with] you entirely.
+J0067	The landlord agreed [to] our request for more time.
+J0067	The two sides could not agree [on|upon|about] a date for the meeting.
+J0068	The miser could not bear to part [with] his gold.
+J0068	She parted [from] her family at the railway station.
+J0069	You must attend [to] your studies.
+J0069	Three servants attended [on|upon] the old queen.
+J0070	We waited [for] the bus for half an hour.
+J0070	The waiter who waited [on|upon] us was very polite.
+J0071	She succeeded [in] passing the examination at the first attempt.
+J0071	On his father's death, the prince succeeded [to] the throne.
+J0072	The dog answers [to] the name of Tiger.
+J0072	The driver will have to answer [for] his carelessness.
+J0073	The beggar asked [for] some food.
+J0073	Everyone at the wedding asked [after] your father's health.
+J0073	The tourists asked [about] the history of the fort.
+J0074	I went to the station to inquire [about] the train timings.
+J0074	A committee will inquire [into] the causes of the fire.
+J0074	She inquired [after] my mother, who had been ill.
+J0075	The nurse cares [for] the sick with great devotion.
+J0075	He does not care [about] what people say.
+J0076	What do you think [of|about] our new teacher?
+J0076	Think it [over] carefully before you sign.
+J0077	Have you ever heard [of] a place called Hampi?
+J0077	I have not heard [from] my cousin since he went abroad.
+J0077	Did you hear [about] the accident on the bridge?
+J0078	Last night I dreamt [about|of] a huge snake.
+J0078	As a boy he dreamed [of|about] becoming a pilot.
+J0079	The smell of the sea reminds me [of] my childhood in Goa.
+J0079	Please remind me [about] the dentist's appointment.
+J0080	The angry driver shouted [at] the cyclist.
+J0080	She shouted [to] her friend across the river to wait for her.
+J0080	The fielder threw the ball [to] the wicketkeeper.
+J0081	Compare your answers [with] those at the back of the book.
+J0081	Shakespeare compares the world [to] a stage.
+J0082	The committee consists [of] seven members.
+J0082	True wealth consists [in] good health.
+J0083	I have corresponded [with] a pen friend in Japan for years.
+J0083	The British Parliament corresponds [to] our Lok Sabha.
+J0084	Village life differs [from] city life in many ways.
+J0084	I beg to differ [with] you on this point.
+J0084	The two brothers differ [in] temperament.
+J0085	The tenants complained [to] the landlord.
+J0085	The patient complained [of] a pain in his back.
+J0085	The neighbours complained [about] the noise from the factory.
+J0086	You should apply [to] the principal for permission.
+J0086	Fifty candidates have applied [for] the post.
+J0087	The merchant deals [in] spices.
+J0087	A teacher has to deal [with] all kinds of children.
+J0088	The old man entrusted his savings [to] his eldest son.
+J0088	The principal entrusted the head girl [with] the keys.
+J0089	The school provides the pupils [with] textbooks.
+J0089	The government supplied food [to] the flood victims.
+J0089	He works hard to provide [for] his large family.
+J0090	I am not familiar [with] the roads of this city.
+J0090	Her face seems familiar [to] me.
+J0091	We are grateful [to] the doctor.
+J0091	The villagers were thankful [for] the timely rain.
+J0092	The headmaster is responsible [to] the board of governors.
+J0092	Who is responsible [for] this broken window?
+J0093	The children soon grew tired [of] the game and wanted another.
+J0093	The porters were tired [from|with] carrying the heavy loads uphill.
+J0094	The mother was anxious [about] her child's fever.
+J0094	The whole town was anxious [for] news of the missing climbers.
+J0095	The coach was disappointed [with|in] his players.
+J0095	We were disappointed [at|by|about] the cancellation of the trip.
+J0096	My sister is good [at] drawing.
+J0096	Green vegetables are good [for] your health.
+J0096	The old lady was always good [to] the children of the street.
+J0097	You should be polite [to] your elders.
+J0097	It was very good [of] you to lend me your notes.
+J0098	We all felt sorry [for] the injured bird.
+J0098	I am sorry [about] the delay in replying.
+J0099	The teacher was pleased [with] the neat work of the class.
+J0099	Everyone was glad [about|at] the news of her recovery.
+J0099	You have won the scholarship! I am so happy [for] you.
+J0100	This chair is made [of] cane.
+J0100	Paper is made [from] wood pulp and rags.
+J0100	The grapes are made [into] wine.
+J0101	[At] one time there were tigers in these hills.
+J0101	[By] the time we reached the hall, the concert had begun.
+J0101	With so many helpers, the work was done [in] no time.
+J0102	You will have finished the book [by] the end of the week.
+J0102	The audience sat quietly [to] the end of the long play.
+J0102	It rained for days [on] end.
+J0103	[By] the way, did you remember to post the letter?
+J0103	Preparations for the sports day are well [under] way.
+J0103	Stand aside, please; you are [in] the way.
+J0104	These shawls are woven [by] hand.
+J0104	The crowd became angry and the situation got out [of] hand.
+J0104	We still have some money [in] hand after paying all the bills.
+J0105	Take an umbrella [in] case it rains.
+J0105	In case [of] emergency, pull the chain.
+J0105	The hotel may be full; [in] that case we shall stay with my uncle.
+J0106	Miss Bose is [in] charge of the school library.
+J0106	The man was arrested [on] a charge of theft.
+J0107	[In] view of the heavy rain, the picnic was put off.
+J0107	He is learning German [with] a view to studying in Berlin.
+J0107	The prize-winning paintings are [on] view in the town hall.
+J0108	The old lady got [into|in] the taxi and gave the driver an address.
+J0108	We got [on|onto] the train at Howrah.
+J0108	Passengers must not get [off] the bus while it is moving.
+J0109	After dinner we went [for] a walk by the river.
+J0109	The whole class went [on] a picnic to the lake.
+J0109	She goes [to] the market every Sunday morning.
+J0110	We arrived [at] the station ten minutes before the train left.
+J0110	The President arrived [in] Paris this morning.
+J0111	The clerk sat [at] his desk all day.
+J0111	The old men sat [on] a bench in the park.
+J0111	Grandfather likes to sit [in] his armchair by the window.
+J0112	The brave queen fought [against|with] the invaders.
+J0112	The freedom fighters fought [for] the independence of their country.
+J0112	The two dogs fought [over] a bone.
+J0113	May I speak [to|with] the manager, please?
+J0113	The old soldier seldom talks [about|of] the war.
+J0113	The professor will speak [on] the causes of the First World War.
+J0114	I must write [to] my uncle to thank him for the gift.
+J0114	She has written a book [about|on] her travels in Ladakh.
+J0114	Write your name [in] block capitals.
+J0115	How much did you pay [for] that watch?
+J0115	The fee must be paid [to] the cashier.
+J0115	Do you wish to pay [in] cash?
+J0116	Many old people suffer [from] poor eyesight.
+J0116	If you waste your time now, you will suffer [for] it later.
+J0117	The proud king was blind [to] his own faults.
+J0117	The old sailor is blind [in] his left eye.
+J0118	The road is liable [to] flooding in the monsoon.
+J0118	The driver is liable [for] the damage he caused.
+J0119	She jumped [at] the chance of a free trip to London.
+J0119	Do not jump [to] conclusions before you know all the facts.
+J0119	The horse jumped [over] the fence with ease.
+J0120	The dog ran [after] the cat.
+J0120	I ran [into] an old schoolmate at the market yesterday.
+J0120	We have run out [of] sugar; please buy some.
+J0121	The monsoon has set [in] early this year.
+J0121	The explorers set [out|off|forth] for the North Pole in June.
+J0121	The government has set [up] a committee to study the problem.
+J0122	The baby takes [after] her mother.
+J0122	The puppy took [to] the children at once.
+J0122	The plane took [off] at midnight.
+J0123	The meeting has been put [off] until next week.
+J0123	The firemen put [out] the fire in ten minutes.
+J0123	Put [on] your sweater; it is cold this morning.
+J0124	The doctor advised him to give [up] sweets.
+J0124	The rich merchant gave [away] his fortune to the poor.
+J0124	The teacher gave [out] the answer sheets.
+J0125	The guest of honour turned [up] an hour late.
+J0125	She turned [down] the offer of a job in Mumbai.
+J0125	Please turn [off] the television and go to bed.
+J0126	While cleaning the attic, I came [across|upon] my grandfather's diary.
+J0126	The patient came [round|around|to] an hour after the operation.
+J0126	The question of fees came [up] at the meeting.
+J0127	It took her a long time to get [over] the death of her father.
+J0127	How are you getting [on|along] with your new neighbours?
+J0127	The thieves got [away] before the police arrived.
+J0128	The car broke [down] on the highway.
+J0128	Cholera broke [out] in the village after the floods.
+J0128	Burglars broke [into] the house while the family was away.
+J0129	The orphan was brought [up] by his uncle.
+J0129	The new law brought [about] great changes in the lives of farmers.
+J0129	The publishers will bring [out] a new edition next year.
+J0130	The class carried [on] working after the bell had rung.
+J0130	The doctors carried [out] the operation successfully.
+J0131	The whole story was made [up] by the boy to escape punishment.
+J0131	The handwriting was so bad that I could not make it [out].
+J0131	Hard work can make up [for] a lack of talent.
+J0132	Keep [on] trying until you succeed.
+J0132	Keep [off] the wet paint.
+J0132	The slower runners could not keep [up] with the leaders.
+J0133	A true friend stands [by] you in times of trouble.
+J0133	The letters UN stand [for] United Nations.
+J0133	Her bright red umbrella stood [out] in the crowd.
+J0134	The roof of the old temple fell [in] during the storm.
+J0134	The two friends fell [out] over a small sum of money.
+J0134	The deal fell [through] at the last moment.
+J0135	Hold [on] a moment while I fetch my coat.
+J0135	Bad weather held [up] the building work for a month.
+J0135	The besieged town held [out] for six months.
+J0136	Her whole family came to the station to see her [off].
+J0136	Will you see [to] the tickets while I pack the bags?
+J0136	The teacher saw [through] the boy's excuse at once.
+J0137	The old king passed [away] peacefully in his sleep last winter.
+J0137	Two girls passed [out] during the long assembly in the sun.
+J0137	Please pass [on] this message to your parents.
+J0138	We walked as far [as] the river and then turned back.
+J0138	The road is open only up [to] the village; beyond that it is blocked by snow.
+J0138	The office is open [till|until] six o'clock.
+J0139	The children were talking [about] the film they had seen.
+J0139	The scientist gave a lecture [on] climate change.
+J0139	He never speaks [of|about] his years in prison.
+J0140	Rahul is a cousin [of] mine.
+J0140	The wind blew the papers [off] the desk.
+J0141	The garage is [behind] the house.
+J0141	The village lies [beyond] the hills, a day's walk from here.
+J0141	Please close the gate [after|behind] you.
+J0142	The procession moved slowly [along|down|up] the main road.
+J0142	The monkey ran [up] the tree to the topmost branch.
+J0142	Tears rolled [down] her cheeks.
+J0143	He drew a handkerchief out [of~from] his pocket.
+J0143	The train [from] Delhi arrives at six.
+J0143	The plate slipped [off] the table and broke.
+# ---- Preposition + gerund
+N0001	[On|Upon] seeing the policeman, the thief took to his heels.
+N0001	[On|Upon] receiving the telegram, he left for Delhi at once.
+N0002	She keeps fit [by] walking five kilometres every morning.
+N0002	The thieves entered the house [by] breaking a window.
+N0003	He crossed the road [without] looking to the right or left.
+N0003	Nobody can learn to swim [without] getting into the water.
+N0004	In spite [of~Despite] having a bad cold, she sang beautifully.
+N0004	In spite [of] being the youngest, he was chosen as captain.
+N0005	In spite [of] his having apologised, the teacher punished him.
+N0005	[Despite~In spite of] their being late, they were allowed to enter.
+N0006	Instead [of] taking the bus, we decided to walk.
+N0006	You should be working instead [of] wasting your time.
+N0007	[Besides] teaching mathematics, he coaches the cricket team.
+N0007	[Besides] running a shop, she looks after her old parents.
+N0008	[After] taking the medicine, the patient felt much better.
+N0008	Think twice [before] signing any document.
+N0009	[Since] moving to the city, they have rarely visited the village.
+N0009	[Since] joining the club, she has made many new friends.
+N0010	The soldier was rewarded [for] saving the child's life.
+N0010	The boy apologised [for] arriving late.
+N0011	This cupboard is used [for] storing old files.
+N0011	A sieve is a kitchen tool [for] separating flour from lumps.
+N0012	The fence prevents the cattle [from] straying into the fields.
+N0012	Heavy snow stopped the climbers [from] reaching the summit.
+N0013	The little boy is afraid [of] going out in the dark.
+N0013	My sister is in the habit [of] reading before she goes to sleep.
+N0014	Did you have any difficulty [in] finding our house?
+N0014	The firm takes pride [in] serving its customers well.
+N0015	The new clerk is quick [at] adding up figures.
+N0015	We were surprised [at] finding the door unlocked.
+N0016	The children were excited [about] going to the circus.
+N0016	Stop worrying [about] failing and start working.
+N0017	The workers objected [to] working on Sundays.
+N0017	In addition [to] teaching, she writes stories for children.
+N0018	Having lived in Delhi for years, I am used [to] driving in heavy traffic.
+N0018	Farmers are used [to] getting up before sunrise.
+N0019	He is learning French with a view [to] working in Paris.
+N0019	The committee met [with] a view to settling the dispute.
+N0020	She spoke in a whisper for fear [of] waking the baby.
+N0020	The boy hid the broken vase [for] fear of being scolded.
+N0021	The match was abandoned on account [of] the pitch being waterlogged.
+N0021	Owing [to] the driver's falling asleep, the bus left the road.
+N0022	In the event [of] the lift breaking down, use the stairs.
+N0022	[In] case of the bridge being closed, take the ferry.
+N0023	Far [from] helping us, his advice only made matters worse.
+N0023	Far [from] being pleased, she was furious at the news.
+N0024	Apart [from] reading the newspaper, he does little all day.
+N0024	Except [for] making a few phone calls, I did nothing this morning.
+N0025	The boy lost his place in the team [through] neglecting his practice.
+N0025	She rose to the top by dint [of] working harder than anyone else.
+N0026	[Between] working in the shop and studying for his examination, he has little time for games.
+N0026	[Between] travelling and attending meetings, the minister rarely sees his family.
+N0027	There is no point [in] arguing with a fool.
+N0027	What is the use [of] buying a book you will never read?
+N0028	The company was on the point [of] closing when a buyer appeared.
+N0028	The exhausted runner was [on] the verge of giving up.
+N0030	The clerk was dismissed [for] having forged a signature.
+N0030	He boasted [of|about] having met the Prime Minister.
+N0031	Nobody likes the idea [of] being laughed at.
+N0031	The prisoner complained [of|about] being kept in a dark cell.
+N0032	We were delighted [at] her winning the first prize.
+N0032	His parents do not approve [of] his staying out late.
+# ---- Prepositional verbs (the row's meaning is shown as a cue)
+E0001	Women account [for] nearly half of the workforce.
+E0002	The treasurer could not account [for] the missing money.
+E0003	When planning the picnic, we must allow [for] the possibility of rain.
+E0006	We are banking [on] good weather for the sports day.
+E0009	Guess whom I bumped [into] at the railway station!
+E0011	The chairman called [on|upon] the secretary to read the report.
+E0015	The tourists checked [into] a guest house near the lake.
+E0017	Have you ever come [across] such a strange custom?
+E0019	How did the dealer come [by] such a valuable painting?
+E0024	The farmers are counting [on] a good monsoon.
+E0027	The factory was fined for the way it disposed [of] its waste.
+E0029	In the desert, travellers learn to do [without] many comforts.
+E0031	The speaker dwelt [on|upon] the dangers of pollution at great length.
+E0034	The prince fell [for] the poor woodcutter's daughter.
+E0035	The trick was so clever that even the policeman fell [for] it.
+E0039	The files are kept on the top shelf, where the children cannot get [at] them.
+E0046	The family has not yet got [over] the shock of the accident.
+E0048	The children got [through] a whole packet of biscuits in ten minutes.
+E0053	The angry bull went [for] the farmer.
+E0055	The teacher went [over] the difficult chapter once again.
+E0059	The success of the plan hinges [on|upon] the support of the villagers.
+E0060	After hours of thought, the engineer hit [on|upon] a simple way to lift the stone.
+E0062	The unemployed youth jumped [at] the offer of a job.
+E0063	Whatever happens, we must keep [to] the timetable.
+E0067	A good shepherd looks [after] his sheep.
+E0068	The doctor looked [at] the wound and said it was not serious.
+E0071	The police are looking [for] a man in a blue shirt.
+E0074	The principal promised to look [into] the cause of the delay.
+E0076	She looked [through] the newspaper while waiting for the bus.
+E0081	Most of the tourists opted [for] the shorter route.
+E0083	The old collector refused to part [with] a single coin.
+E0084	The older boys were punished for picking [on] the new pupil.
+E0089	The lorry skidded and ran [into] a wall.
+E0091	The shopkeeper was too clever to be cheated; he saw [through] the trick at once.
+E0092	The engine is making a strange noise; I must get a mechanic to see [to] it.
+E0093	The headmaster sent [for] the boy's parents.
+E0094	They wanted a house with a garden but had to settle [for] a small flat.
+E0095	In the quarrel between the brothers, the mother sided [with] the younger one.
+E0101	With his love of music, the boy takes [after] his grandfather.
+E0106	The magician turned the handkerchief [into] a dove.
+E0112	The work is slow, so I must ask you to bear [with] us a little longer.
+E0114	The young poet broke [with] the old style of writing.
+E0115	While digging the field, the farmer came [upon|on|across] a pot of old coins.
+E0116	The village came [through] the cyclone with little damage.
+E0117	The thieves got [in|into] through an open window at the back.
+E0120	The new manager went [about] his task with great energy.
+E0122	The doctor told him to keep [off] fried food.
+E0123	Learning the violin is hard, but if you keep [at] it you will improve.
+E0124	The child would not let go [of] her mother's hand.
+E0125	Few people who lived [through] the famine ever forgot it.
+E0128	The country is passing [through] a difficult period.
+E0129	The actors ran [through] the last scene before the curtain rose.
+E0130	In a second-hand shop I ran [across] a first edition of the book.
+E0131	Think carefully; do not rush [into] marriage.
+E0132	After breakfast, the men set [about] repairing the roof.
+E0133	Whatever happens, I shall stand [by] my promise.
+E0137	The younger boy threatened to tell [on] his brother for breaking the window.
+E0138	In his talk, the doctor touched [on|upon] the importance of clean water.
+E0139	The child sat toying [with] her food instead of eating it.
+E0140	Three candidates are trying [for] the post of captain.
+E0141	The cornered tiger turned [on] the hunters.
+E0142	After the scandal, public opinion turned [against] the minister.
+E0143	The mother sat up all night watching [over] her sick child.
+# ---- Sentence transformation patterns (the sentence to rewrite is shown as a cue)
+T0001	The tea is too hot [for] me to drink.	Rewrite using 'too': The tea is so hot that I cannot drink it.
+T0001	These shoes are too small [for] the boy.	Rewrite using 'too': These shoes are so small that the boy cannot wear them.
+T0002	The sum is easy enough [for] a child to solve.	Rewrite using 'enough': The sum is so easy that even a child can solve it.
+T0002	The room is large enough [for] forty people to sit in.	Rewrite using 'enough': The room is so large that forty people can sit in it.
+T0003	Most children prefer playing [to] studying.	Rewrite using 'prefer': Most children like playing better than studying.
+T0003	My grandfather prefers the village [to] the town.	Rewrite using 'prefer': My grandfather likes the village better than the town.
+T0004	Your bicycle is superior [to] mine.	Rewrite using 'superior': Your bicycle is better than mine.
+T0004	He is junior [to] me by three years.	Rewrite using 'junior': He is three years younger than I am in service.
+T0005	The trophy was won [by] our school.	Rewrite in the passive: Our school won the trophy.
+T0005	The thief has been caught [by] the police.	Rewrite in the passive: The police have caught the thief.
+T0006	I am not known [to] him.	Rewrite in the passive: He does not know me.
+T0006	The hall was filled [with] smoke.	Rewrite in the passive: Smoke filled the hall.
+T0006	We were shocked [at|by] the news.	Rewrite in the passive: The news shocked us.
+T0007	The old woman was laughed [at] by the naughty boys.	Rewrite in the passive: The naughty boys laughed at the old woman.
+T0007	The orphans are well looked [after] by the nuns.	Rewrite in the passive: The nuns look after the orphans well.
+T0008	A gold medal was given [to] the winner.	Rewrite in the passive, beginning 'A gold medal': They gave the winner a gold medal.
+T0008	The way was shown [to] us by a villager.	Rewrite in the passive, beginning 'The way': A villager showed us the way.
+T0009	The old man told a story [to] the children.	Rewrite with the person at the end: The old man told the children a story.
+T0009	Mother made a cake [for] the guests.	Rewrite with the person at the end: Mother made the guests a cake.
+T0010	[On|Upon] hearing the bell, the children ran out.	Rewrite as a simple sentence: As soon as the children heard the bell, they ran out.
+T0010	[On|Upon] his return, he found the house empty.	Rewrite as a simple sentence: As soon as he returned, he found the house empty.
+T0011	In spite [of~Despite~Notwithstanding] his poverty, he is contented.	Rewrite as a simple sentence: Though he is poor, he is contented.
+T0011	In spite [of] her illness, she attended the meeting.	Rewrite as a simple sentence: Although she was ill, she attended the meeting.
+T0012	The school was closed because [of] the heavy rain.	Rewrite as a simple sentence: The school was closed because it was raining heavily.
+T0012	Owing [to] his carelessness, he lost his purse.	Rewrite as a simple sentence: As he was careless, he lost his purse.
+T0013	[Without] your permission, I cannot leave.	Rewrite as a simple sentence: I cannot leave unless you permit me.
+T0013	But [for] the doctor's skill, the patient would have died.	Rewrite as a simple sentence: If the doctor had not been so skilful, the patient would have died.
+T0014	In the event [of] a strike, the factory will close.	Rewrite as a simple sentence: If there is a strike, the factory will close.
+T0014	[By] working hard, you will pass.	Rewrite as a simple sentence: If you work hard, you will pass.
+T0015	[Besides~In addition to~As well as] being rich, he is generous.	Rewrite as a simple sentence: He is not only rich but also generous.
+T0015	In addition [to] giving money, she gave her time.	Rewrite as a simple sentence: She not only gave money but also gave her time.
+T0016	He went to Mumbai with a view [to] finding work.	Rewrite as a simple sentence: He went to Mumbai so that he might find work.
+T0016	The funds were collected for the purpose [of] building a hospital.	Rewrite as a simple sentence: The funds were collected so that a hospital could be built.
+T0017	She held the child's hand for fear [of] losing him in the crowd.	Rewrite as a simple sentence: She held the child's hand lest she should lose him in the crowd.
+T0017	He did not speak [for] fear of offending her.	Rewrite as a simple sentence: He did not speak lest he should offend her.
+T0018	The fog prevented the plane [from] landing.	Rewrite as a simple sentence: The fog was so thick that the plane could not land.
+T0018	The question was too difficult [for] the class to answer.	Rewrite using 'too': The question was so difficult that the class could not answer it.
+T0019	[During] my stay in Kolkata, I visited the museum.	Rewrite as a simple sentence: While I was staying in Kolkata, I visited the museum.
+T0019	In the course [of] his speech, he thanked the teachers.	Rewrite as a simple sentence: While he was speaking, he thanked the teachers.
+T0020	[After] having dinner, we went for a walk.	Rewrite as a simple sentence: When we had had dinner, we went for a walk.
+T0020	The farmers finished ploughing [before] the arrival of the rains.	Rewrite as a simple sentence: The farmers finished ploughing before the rains arrived.
+T0021	We shall stay indoors [until|till] the end of the storm.	Rewrite as a simple sentence: We shall stay indoors until the storm ends.
+T0021	The shop will remain closed [till|until] the owner's return.	Rewrite as a simple sentence: The shop will remain closed until the owner returns.
+T0022	The soldiers fought [with] courage.	Rewrite using the noun 'courage': The soldiers fought courageously.
+T0022	She completed the work [with] ease.	Rewrite using the noun 'ease': She completed the work easily.
+T0023	She is a woman [of] great courage.	Rewrite using the noun 'courage': She is a very courageous woman.
+T0023	The discovery is [of] no use to anyone.	Rewrite using the noun 'use': The discovery is useless to everyone.
+T0024	The scheme met [with] failure.	Rewrite using the noun 'failure': The scheme failed.
+T0024	The minister paid a visit [to] the flooded villages.	Rewrite using the noun 'visit': The minister visited the flooded villages.
+T0025	The old man has no desire [for] wealth.	Rewrite using the noun 'desire': The old man is not desirous of wealth.
+T0025	She has great affection [for] her pupils.	Rewrite using the noun 'affection': She is very affectionate towards her pupils.
+T0026	He exclaimed [with] delight that he had passed.	Rewrite in indirect speech: He said, 'Hurrah! I have passed.'
+T0026	She exclaimed [with] sorrow that her dog was dead.	Rewrite in indirect speech: She said, 'Alas! My dog is dead.'
+T0028	He congratulated me [on|upon] my success.	Rewrite in indirect speech: He said to me, 'Well done! You have succeeded.'
+T0028	The boy apologised to the teacher [for] coming late.	Rewrite in indirect speech: The boy said to the teacher, 'I am sorry I came late.'
+T0028	The watchman warned us [against] swimming in the lake.	Rewrite in indirect speech: The watchman said to us, 'Do not swim in the lake.'
+T0029	Mumbai is the largest [of] all Indian cities.	Rewrite using the superlative: No other Indian city is as large as Mumbai.
+T0029	Gold is the most precious [of] all metals.	Rewrite using the superlative: No other metal is as precious as gold.
+T0030	[On|Upon] seeing the tiger, the deer fled.	Rewrite as a simple sentence: No sooner did the deer see the tiger than it fled.
+T0030	[On|Upon] the teacher's entering the room, the noise stopped.	Rewrite as a simple sentence: Hardly had the teacher entered the room when the noise stopped.
+T0031	The boy [with] the red cap is my cousin.	Rewrite as a simple sentence: The boy who has a red cap is my cousin.
+T0031	The lady [in] the white sari is our principal.	Rewrite as a simple sentence: The lady who is wearing the white sari is our principal.
+T0031	He is a man [of] great wealth.	Rewrite as a simple sentence: He is a man who has great wealth.
+T0032	It was foolish [of] him to trust a stranger.	Rewrite beginning 'It was foolish': He was foolish to trust a stranger.
+T0032	It is easy [for] her to learn languages.	Rewrite beginning 'It is easy': She learns languages easily.
+T0033	There is no point [in] repairing such an old car.
+T0033	What is the use [of] complaining now?
+T0034	In spite [of~Despite~Notwithstanding] the heavy traffic, we arrived on time.	Rewrite as a simple sentence: The traffic was heavy, but we arrived on time.
+T0034	In spite [of] his best efforts, he failed.	Rewrite as a simple sentence: He tried his best, yet he failed.
+T0035	[Besides~In addition to~As well as] cooking the meals, she washes the clothes.	Rewrite as a simple sentence: She cooks the meals and she also washes the clothes.
+T0035	In addition [to] playing cricket, he swims.	Rewrite as a simple sentence: He plays cricket and he also swims.
+T0036	Because [of] the storm, the ships stayed in harbour.	Rewrite as a simple sentence: There was a storm, so the ships stayed in harbour.
+T0036	Owing [to] the bad light, play was stopped.	Rewrite as a simple sentence: The light was bad; therefore play was stopped.
+# ---- Verb + noun + preposition collocations
+F0003	The new bridge bears a close resemblance [to] the old one.
+F0007	The doctor broke the sad news [to] the family as gently as he could.
+F0009	The witness's nervous manner cast doubt [on] the truth of his statement.
+F0019	Indian firms have long done business [with] traders in the Gulf.
+F0027	The teacher drew our attention [to] a spelling mistake on the board.
+F0028	The speaker drew a comparison [between] the two leaders.
+F0029	The law makes no distinction [between] rich and poor.
+F0036	The cow gave birth [to] a healthy calf.
+F0042	Take a look [at] this photograph and tell me who it is.
+F0058	The new well has made a great difference [to] the lives of the villagers.
+F0058	A good teacher can make all the difference [to] a child's future.
+F0066	The beauty of the valley made a deep impression [on] the visitors.
+F0067	The school has made arrangements [for] a special bus.
+F0068	The new girl quickly made friends [with] everyone in the class.
+F0075	The driver was not paying attention [to] the road.
+F0077	The minister paid a short visit [to] the hospital.
+F0077	When you are next in Pune, do pay a visit [to] my parents.
+F0078	The whole nation paid tribute [to] the soldiers who had died.
+F0079	The new syllabus lays emphasis [on|upon] spoken English.
+F0080	Volunteers played a leading part [in] the rescue work.
+F0085	The march was held to raise awareness [of|about] road safety.
+F0085	Posters were put up to raise awareness [of|about] the need to save water.
+F0088	After a long discussion, the judges came [to] a conclusion.
+F0088	Having heard both sides, the committee came [to] the conclusion that nobody was to blame.
+F0089	After weeks of talks, the two governments came [to] an agreement.
+F0089	The buyer and the seller finally came [to] an agreement on the price.
+F0095	Elder brothers should set a good example [to|for] the younger ones.
+F0095	The captain set an example [to|for] the team by arriving first at practice.
+F0108	Every pupil is expected to take part [in] the annual sports.
+F0110	The captain accepted responsibility [for] the defeat.
+F0117	I have never ridden a horse, but I should like to have a go [at] it.
+F0118	The speech had a powerful impact [on|upon] the audience.
+F0119	Raman made a great contribution [to] the science of physics.
+F0122	The passengers moved closer together to make room [for] the old lady.
+F0123	The country is paying the price [for] years of neglect.
+F0126	Our headmaster takes a personal interest [in] every pupil.
+K0018	The farmer set traps to get rid [of] the rats.
+K0040	The lifeguard kept an eye [on] the children in the water.
+K0041	It is unkind to make fun [of] a person who stammers.
+K0042	The villagers make good use [of] the water from the new canal.
+K0057	The eldest daughter takes care [of] the younger children.
+K0058	The judge took the boy's age [into] account when deciding the punishment.
+# ---- Verb + preposition
+A0008	The clerk finally admitted [to] taking the money from the cash box.
+A0012	After a long discussion, the committee agreed [to] the new timetable.
+A0069	Before making any change, the principal consulted [with] the senior teachers.
+A0128	The library lends books [to] members free of charge.
+A0150	The audience reacted [to] the joke with loud laughter.
+A0165	The highwaymen robbed the travellers [of] all their money.
+A0202	Many quarrels arise [from~out of] simple misunderstandings.
+A0202	Several difficulties arose [from~out of] the new rules.
+A0206	The poem has wrongly been attributed [to] Tagore.
+A0210	The frightened child clung [to] his mother's sari.
+A0210	Even after ten years, the old woman clung [to] the hope that her son would return.
+A0225	The new laboratory is equipped [with] the latest instruments.
+A0228	Thousands of people fled [from] the burning city.
+A0228	The villagers fled [from] the floods to the hills.
+A0235	The price of milk has risen [to] sixty rupees a litre.
+A0236	The population of the town has grown [by] ten thousand in five years.
+A0245	The postman knocked [at|on] the window to wake us.
+A0251	In the dark I mistook the rope [for] a snake.
+A0280	The court absolved the driver [of|from] all blame for the accident.
+A0281	The manager acceded [to] the workers' demand for a shorter week.
+A0282	The treasurer must account [to] the members for every rupee spent.
+A0283	For lack of evidence, the jury acquitted the man [of] murder.
+A0283	The judge acquitted the young clerk [of] all the charges against him.
+A0285	Everyone admired the old man [for] his courage.
+A0286	A lawyer advised the family [on|about] the sale of the land.
+A0287	Her lawyer advised her [against] signing the contract without reading it.
+A0288	The old lady was helped to alight [from] the carriage by a porter.
+A0289	One day the dictator will have to answer [for] his crimes.
+A0290	Every officer must answer [to] the commissioner for his conduct.
+A0291	The secretary apprised the members [of] the latest decision.
+A0292	When I met your uncle, he asked [after] you.
+A0293	The doctor assured the anxious parents [of] their son's recovery.
+A0294	The king built a temple to atone [for] his cruelty.
+A0295	Every student should avail himself [of] the library.
+A0296	The prince swore to avenge himself [on] his father's murderers.
+A0297	The dog barked [at] every stranger who passed.
+A0298	The cat lay basking [in] the morning sun.
+A0299	The sign at the gate warned visitors to beware [of] the dog.
+A0300	The grateful king bestowed a large estate [on|upon] the brave soldier.
+A0301	I would not bet [on] our team winning this year.
+A0302	The agreement binds both parties [to] secrecy.
+A0303	Our garden borders [on] the river.
+A0304	It does no good to brood [over|on] past mistakes.
+A0305	Do not burden the child [with] your worries.
+A0307	The steamer calls [at] several small ports along the coast.
+A0308	The new doctor called [on] all the elderly patients in the village.
+A0309	The dishonest agent cheated the widow out [of] her savings.
+A0310	The protesters clashed [with] the police outside the station.
+A0311	The guide coaxed the frightened tourists [into] crossing the rope bridge.
+A0314	She tried to conceal her disappointment [from] her parents.
+A0315	The judge condemned the murderer [to] life imprisonment.
+A0316	The whole world condemned the government [for] its cruelty.
+A0317	Many friends came to condole [with] the widow on her loss.
+A0318	The President conferred the Bharat Ratna [on|upon] the great singer.
+A0319	The captain conferred [with] the coach before choosing the team.
+A0321	The guards were accused of conniving [at|in] the prisoners' escape.
+A0322	Farmers in this region have to contend [with] long droughts.
+A0323	Six teams will contend [for] the trophy this year.
+A0324	The two scholars conversed [with] each other in Sanskrit.
+A0325	After a month at sea, the sailors craved [for] fresh fruit.
+A0326	The hungry baby cried [for] its mother.
+A0327	As a young man he dabbled [in] painting and poetry.
+A0328	The family has dealt [in] silk for three generations.
+A0329	Students who copy are debarred [from] the examination.
+A0330	The naughty boy delights [in] teasing his little sister.
+A0331	The people prayed to be delivered [from] the famine.
+A0332	The teacher demands hard work [of|from] every pupil.
+A0334	The delegation departs [for] Geneva tomorrow morning.
+A0335	The family claims to descend [from] an ancient line of kings.
+A0336	The protesters were ordered to desist [from] blocking the road.
+A0337	The doctors had almost despaired [of] saving the child.
+A0338	The bus had to deviate [from] its usual route because of the floods.
+A0339	Thousands of soldiers died [for] their country in the war.
+A0340	I have not read the whole book; I have only dipped [into] it.
+A0341	The new machine dispenses [with] the need for extra workers.
+A0342	Her friends tried to dissuade her [from] leaving the job.
+A0343	The engineers diverted the river [from] its old course.
+A0344	The grandparents dote [on] their only grandson.
+A0345	The writer drew [on|upon] his childhood memories for the novel.
+A0346	The new factory encroaches [on|upon] the forest.
+A0347	The rich merchant endowed the school [with] a large library.
+A0348	Thousands of young men enlisted [in] the navy when war broke out.
+A0349	The country has entered [into] talks with its neighbours about sharing the river water.
+A0350	A degree in medicine entitles the holder [to] practise as a doctor.
+A0351	The king entrusted his most loyal minister [with] the care of the prince.
+A0352	The winning team exulted [in|at|over] its victory.
+A0353	He failed [in] his attempt to swim across the lake.
+A0354	The young sailor fell [in] love with a fisherman's daughter.
+A0357	Vultures feed [on] dead animals.
+A0358	I really feel [for] the poor family who lost their home.
+A0359	The workers filled the potholes [with] gravel and tar.
+A0360	The soldiers were ordered to fire [at|on] the enemy's boats.
+A0361	The singer was clearly fishing [for] compliments.
+A0362	The guide furnished us [with] a map of the forest.
+A0363	The child gazed [at] the stars in wonder.
+A0364	The angry teacher glared [at] the boy who had laughed.
+A0365	It is mean to gloat [over] a rival's misfortune.
+A0366	The government is still grappling [with] the problem of unemployment.
+A0367	The whole village grieved [for|over] the young soldier.
+A0369	We can only guess [at] the reasons for his sudden departure.
+A0370	The old sailor still hankers [after|for] the open sea.
+A0371	The heavy rain hindered the workers [from] finishing the road.
+A0372	The coach impressed [on|upon] the players the need for discipline.
+A0373	The leader was arrested for inciting the crowd [to] violence.
+A0374	The mosquito infects people [with] malaria.
+A0375	The cyclone inflicted great damage [on|upon] the coastal villages.
+A0376	The new law infringes [on|upon] the freedom of the press.
+A0377	The old priest initiated the boy [into] the secrets of the temple.
+A0378	Her brave words inspired the soldiers [with] fresh courage.
+A0379	I am sorry to intrude [on|upon] your privacy.
+A0380	All the parents were invited [to] the prize-giving.
+A0381	Some spectators jeered [at] the umpire after his decision.
+A0382	The whole village joined [in] the celebrations.
+A0384	Do not jump [to] the conclusion that he is guilty.
+A0386	The poor man laboured [under] the delusion that he was a king.
+A0387	The poet laments [over|for] the loss of his youth.
+A0388	The headmaster laid great stress [on] punctuality.
+A0389	The professor lectures [on] ancient history.
+A0390	The government has levied a new tax [on] luxury goods.
+A0391	The charm of the book lies [in] its simplicity.
+A0392	My uncle lives [in] a small town near Pune.
+A0394	The old artist lives [for] his painting.
+A0395	The lazy nephew lived [off] his rich uncle for years.
+A0396	The farmers loaded the cart [with] sugarcane.
+A0397	The king married his daughter [to] a neighbouring prince.
+A0399	The sage sat meditating [on|upon] the meaning of life.
+A0401	The other boys mocked [at] his old-fashioned clothes.
+A0402	The nation mourned [for] its fallen heroes.
+A0403	The villagers murmured [against|at] the landlord's harsh demands.
+A0404	The old man sat by the fire, musing [on|over|about] the past.
+A0405	The new hospital was named [after] a famous doctor.
+A0406	The film has been nominated [for] three awards.
+A0407	It never occurred [to] me that he might be lying.
+A0408	The family was overwhelmed [with] messages of sympathy.
+A0409	The old friends parted [from] each other at the crossroads.
+A0410	The guests were invited to partake [of] the feast.
+A0410	All the villagers partook [of] the sweets distributed at the temple.
+A0411	With his grey beard, the young actor could pass [for] sixty.
+A0413	The child pined [for] her mother while she was in hospital.
+A0414	The cheat played [on|upon] the old woman's fears.
+A0415	The children were playing [with] a ball in the garden.
+A0416	The judge pondered [on|over] the case for several days.
+A0417	The eagle pounced [on|upon] a rabbit in the field below.
+A0419	The chief guest presented the winners [with] silver cups.
+A0420	We prevailed [on|upon] our uncle to stay another week.
+A0421	In the end, truth prevails [over|against] falsehood.
+A0423	It is rude to pry [into] other people's affairs.
+A0424	The boy quarrelled [with] his sister over the last mango.
+A0425	The headmaster tried to reason [with] the angry parents.
+A0426	The headmaster rebuked the boys [for] their rudeness.
+A0427	Do not reckon [on] getting a holiday this month.
+A0428	The new team is a force to be reckoned [with].
+A0429	The child recoiled [from] the snake in horror.
+A0431	The whole country rejoiced [at|in|over] the news of the victory.
+A0433	The teacher remonstrated [with] the boys about their behaviour.
+A0434	The poem has been rendered [into] English by a famous poet.
+A0435	The old miser repented [of] his greed before he died.
+A0436	The old wooden bridge has been replaced [with|by] a concrete one.
+A0437	The mother reproached her son [for|with] his carelessness.
+A0438	The fishermen rescued the passengers [from] the sinking boat.
+A0439	The front seats are reserved [for] the guests.
+A0440	After much thought, she resolved [on] studying medicine.
+A0441	The roof rests [on|upon] four stone pillars.
+A0442	Whether the picnic goes ahead rests [with] the class teacher.
+A0443	The stolen jewels were restored [to] their owner.
+A0444	The army retaliated [against] the enemy's attack.
+A0445	The hero of the story revenged himself [on] the wicked king.
+A0446	The peasants revolted [against] the cruel landlord.
+A0447	The firm rewarded its oldest worker [for] forty years of loyal service.
+A0448	The wise king ruled [over] his people for forty years.
+A0449	Three candidates are running [for] the post of mayor.
+A0450	The lifeguard saved the child [from] drowning.
+A0451	Many people scoffed [at] the idea of a flying machine.
+A0452	Mother scolded the boy [for] tearing his shirt.
+A0453	I must see [about] getting the roof repaired before the rains.
+A0454	Pilgrims came from far and wide seeking [for|after] peace of mind.
+A0455	The old fort now serves [as] a museum.
+A0456	The landlord was served [with] a notice to appear in court.
+A0457	The travellers sheltered [from] the storm in a cave.
+A0459	Somebody shot [at] the minister's car as it left the hall.
+A0460	A good doctor never shrinks [from] doing his duty.
+A0461	Nearly a thousand students sat [for] the examination.
+A0462	My aunt sits [on] the board of the school.
+A0463	The kitchen smelt [of] fried fish.
+A0464	The rich man sneered [at] the poor farmer's clothes.
+A0465	I must speak [to|with] the manager about the bill.
+A0466	The old soldier often speaks [of|about] his days in Burma.
+A0468	The answer had been staring us [in] the face all along.
+A0469	The pilgrims started [for] Kedarnath before dawn.
+A0470	Our grandmother always starts her day [with] a cup of strong tea.
+A0472	The proud old nobleman would not stoop [to] begging from his neighbours.
+A0473	The plan strikes me [as] rather foolish.
+A0474	During the famine, many families subsisted [on] roots and leaves.
+A0475	The singer sued the newspaper [for] libel.
+A0476	After a long siege, the garrison surrendered [to] the invaders.
+A0477	The defeated king had to submit [to] the conqueror.
+A0478	The angry driver swore [at] the cyclist.
+A0479	My grandmother swears [by] this old remedy for colds.
+A0480	This medicine tastes [of] oranges.
+A0481	The traveller told us [about|of] his adventures in Africa.
+A0482	Can you tell a fake note [from] a real one?
+A0483	The robber threatened the shopkeeper [with] a knife.
+A0484	The young scholar thirsted [for|after] knowledge.
+A0485	The children soon tired [of] the new game.
+A0486	The town has traded [in] cotton for centuries.
+A0487	India has traded [with] the countries of the Gulf since ancient times.
+A0488	The cows trampled [on|upon] the young plants.
+A0489	For her birthday, my aunt treated the whole family [to] dinner at a hotel.
+A0490	The patient is being treated [for] a broken leg.
+A0491	The new boy was treated [as|like] one of the family.
+A0492	The hunters were fined for trespassing [on|upon] the forest reserve.
+A0493	The sea in a storm is not something to be trifled [with].
+A0494	The little team triumphed [over] the champions.
+A0495	The two parties united [with] each other to fight the election.
+A0496	Few people would venture [on|upon] such a dangerous journey.
+A0497	Supreme power is vested [in] the people.
+A0498	Three companies are vying [with] one another for the contract to build the dam.
+A0499	Two servants waited [on|upon] the guests at dinner.
+A0500	The officer winked [at] the minor faults of his men.
+A0501	She wished [for] a quiet life in the hills.
+A0505	The committee is still wrestling [with] the problem of funds.
+A0506	The government refused to yield [to] the strikers' demands.
+A0507	The old man is regarded [as] the wisest person in the village.
+A0508	The witness described the thief [as] a tall, thin man.
+A0509	The court recognised the will [as] genuine.
+A0510	The villagers look [upon|on] the old doctor as a saint.
+A0511	I have always thought [of] her as my elder sister.
+A0512	She was elected [to] the council last year.
+A0513	The school provides every child [with] a uniform.
+A0514	The police suspect the gardener [of] stealing the jewels.
+A0515	A broken leg prevented him [from] playing in the final.
+A0516	The headmaster congratulated the team [on|upon] its victory.
+A0517	Try to concentrate [on] the lesson.
+# ---- Zero / redundant preposition (type — when no word is needed)
+L0056	Please reply [to] my letter as soon as possible.
+L0056	The children listened [to] the story in silence.
+L0061	The doctor recommended a long rest [to] the patient.
+L0061	Can you suggest a good book [to] me?
+L0069	She could not cope [with] so much work.
+L0069	The hospital is unable to cope [with] the number of patients.
+L0071	[Despite] the rain, the match continued.
+L0076	What kind [of] music do you like?
+L0076	This sort [of] book is very popular.
+L0077	Both [of] them were late for school.
+L0077	All [of] us went to the fair.
+L0078	Hundreds [of] people gathered outside the stadium.
+L0079	There is plenty [of] food for everyone.
+L0079	A great deal [of] money was spent on the wedding.
+# Added 2026-11-19 (PCPV_DATABASE migration): second sentences for applications left with one question.
+C0213	Nobody has any doubt [about|of] his ability to lead the team.
+J0008	The children stayed [at] home because of the storm.
+J0010	My grandmother married [at] the age of nineteen.
+J0043	Chennai lies [in] the south of India.
+K0600	The flight was delayed because [of] thick fog.
+L0036	Your request [for] a transfer has been accepted.
+L0038	He said nothing [to] anyone about the accident.
+L0071	[Despite] his injury, the captain played the whole match.
+L0078	Thousands [of] birds fly south every winter.
+M0019	He told the truth out [of] fear of punishment.
+M0020	Only three out [of] the twenty seeds came up.
+M0022	The tired boy could hardly get out [of] bed this morning.
+M0040	Children up [to] the age of five travel free on this bus.
+P0002	The old man often talks [to] himself as he walks.
+D0251	Overwhelmed by the news, she finally gave way [to] tears.

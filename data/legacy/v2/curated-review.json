@@ -1,0 +1,320 @@
+{
+  "_about": "Manual linguistic review of the 93 hand-written questions in index.html. Keys are 1-based positions in the BANK array; 'expect' must occur in that item's prompt or the import fails. 'replace' swaps an option that is also acceptable English for one that is unambiguously wrong; 'acceptAlso' marks extra options that are genuinely correct; 'note' is appended to the explanation. Reviewed 2026-10-29. 'link' sets the knowledge-base entry an item tests when automatic matching would pick the wrong sense or a less specific row.",
+  "items": {
+    "1": {
+      "expect": "The programme begins ___",
+      "reason": "manual sense link",
+      "link": "J-0006"
+    },
+    "2": {
+      "expect": "Our school reopens ___ 1",
+      "reason": "manual sense link",
+      "link": "J-0006"
+    },
+    "3": {
+      "expect": "My grandmother was born ",
+      "reason": "manual sense link",
+      "link": "J-0006"
+    },
+    "4": {
+      "expect": "The stars are visible __",
+      "reason": "manual sense link",
+      "link": "J-0042"
+    },
+    "5": {
+      "expect": "He has been unwell ___ T",
+      "reason": "manual sense link",
+      "link": "J-0028"
+    },
+    "6": {
+      "expect": "She practised the piano ",
+      "reason": "manual sense link",
+      "link": "J-0028"
+    },
+    "7": {
+      "expect": "Please submit the form _",
+      "reason": "manual sense link",
+      "link": "J-0020"
+    },
+    "8": {
+      "expect": "He waited at the gate __",
+      "reason": "manual sense link",
+      "link": "J-0020"
+    },
+    "9": {
+      "expect": "bus stop",
+      "acceptAlso": [
+        "by"
+      ],
+      "note": "'By the bus stop' (= next to it) is also correct English; 'at' is the usual choice for a stop treated as a point.",
+      "reason": "by = beside is grammatical and natural",
+      "link": "J-0005"
+    },
+    "10": {
+      "expect": "My uncle lives ___ Hyder",
+      "reason": "manual sense link",
+      "link": "J-0005"
+    },
+    "11": {
+      "expect": "There is a lizard ___ th",
+      "reason": "manual sense link",
+      "link": "J-0053"
+    },
+    "12": {
+      "expect": "He walked ___ the room a",
+      "reason": "manual sense link",
+      "link": "J-0030"
+    },
+    "13": {
+      "expect": "climbed",
+      "acceptAlso": [
+        "on"
+      ],
+      "note": "'Climbed on the wall' is also used; 'onto' states the movement explicitly.",
+      "reason": "climb on is standard English",
+      "link": "J-0049"
+    },
+    "14": {
+      "expect": "ran ___ the house",
+      "acceptAlso": [
+        "from"
+      ],
+      "note": "'Ran from the house' is also grammatical; 'out of' is the fixed form for leaving an enclosed space.",
+      "reason": "ran from the house is grammatical",
+      "link": "J-0057"
+    },
+    "15": {
+      "expect": "We drove ___ the narrow ",
+      "reason": "manual sense link",
+      "link": "J-0004"
+    },
+    "16": {
+      "expect": "The money was shared ___",
+      "reason": "manual sense link",
+      "link": "J-0019"
+    },
+    "17": {
+      "expect": "He sat quietly ___ his e",
+      "reason": "manual sense link",
+      "link": "J-0018"
+    },
+    "18": {
+      "expect": "___ mathematics, she als",
+      "reason": "manual sense link",
+      "link": "J-0018"
+    },
+    "19": {
+      "expect": "The essay was written __",
+      "reason": "manual sense link",
+      "link": "J-0021"
+    },
+    "20": {
+      "expect": "The summit rises three t",
+      "reason": "manual sense link",
+      "link": "J-0058"
+    },
+    "21": {
+      "expect": "The puppy is hiding ___ ",
+      "reason": "manual sense link",
+      "link": "J-0062"
+    },
+    "22": {
+      "expect": "We swam ___ the lake to ",
+      "reason": "manual sense link",
+      "link": "J-0002"
+    },
+    "23": {
+      "expect": "The path runs ___ a dens",
+      "reason": "manual sense link",
+      "link": "J-0002"
+    },
+    "24": {
+      "expect": "We arrived ___ time to s",
+      "reason": "manual sense link",
+      "link": "J-0046"
+    },
+    "25": {
+      "expect": "The flight departed ___ ",
+      "reason": "manual sense link",
+      "link": "J-0046"
+    },
+    "26": {
+      "expect": "___ his poor health, he ",
+      "reason": "manual sense link",
+      "link": "J-0024"
+    },
+    "27": {
+      "expect": "delay was",
+      "replace": {
+        "owing to": "owing"
+      },
+      "note": "Traditional usage puts 'due to' after 'be'; many modern writers also accept 'owing to' there, so it is not offered as a wrong option.",
+      "reason": "owing to after be is accepted by many modern guides",
+      "link": "J-0016"
+    },
+    "32": {
+      "expect": "prefer walking",
+      "replace": {
+        "over": "against"
+      },
+      "note": "'Prefer A over B' is common in modern (especially American) usage, so it is not offered as a wrong option; 'prefer A to B' is the standard pattern.",
+      "reason": "prefer X over Y is common"
+    },
+    "34": {
+      "expect": "nurse attended",
+      "acceptAlso": [
+        "to"
+      ],
+      "note": "'Attend to a patient' (deal with, look after) is standard and more common today; 'attend on' is formal and older.",
+      "reason": "workbook A-0031 attend to sb",
+      "link": "A-0031"
+    },
+    "38": {
+      "expect": "pneumonia",
+      "acceptAlso": [
+        "from"
+      ],
+      "note": "Workbook A-0084: 'die of/from' varies; 'of' is more usual with diseases.",
+      "reason": "die from pneumonia is accepted"
+    },
+    "39": {
+      "expect": "their wounds",
+      "acceptAlso": [
+        "of"
+      ],
+      "note": "Workbook A-0084: 'died of his wounds' is also idiomatic; 'from' is more usual with injuries.",
+      "reason": "die of wounds is idiomatic"
+    },
+    "43": {
+      "expect": "congratulated",
+      "replace": {
+        "for": "with"
+      },
+      "note": "'Congratulate sb for sth' also occurs, but 'on' is the standard pattern.",
+      "reason": "congratulate for is usage-varies"
+    },
+    "44": {
+      "expect": "He is not accustomed ___",
+      "reason": "manual sense link",
+      "link": "B-0003"
+    },
+    "46": {
+      "expect": "different ___",
+      "replace": {
+        "than": "of",
+        "to": "at"
+      },
+      "note": "'Different to' (BrE) and 'different than' (AmE) also occur, so they are not offered as wrong options; 'different from' is the safest form in an examination.",
+      "reason": "different to/than are regional variants, not errors",
+      "link": "B-0044"
+    },
+    "48": {
+      "expect": "angry ___",
+      "replace": {
+        "at": "to"
+      },
+      "note": "Workbook B-0008: 'angry at sb' is also used, especially in American English; 'angry with sb' is the BrE norm.",
+      "reason": "angry at sb is valid"
+    },
+    "51": {
+      "expect": "anxious ___",
+      "replace": {
+        "for": "at"
+      },
+      "note": "'Anxious for sb's safety' (worried for) also exists; 'anxious about' is the clearest choice for worry.",
+      "reason": "anxious for sb = worried for them is valid"
+    },
+    "54": {
+      "expect": "control ___",
+      "replace": {
+        "of": "at"
+      },
+      "note": "Workbook C-0058: 'control of' is also standard ('lose control of'); 'have control over' is the usual pattern with have.",
+      "reason": "control of is valid"
+    },
+    "55": {
+      "expect": "solution ___",
+      "replace": {
+        "for": "with"
+      },
+      "note": "Workbook C-0159: 'solution for' also occurs, especially in business use; 'solution to' is standard with a problem.",
+      "reason": "solution for is usage-varies"
+    },
+    "61": {
+      "expect": "the fever",
+      "replace": {
+        "through": "up"
+      },
+      "note": "",
+      "reason": "get through a fever (= endure it) is plausible"
+    },
+    "66": {
+      "expect": "The story turned ___ to ",
+      "reason": "manual sense link",
+      "link": "D-0156"
+    },
+    "81": {
+      "expect": "The captain accepted the",
+      "reason": "manual sense link",
+      "link": "K-0045"
+    },
+    "83": {
+      "expect": "acting head",
+      "replace": {
+        "on behalf of": "by means of"
+      },
+      "note": "",
+      "reason": "acting head on behalf of the principal is plausible"
+    },
+    "84": {
+      "expect": "We look forward ___ from",
+      "reason": "manual sense link",
+      "link": "E-0072"
+    },
+    "86": {
+      "expect": "He is used ___ up before",
+      "reason": "manual sense link",
+      "link": "B-0162"
+    },
+    "88": {
+      "expect": "Choose the correct sente",
+      "reason": "manual sense link",
+      "link": "D-0112"
+    },
+    "89": {
+      "expect": "Reply to this letter ___",
+      "reason": "manual sense link",
+      "link": "J-0034"
+    },
+    "90": {
+      "expect": "I differ",
+      "acceptAlso": [
+        "from"
+      ],
+      "note": "Workbook A-0085/A-0086: 'differ from sb' (be unlike) and 'differ with sb' (disagree) are both standard; with 'on this question' the meaning is 'disagree', which favours 'with'.",
+      "reason": "differ from you is also standard"
+    },
+    "91": {
+      "expect": "compared ___",
+      "replace": {
+        "to": "of",
+        "against": "from"
+      },
+      "note": "Workbook A-0053: 'compare with/to' varies in practice, so 'to' is not offered as a wrong option.",
+      "reason": "compare to/against are both used"
+    },
+    "92": {
+      "expect": "The treaty was signed __",
+      "reason": "manual sense link",
+      "link": "J-0019"
+    },
+    "93": {
+      "expect": "absorbed ___",
+      "replace": {
+        "by": "on"
+      },
+      "note": "",
+      "reason": "absorbed by the novel is valid passive"
+    }
+  }
+}

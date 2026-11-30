@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PREPOSITIONS — Neo-Brutalist Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700;800&family=Literata:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0b10;
+  --panel:#15171f;
+  --border:#000000;
+  --border-dim:#2a2d36;
+  --ink:#e9ecf2;
+  --ink-2:#9399a8;
+  --accent:#00f2ff;
+  --accent-2:#ff006e;
+  --ok:#39ff14;
+  --bad:#ff3131;
+  --warn:#ffd400;
+  --font:"Space Grotesk",system-ui,sans-serif;
+  --serif:"Literata",Georgia,serif;
+  --shadow:6px 6px 0 0 var(--border);
+  --shadow-accent:6px 6px 0 0 var(--accent-2);
+}
+*,::before,::after{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{margin:0;font-weight:800;letter-spacing:-.01em}
+button,input,select,textarea{font:inherit;color:inherit;background:transparent;border:0}
+a{color:var(--accent);text-decoration:none}
+
+.nb{
+  background:var(--panel);
+  border:4px solid var(--border);
+  box-shadow:var(--shadow);
+}
+.nb.btn{
+  background:var(--panel);
+  border:4px solid var(--border);
+  box-shadow:5px 5px 0 0 var(--border);
+  color:var(--ink);
+  padding:16px 22px;
+  font-size:17px;
+  font-weight:800;
+  text-align:left;
+  cursor:pointer;
+  transition:none;
+  border-radius:0;
+}
+.nb.btn:hover{filter:brightness(1.12);box-shadow:7px 7px 0 0 var(--border);transform:translate(-2px,-2px)}
+.nb.btn:active{box-shadow:2px 2px 0 0 var(--border);transform:translate(4px,4px)}
+.nb.btn:disabled{opacity:.45;cursor:default;filter:none}
+
+.nb.accent{box-shadow:5px 5px 0 0 var(--accent-2);border-color:var(--accent-2);color:#fff;background:var(--accent-2)}
+.nb.accent:hover{background:#ff1a7f;box-shadow:7px 7px 0 0 var(--accent-2);transform:translate(-2px,-2px)}
+.nb.ok{box-shadow:5px 5px 0 0 var(--ok);border-color:var(--ok);background:var(--ok);color:#000}
+.nb.bad{box-shadow:5px 5px 0 0 var(--bad);border-color:var(--bad);background:var(--bad);color:#fff}
+
+.glitch{position:relative}
+.glitch::before,.glitch::after{content:attr(data-text);position:absolute;inset:0;opacity:.85;background:var(--bg)}
+.glitch::before{color:var(--accent);z-index:-1;animation:glitch-1 2.5s infinite linear alternate-reverse;clip-path:polygon(0 0,100% 0,100% 45%,0 45%,0 0)}
+.glitch::after{color:var(--accent-2);z-index:-2;animation:glitch-2 3s infinite linear alternate-reverse;clip-path:polygon(0 55%,100% 55%,100% 100%,0 100%,0 55%)}
+@keyframes glitch-1{0%{transform:translate(0)}20%{transform:translate(-2px,2px)}40%{transform:translate(-2px,-2px)}60%{transform:translate(2px,2px)}80%{transform:translate(2px,-2px)}100%{transform:translate(0)}}
+@keyframes glitch-2{0%{transform:translate(0)}20%{transform:translate(2px,-2px)}40%{transform:translate(2px,2px)}60%{transform:translate(-2px,-2px)}80%{transform:translate(-2px,2px)}100%{transform:translate(0)}}
+
+.header{padding:24px 20px 12px;max-width:900px;margin:0 auto}
+.brand{font-size:34px;text-transform:uppercase;letter-spacing:-.03em}
+.brand .k{color:var(--accent)}
+.sub{font-size:12px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.18em;margin-top:6px;display:block}
+.hud{display:flex;gap:12px;align-items:flex-start;margin-top:18px;flex-wrap:wrap}
+.hud .stat{background:var(--panel);border:4px solid var(--border);box-shadow:var(--shadow);padding:10px 14px;min-width:130px}
+.hud .stat .lab{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink-2);margin-bottom:4px;display:block}
+.hud .stat .val{font-size:22px;font-weight:800}
+.hud .stat.lives .val{color:var(--bad)}
+.hud .stat.streak .val{color:var(--warn)}
+.hud .stat.xp .val{color:var(--accent)}
+.timer-bar{width:100%;height:10px;border:4px solid var(--border);background:var(--panel);margin-top:16px;position:relative;overflow:hidden}
+.timer-bar i{position:absolute;inset:0;background:var(--warn);width:100%;transition:none;box-shadow:3px 0 0 0 rgba(0,0,0,.35)}
+.timer-bar i.low{background:var(--bad)}
+.timer-bar i.done{background:var(--ink-2)}
+
+.track{max-width:900px;margin:0 auto;padding:0 20px 40px}
+.question{position:relative;min-height:460px}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.qcat{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.16em;color:var(--ink-2);background:var(--panel);border:4px solid var(--border);padding:6px 12px;box-shadow:4px 4px 0 0 var(--border)}
+.qprog{font-size:13px;font-weight:800;color:var(--ink-2);text-transform:uppercase;letter-spacing:.08em}
+.qtext{font-family:var(--serif);font-size:28px;line-height:1.3;margin:0 0 22px;background:var(--panel);border:4px solid var(--border);box-shadow:7px 7px 0 0 var(--border);padding:26px 30px;position:relative}
+.blank{display:inline-block;min-width:100px;border-bottom:7px solid var(--accent);margin:0 8px;font-size:34px;color:var(--accent);font-weight:800}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.opt{background:transparent;border:4px solid var(--border-dim);color:var(--ink);padding:20px 22px;font-size:18px;font-weight:700;text-align:left;cursor:pointer;box-shadow:6px 6px 0 0 var(--border-dim);position:relative;overflow:hidden}
+.opt:hover{border-color:var(--ink);box-shadow:8px 8px 0 0 var(--border);transform:translate(-2px,-2px)}
+.opt.picked{border-color:var(--accent);box-shadow:6px 6px 0 0 var(--accent);color:var(--accent)}
+.opt.correct{border-color:var(--ok);box-shadow:6px 6px 0 0 var(--ok);background:rgba(57,255,20,.12);color:var(--ok)}
+.opt.wrong{border-color:var(--bad);box-shadow:6px 6px 0 0 var(--bad);background:rgba(255,49,49,.12);color:var(--bad)}
+.opt .tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;opacity:.6;margin-bottom:8px;display:block}
+.kicker{font-size:12px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.12em;margin-top:20px}
+
+.feed{position:fixed;top:20px;right:20px;z-index:60;display:flex;flex-direction:column;gap:10px;pointer-events:none}
+.msg{background:var(--panel);border:4px solid var(--border);box-shadow:8px 8px 0 0 var(--border);color:var(--ink);padding:14px 18px;font-size:15px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;min-width:150px;text-align:center;animation:msgIn .3s cubic-bezier(.2,0,0,1)}
+.msg.ok{border-color:var(--ok);box-shadow:8px 8px 0 0 var(--ok);color:var(--ok)}
+.msg.bad{border-color:var(--bad);box-shadow:8px 8px 0 0 var(--bad);color:var(--bad)}
+@keyframes msgIn{from{transform:translateX(40px);opacity:0}to{transform:translateX(0);opacity:1}}
+
+.results{max-width:900px;margin:0 auto;padding:0 20px 70px;text-align:center}
+.big{font-size:150px;font-weight:800;line-height:1;color:var(--ink);margin-bottom:4px}
+.big .slash{font-size:44px;color:var(--ink-2);font-weight:500;vertical-align:middle}
+.msg-big{font-size:20px;color:var(--ink-2);margin-bottom:34px}
+.strip{display:flex;gap:14px;justify-content:center;margin-bottom:30px;flex-wrap:wrap}
+.strip .pill{background:var(--panel);border:4px solid var(--border);color:var(--ink);padding:16px 24px;font-size:17px;font-weight:800;box-shadow:6px 6px 0 0 var(--border);min-width:130px}
+.strip .pill .v{display:block;font-size:38px;margin-top:5px}
+.strip .pill.ok .v{color:var(--ok)}
+.strip .pill.bad .v{color:var(--bad)}
+.strip .pill.blank .v{color:var(--ink-2)}
+.strip .pill.time .v{color:var(--accent)}
+.gauge{background:var(--panel);border:4px solid var(--border);box-shadow:var(--shadow);padding:22px 26px;margin-bottom:30px;text-align:left}
+.gauge h3{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--ink-2);margin-bottom:10px}
+.bar-track{height:12px;border:4px solid var(--border);background:#1d2026;position:relative;overflow:hidden;margin-bottom:8px}
+.bar-fill{position:absolute;inset:0;background:linear-gradient(90deg,var(--accent),var(--accent-2));width:0%;transition:none;box-shadow:3px 0 0 0 rgba(0,0,0,.35)}
+.bar-labels{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.08em}
+.mistakes{text-align:left;margin-bottom:30px}
+.mistakes h3{font-size:14px;text-transform:uppercase;letter-spacing:.14em;color:var(--ink-2);margin-bottom:12px}
+.mrow{background:var(--panel);border:4px solid var(--border);box-shadow:var(--shadow);padding:16px 20px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.mrow .s{font-size:16px;line-height:1.4}
+.mrow .s .bad{color:var(--bad);font-weight:800}
+.mrow .s .ok{color:var(--ok);font-weight:800}
+.mrow .tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-2);min-width:100px;text-align:center}
+.nav{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+
+.xp-bar{background:var(--panel);border:4px solid var(--border);box-shadow:var(--shadow);padding:10px 14px;margin-top:8px;min-width:130px}
+.xp-bar .xp-lab{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--ink-2);margin-bottom:4px;display:block}
+.xp-tr{height:8px;border:4px solid var(--border);background:#1d2026;position:relative;overflow:hidden}
+.xp-fill{position:absolute;inset:0;background:var(--accent);width:0%;transition:none;box-shadow:3px 0 0 0 rgba(0,0,0,.35)}
+.xp-num{font-size:11px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.08em;margin-top:5px;text-align:right}
+
+.hide{display:none!important}
+@media(max-width:640px){
+  .opts{grid-template-columns:1fr}
+  .qtext{font-size:22px;padding:20px 24px}
+  .big{font-size:100px}
+  .header{padding:18px 16px 8px}
+  .track,.results{padding:0 16px 40px}
+  .hud{gap:8px}
+  .hud .stat{min-width:100px;padding:8px 10px}
+}
+</style>
+</head>
+<body>
+
+<div class="feed" id="feed"></div>
+
+<header class="header">
+  <div class="brand glitch" data-text="PREPOSITIONS">PREPOSITIONS<span class="k">+</span>COLLOCATIONS</div>
+  <span class="sub">neo-brutalist dark &middot; learn by doing</span>
+  <div class="hud">
+    <div class="stat lives"><span class="val" id="lvLives">3</span><span class="lab">lives</span></div>
+    <div class="stat streak"><span class="val" id="lvStreak">0</span><span class="lab">streak</span></div>
+    <div class="stat coins"><span class="val" id="lvCoins">0</span><span class="lab">coins</span></div>
+    <div class="stat xp"><span class="val" id="lvLevel">LVL 1</span><span class="lab">level</span><div class="xp-bar"><span class="xp-lab">XP</span><div class="xp-tr"><div class="xp-fill" id="xpFill"></div></div><span class="xp-num" id="xpNum">0 / 100</span></div></div>
+  </div>
+  <div class="timer-bar"><i id="qTimer"></i></div>
+</header>
+
+<div class="track" id="track">
+  <div class="question nb" id="question">
+    <div class="qhead">
+      <span class="qcat" id="qcat">—</span>
+      <span class="qprog" id="qprog">1 / 10</span>
+    </div>
+    <p class="qtext" id="qtext">Loading…</p>
+    <div class="opts" id="opts"></div>
+    <p class="kicker" id="kicker">Press 1&ndash;4 to answer &middot; ArrowRight to skip</p>
+  </div>
+</div>
+
+<section class="results hide" id="results">
+  <div class="big" id="big">0<span class="slash"> / 10</span></div>
+  <div class="msg-big" id="msgBig"></div>
+  <div class="strip">
+    <div class="pill ok"><span>accuracy</span><span class="v" id="sAcc">0%</span></div>
+    <div class="pill bad"><span>mistakes</span><span class="v" id="sMistakes">0</span></div>
+    <div class="pill time"><span>time taken</span><span class="v" id="sTime">0s</span></div>
+  </div>
+  <div class="gauge">
+    <h3>accuracy gauge</h3>
+    <div class="bar-track"><div class="bar-fill" id="accFill"></div></div>
+    <div class="bar-labels"><span>0%</span><span>50%</span><span>100%</span></div>
+  </div>
+  <div class="mistakes">
+    <h3>mistakes &amp; fixes</h3>
+    <div id="mistakeList"></div>
+  </div>
+  <div class="nav">
+    <button class="nb btn accent" id="btnAgain">play again</button>
+    <button class="nb btn" id="btnCategories">change category</button>
+  </div>
+</section>
+
+<script>
+(function(){
+"use strict";
+
+function Q(c,s,o,a,e,r,m){return {c:c,s:s,o:o,a:a,e:e,r:r,m:m};}
+
+var BANK=[
+Q("Time","The programme begins ___ 6.30 in the evening.",["in","on","at","by"],2,"A clock time is a point, so it takes at.","AT + clock time","Times on a clock always take AT."),
+Q("Time","Our school reopens ___ 12 June.",["in","on","at","from"],1,"A date is a single day, so on is used.","ON + date or day","Days and dates take ON."),
+Q("Time","My grandmother was born ___ 1954.",["on","at","in","since"],2,"A year is a long period, so in is used.","IN + year","Long stretches of time take IN."),
+Q("Time","The stars are visible ___ night.",["in","on","at","during"],2,"Night is the exception to the parts-of-day rule and takes at.","AT night","IN the morning, but AT night."),
+Q("Time","He has been unwell ___ Tuesday.",["for","since","from","by"],1,"Tuesday is a starting point, so since is used with the perfect tense.","SINCE + point","Since answers 'since when?'."),
+Q("Time","She practised the piano ___ two hours.",["since","from","for","during"],2,"Two hours is a length of time, so for is used.","FOR + length","For answers 'how long?'."),
+Q("Time","Please submit the form ___ Monday at the latest.",["till","by","until","since"],1,"By means not later than that moment.","BY = deadline","By stops the clock; till keeps it running."),
+Q("Time","He waited at the gate ___ his father arrived.",["by","for","till","since"],2,"The waiting continued right up to that moment.","TILL = duration up to a point","If the action continues, use TILL."),
+Q("Place","She is standing ___ the bus stop.",["in","on","at","by"],2,"A bus stop is a point, not an area you are inside.","AT = a point","Points and stops take AT."),
+Q("Place","My uncle lives ___ Hyderabad.",["at","in","on","to"],1,"A city treated as a place of residence takes in.","IN + town","Living in a city takes IN."),
+Q("Place","There is a lizard ___ the ceiling.",["in","on","at","above"],1,"It is in contact with the surface, so on is correct.","ON = contact","Contact beats position: ON, not above."),
+Q("Direction","He walked ___ the room and shut the door.",["in","into","at","on"],1,"A verb of motion signals movement from outside to inside.","INTO = inward","Motion verb + inside → INTO."),
+Q("Direction","The boy climbed ___ the wall to fetch the ball.",["on","onto","in","above"],1,"Onto is the moving form of on.","ONTO = surface","Climb, jump and leap take ONTO."),
+Q("Direction","The children ran ___ the house shouting.",["out","out of","from","off"],1,"Out of is the double preposition needed before a noun.","OUT OF + noun","'Out' alone cannot take an object."),
+Q("Direction","We drove ___ the narrow lane for a kilometre.",["across","along","through","over"],1,"Along means following the length of something.","ALONG = length","Roads, rivers and corridors take ALONG."),
+Q("Confused","The money was shared ___ the two sisters.",["among","between","amongst","within"],1,"Two people take between.","BETWEEN = two","Two → between. A group → among."),
+Q("Confused","He sat quietly ___ his elder brother.",["besides","beside","between","among"],1,"Beside means at the side of.","BESIDE = side","Besides has an extra S for an extra thing."),
+Q("Confused","___ mathematics, she also teaches physics.",["Beside","Besides","Except","Among"],1,"Besides means in addition to.","BESIDES = addition","Besides adds; except subtracts."),
+Q("Confused","The essay was written ___ Ravi ___ a blue pen.",["with, by","by, with","by, by","from, with"],1,"By marks the doer, with marks the instrument.","BY = agent, WITH = tool","In the passive, the person is always BY."),
+Q("Confused","The summit rises three thousand metres ___ sea level.",["over","above","upon","across"],1,"Above expresses a higher level on a scale, with no contact.","ABOVE = higher","Covering → OVER; only higher → ABOVE."),
+Q("Confused","The puppy is hiding ___ the sofa.",["below","under","beneath of","down"],1,"Under means directly beneath, often concealed.","UNDER = beneath","Under implies something above it."),
+Q("Confused","We swam ___ the lake to the far bank.",["through","across","along","over"],1,"Across is movement from one side to the other of a surface.","ACROSS = side","Surfaces take ACROSS; volumes take THROUGH."),
+Q("Confused","The path runs ___ a dense forest.",["across","through","along","over"],1,"A forest has volume, so you pass inside it.","THROUGH = inside","Forests, crowds and tunnels take THROUGH."),
+Q("Confused","We arrived ___ time to see the opening scene.",["on","in","at","by"],1,"In time means early enough, with a margin.","IN TIME = early","In time saves you; on time is the timetable."),
+Q("Confused","The flight departed ___ time, exactly at 9.15.",["in","on","at","by"],1,"On time means punctually, at the scheduled moment.","ON TIME = punctual","Exactly as scheduled → ON TIME."),
+Q("Confused","___ his poor health, he completed the marathon.",["Inspite of","Despite of","In spite of","Owing to"],2,"In spite of is written as three separate words.","IN SPITE OF = despite","Despite takes no OF; in spite of always does."),
+Q("Confused","The delay was ___ a technical fault.",["owing to","due to","because","despite"],1,"Due to follows the verb 'was' and modifies the noun 'delay'.","DUE TO after BE","If it follows 'was', use DUE TO."),
+Q("Verb + prep","Every citizen must abide ___ the law.",["with","to","by","in"],2,"Abide by means to obey or comply with.","ABIDE BY = obey","Abide BY rules; comply WITH orders."),
+Q("Verb + prep","The syllabus consists ___ eight units.",["in","of","with","from"],1,"Consist of introduces the parts of a whole.","CONSIST OF","Consist OF, but comprise takes nothing."),
+Q("Verb + prep","He was accused ___ forging the signature.",["for","with","of","in"],2,"Accused takes of; charged takes with.","ACCUSED OF","Same idea, different prepositions."),
+Q("Verb + prep","She apologised ___ the delay.",["of","for","on","about"],1,"You apologise for the offence and to the person.","APOLOGISE FOR fault","Two prepositions, two different jobs."),
+Q("Verb + prep","I prefer walking ___ cycling.",["than","over","to","from"],2,"Prefer always takes to, never than.","PREFER A TO B","Only 'would rather' takes 'than'."),
+Q("Verb + prep","He insisted ___ paying the whole bill.",["to","for","on","in"],2,"Insist takes on, and the gerund follows because on is a preposition.","INSIST ON + -ing","A preposition is never followed by 'to + verb'."),
+Q("Verb + prep","The nurse attended ___ the patient all night.",["to","on","for","at"],1,"Attend on means to look after or serve.","ATTEND ON = care","Attend TO your work; a nurse attends ON a patient."),
+Q("Verb + prep","You should not interfere ___ their private quarrel.",["with","in","on","at"],1,"Interfere in a matter; interfere with a person or thing.","INTERFERE IN matter","Matters take IN, people take WITH."),
+Q("Verb + prep","Our firm deals ___ imported machinery.",["with","in","on","at"],1,"Deal in is used for the goods traded.","DEAL IN goods","Deal IN goods; deal WITH a topic."),
+Q("Verb + prep","This chapter deals ___ the causes of soil erosion.",["in","with","on","about"],1,"Deal with is used for a subject treated.","DEAL WITH subject","Books deal WITH topics."),
+Q("Verb + prep","The old man died ___ pneumonia last winter.",["from","of","by","with"],1,"Die of a disease; die from a wound or an external cause.","DIE OF disease","Disease → OF. Injury → FROM."),
+Q("Verb + prep","Two of the soldiers died ___ their wounds.",["of","from","by","with"],1,"Wounds are an external cause, so from is used.","DIE FROM wound","Injuries and accidents take FROM."),
+Q("Verb + prep","The accident resulted ___ the loss of two lives.",["from","into","in","to"],2,"Result in introduces the effect.","RESULT IN effect","Cause → result IN. Effect → result FROM."),
+Q("Verb + prep","The fire resulted ___ a short circuit.",["in","from","of","by"],1,"Result from introduces the cause.","RESULT FROM cause","Ask which side is the cause."),
+Q("Verb + prep","She was robbed ___ her handbag in the crowd.",["from","with","of","by"],2,"Rob takes of before the thing taken.","ROB OF thing","Rob the person, steal the thing."),
+Q("Verb + prep","The manager congratulated her ___ her promotion.",["for","at","on","about"],2,"Congratulate takes on.","CONGRATULATE ON","Congratulate ON, compliment ON, insist ON."),
+Q("Adj + prep","He is not accustomed ___ this cold weather.",["with","for","to","in"],2,"Accustomed takes to.","ACCUSTOMED TO","Accustomed, addicted, averse — all take TO."),
+Q("Adj + prep","This edition is far superior ___ the earlier one.",["than","to","from","over"],1,"Superior takes to and never than.","SUPERIOR TO","This family is already comparative — no 'than'."),
+Q("Adj + prep","Her handwriting is quite different ___ mine.",["than","to","from","with"],2,"ICSE expects different from.","DIFFERENT FROM","From is the safe answer in an examination."),
+Q("Adj + prep","The region is famous ___ its silk weaving.",["of","for","in","with"],1,"Famous for a quality, product or achievement.","FAMOUS FOR","Famous FOR good reasons, notorious FOR bad ones."),
+Q("Adj + prep","She was angry ___ her brother for losing the keys.",["on","at","with","against"],2,"Angry with a person; angry at or about a thing.","ANGRY WITH person","People take WITH, things take AT."),
+Q("Adj + prep","This soil is deficient ___ nitrogen.",["of","in","at","with"],1,"Deficient takes in.","DEFICIENT IN","Weak IN, rich IN, proficient IN, deficient IN."),
+Q("Adj + prep","He is addicted ___ playing online games.",["with","of","to","in"],2,"Addicted takes to, and the gerund follows.","ADDICTED TO + -ing","The TO here is a preposition, so use -ing."),
+Q("Adj + prep","She is anxious ___ her daughter's health.",["for","about","of","with"],1,"Anxious about means worried.","ANXIOUS ABOUT = worried","Anxious FOR means eager."),
+Q("Adj + prep","The candidate is eligible ___ the scholarship.",["to","of","for","in"],2,"Eligible takes for.","ELIGIBLE FOR","Eligible, qualified, fit, ready — all take FOR."),
+Q("Noun + prep","There is still no cure ___ the common cold.",["of","to","for","against"],2,"The noun cure takes for.","CURE FOR","Noun: cure FOR. Verb: cured OF."),
+Q("Noun + prep","He has little control ___ his temper.",["on","over","of","in"],1,"Control takes over.","CONTROL OVER","Authority, control, influence, victory — all take OVER."),
+Q("Noun + prep","There is no simple solution ___ this problem.",["of","for","to","about"],2,"Solution takes to.","SOLUTION TO","Solution, answer, key, reply — all take TO."),
+Q("Noun + prep","There has been a sharp rise ___ vegetable prices.",["of","in","on","at"],1,"Rise, fall, increase and decrease take in.","RISE IN","Changes in quantity take IN."),
+Q("Noun + prep","He bore a grudge ___ his former partner.",["to","on","against","with"],2,"Grudge takes against.","GRUDGE AGAINST","Prejudice, grudge, complaint about a person — AGAINST."),
+Q("Noun + prep","She has a real talent ___ mimicry.",["of","in","for","at"],2,"Talent takes for.","TALENT FOR","Talent, taste, passion, appetite — all take FOR."),
+Q("Noun + prep","Smoking has a harmful effect ___ the lungs.",["to","for","on","in"],2,"Effect takes on before the thing affected.","EFFECT ON","An effect OF X ON Y."),
+Q("Phrasal verb","The cricket match was called ___ because of the storm.",["out","off","up","for"],1,"Call off means to cancel.","CALL OFF = cancel","Call FOR means demand or require."),
+Q("Phrasal verb","It took him a month to get ___ the fever.",["through","off","over","by"],2,"Get over means to recover from.","GET OVER = recover","Get THROUGH means finish or pass."),
+Q("Phrasal verb","I cannot put ___ with such rudeness any longer.",["off","on","out","up"],3,"Put up with means to tolerate.","PUT UP WITH = tolerate","Put OFF is postpone; put UP WITH is endure."),
+Q("Phrasal verb","Cholera broke ___ in the camp after the floods.",["down","into","out","up"],2,"Break out is used for the sudden start of disease, war or fire.","BREAK OUT = start","Epidemics, wars and fires break OUT."),
+Q("Phrasal verb","He takes ___ his grandfather in both looks and temper.",["to","after","up","on"],1,"Take after means to resemble a relative.","TAKE AFTER = resemble","Take TO means develop a liking for."),
+Q("Phrasal verb","The police promised to look ___ the complaint.",["for","after","into","on"],2,"Look into means to investigate.","LOOK INTO = investigate","Look AFTER is care for; look FOR is search."),
+Q("Phrasal verb","The story turned ___ to be completely false.",["up","over","down","out"],3,"Turn out means to prove to be.","TURN OUT = prove","Turn UP means arrive or be found."),
+Q("Phrasal verb","She was brought ___ by her aunt in Darjeeling.",["out","about","up","round"],2,"Bring up means to rear a child.","BRING UP = rear","Bring ABOUT means cause."),
+Q("Phrasal verb","I ran ___ my old class teacher at the market.",["over","after","into","down"],2,"Run into means to meet by chance.","RUN INTO = chance","Run OVER means knock down with a vehicle."),
+Q("Phrasal verb","The plan fell ___ for want of funds.",["out","behind","back","through"],3,"Fall through means to fail to happen.","FALL THROUGH = fail","Fall OUT means quarrel."),
+Q("Phrasal verb","We have run ___ petrol; the tank is empty.",["out","out of","off","down"],1,"Run out of is the form used before an object.","RUN OUT OF + obj","Without an object: 'the petrol has run out'."),
+Q("Phrasal verb","The monsoon has set ___ earlier than usual.",["off","out","in","up"],2,"Set in means to begin and seem likely to continue.","SET IN = begin","Rains, decay and winter set IN."),
+Q("Phrasal verb","He was let ___ with a stern warning.",["out","off","down","away"],1,"Let off means to release with little or no punishment.","LET OFF = excuse","Let DOWN means disappoint."),
+Q("Phrasal verb","She saw ___ his excuses immediately.",["over","into","through","off"],2,"See through means to detect a deception.","SEE THROUGH = detect","See OFF is to accompany a departing traveller."),
+Q("Phrasal verb","The committee has put ___ a new proposal.",["off","forward","up","out"],1,"Put forward means to propose.","PUT FORWARD = propose","Put OFF is postpone; put UP is accommodate."),
+Q("No preposition","The council refused to discuss ___ the matter further.",["about","on","over","—"],3,"Discuss is transitive and takes its object directly.","DISCUSS takes none","The noun 'discussion' takes ABOUT; the verb takes nothing."),
+Q("No preposition","The students entered ___ the examination hall in silence.",["into","in","to","—"],3,"Enter takes no preposition before a physical place.","ENTER takes none","Only 'enter into an agreement' keeps INTO."),
+Q("No preposition","The delegation reached ___ the venue an hour early.",["at","to","in","—"],3,"Reach is transitive; it is arrive that needs a preposition.","REACH takes none","Reach the station, but arrive AT the station."),
+Q("No preposition","The federation comprises ___ twelve member states.",["of","in","with","—"],3,"Comprise already contains the sense of 'consist of'.","COMPRISE takes none","Use 'consists of' if you want a preposition."),
+Q("No preposition","The police are investigating ___ the disappearance.",["into","in","about","—"],3,"Investigate is transitive.","INVESTIGATE takes none","But the noun takes one: an inquiry INTO."),
+Q("No preposition","He emphasised ___ the need for punctuality.",["on","upon","about","—"],3,"Emphasise is transitive; only the noun takes a preposition.","EMPHASISE takes none","Verb: emphasise X. Noun: emphasis ON X."),
+Q("Phrase prep","The captain accepted the trophy ___ the whole team.",["in favour of","on behalf of","in place of","by means of"],1,"On behalf of means as the representative of.","ON BEHALF OF = rep","In place of means instead of — a different idea."),
+Q("Phrase prep","I am writing ___ your advertisement of 3 May.",["with reference to","in spite of","on account of","by virtue of"],0,"With reference to introduces the matter being written about.","WITH REFERENCE TO","Standard in formal letters."),
+Q("Phrase prep","He was appointed acting head ___ the regular principal.",["on behalf of","in lieu of","in spite of","in front of"],1,"In lieu of means in place of.","IN LIEU OF = instead","Lieu is French for 'place'."),
+Q("Gerund rule","We look forward ___ from you at your earliest convenience.",["to hear","for hearing","to hearing","hearing"],2,"In 'look forward to', the to is a preposition, so an -ing form follows.","Preposition + gerund","If TO is a preposition, use -ing after it."),
+Q("Gerund rule","She travelled to Vellore with a view ___ medicine.",["to study","to studying","for study","of studying"],1,"With a view to is a phrase preposition and takes a gerund.","WITH A VIEW TO + -ing","Same rule as 'look forward to'."),
+Q("Gerund rule","He is used ___ up before sunrise.",["to get","to getting","for getting","get"],1,"'Used to' meaning habitual takes a gerund because to is a preposition here.","BE USED TO + -ing","'Used to do' (past habit) is different from 'be used to doing'."),
+Q("Syntax","Choose the correct sentence.",["Please look her after till I return.","Please look after her till I return.","Please look after she till I return.","Please after look her till I return."],1,"Look after is inseparable, so the object stays after the particle even when it is a pronoun.","Inseparable phrasal","Come across, get over, look into, take after — object never splits them."),
+Q("Syntax","Choose the correct sentence.",["Kindly put off it till Monday.","Kindly put off till Monday it.","Kindly put it off till Monday.","Kindly off put it till Monday."],2,"Put off is separable, and a pronoun object must sit between the verb and the particle.","Separable phrasal","A pronoun always goes in the middle."),
+Q("Confused","Reply to this letter ___ seven days of receiving it.",["in","within","by","after"],1,"Within means before the end of that period.","WITHIN = before end","IN an hour = after an hour has passed."),
+Q("Confused","I differ ___ you on this question, though I respect your view.",["from","with","against","to"],1,"Differ with a person in opinion; differ from a thing.","DIFFER WITH person","People take WITH, things take FROM."),
+Q("Confused","The manuscript is being compared ___ the printed edition.",["to","with","against","by"],1,"Compare with is used for like things examined side by side.","COMPARE WITH like","Compare TO is for a metaphor: life compared TO a journey."),
+Q("Confused","The treaty was signed ___ India, Nepal and Bhutan.",["among","amongst","between","within"],2,"Between is used when the parties are named individually, even if more than two.","BETWEEN + named","Named separately → BETWEEN, however many."),
+Q("Confused","He was so absorbed ___ the novel that he missed his stop.",["with","by","in","at"],2,"Absorbed takes in when it means deeply engaged.","ABSORBED IN","Absorbed, engrossed, immersed — all take IN."),
+Q("Confused","The value of the rupee has fallen ___ five per cent.",["with","by","for","at"],1,"By expresses the extent of a change.","BY = extent","Prices rise BY an amount, TO a figure.")
+];
+
+var CATS=["all","Time","Place","Direction","Confused","Verb + prep","Adj + prep","Noun + prep","Phrasal verb","No preposition","Phrase prep","Gerund rule","Syntax"];
+
+var EL={
+ feed:document.getElementById("feed"),
+ question:document.getElementById("question"),
+ results:document.getElementById("results"),
+ qcat:document.getElementById("qcat"),
+ qprog:document.getElementById("qprog"),
+ qtext:document.getElementById("qtext"),
+ opts:document.getElementById("opts"),
+ kicker:document.getElementById("kicker"),
+ qTimer:document.getElementById("qTimer"),
+ lvLives:document.getElementById("lvLives"),
+ lvStreak:document.getElementById("lvStreak"),
+ lvCoins:document.getElementById("lvCoins"),
+ lvLevel:document.getElementById("lvLevel"),
+ xpFill:document.getElementById("xpFill"),
+ xpNum:document.getElementById("xpNum"),
+ big:document.getElementById("big"),
+ msgBig:document.getElementById("msgBig"),
+ sAcc:document.getElementById("sAcc"),
+ sMistakes:document.getElementById("sMistakes"),
+ sTime:document.getElementById("sTime"),
+ accFill:document.getElementById("accFill"),
+ mistakeList:document.getElementById("mistakeList"),
+ btnAgain:document.getElementById("btnAgain"),
+ btnCategories:document.getElementById("btnCategories")
+};
+
+var state={
+ cat:"all",
+ pool:[],
+ qs:[],
+ idx:0,
+ answers:[],
+ done:false,
+ correct:0,
+ wrong:0,
+ skipped:0,
+ streak:0,
+ maxStreak:0,
+ lives:3,
+ coins:0,
+ xp:0,
+ level:1,
+ xpMax:100,
+ startTime:0,
+ timer:null,
+ qTimeLeft:15,
+ qTimeLimit:15,
+ mistakes:[]
+};
+
+function shuffle(arr){
+ var a=arr.slice();
+ for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}
+ return a;
+}
+function filterBank(cat){
+ if(cat==="all")return BANK.slice();
+ return BANK.filter(function(q){return q.c===cat;});
+}
+function startQuiz(){
+ state.pool=shuffle(filterBank(state.cat));
+ state.qs=state.pool.slice(0,10);
+ state.idx=0;
+ state.answers=new Array(state.qs.length);
+ state.done=false;
+ state.correct=0; state.wrong=0; state.skipped=0;
+ state.streak=0; state.lives=3; state.mistakes=[];
+ state.startTime=Date.now();
+ state.qTimeLeft=state.qTimeLimit;
+ clearInterval(state.timer);
+ EL.question.classList.remove("hide");
+ EL.results.classList.add("hide");
+ renderHud();
+ render();
+ startQTimer();
+}
+function renderHud(){
+ EL.lvLives.textContent=state.lives;
+ EL.lvStreak.textContent=state.streak;
+ EL.lvCoins.textContent=state.coins;
+ EL.lvLevel.textContent="LVL "+state.level;
+ var pct=Math.min(100,Math.round(state.xp/state.xpMax*100));
+ EL.xpFill.style.width=pct+"%";
+ EL.xpNum.textContent=state.xp+" / "+state.xpMax;
+}
+function render(){
+ if(state.done)return finish();
+ var q=state.qs[state.idx];
+ EL.qcat.textContent=q.c.toUpperCase();
+ EL.qprog.textContent=(state.idx+1)+" / "+state.qs.length;
+ EL.qtext.innerHTML=q.s.indexOf("___")>-1?q.s.replace("___",'<span class="blank"></span>'):q.s;
+ EL.opts.innerHTML="";
+ q.o.forEach(function(t,i){
+  var b=document.createElement("button");
+  b.className="nb opt";
+  b.innerHTML='<span class="tag">'+(i+1)+"</span>"+t;
+  b.addEventListener("click",function(){pick(i);});
+  EL.opts.appendChild(b);
+ });
+ EL.kicker.textContent="Press 1&ndash;4 to answer &middot; ArrowRight to skip";
+ state.qTimeLeft=state.qTimeLimit;
+ EL.qTimer.classList.remove("low","done");
+}
+function startQTimer(){
+ clearInterval(state.timer);
+ state.qTimeLeft=state.qTimeLimit;
+ var bar=EL.qTimer;
+ bar.style.width="100%";
+ var step=100/state.qTimeLimit;
+ state.timer=setInterval(function(){
+  state.qTimeLeft--;
+  var w=Math.max(0,state.qTimeLeft/state.qTimeLimit*100);
+  bar.style.width=w+"%";
+  bar.classList.toggle("low",state.qTimeLeft<=5);
+  if(state.qTimeLeft<=0){
+   clearInterval(state.timer);
+   bar.classList.add("done");
+   skipByTime();
+  }
+ },1000);
+}
+function skipByTime(){
+ if(state.done)return;
+ state.skipped++;
+ state.streak=0;
+ addFeed("TIME OUT","bad");
+ applyLifeLoss();
+ advance();
+}
+function addFeed(txt,cls){
+ var m=document.createElement("div");
+ m.className="msg "+(cls||"");
+ m.textContent=txt;
+ EL.feed.appendChild(m);
+ setTimeout(function(){m.remove();},1200);
+}
+function addXP(amount){
+ state.xp+=amount;
+ while(state.xp>=state.xpMax){
+  state.xp-=state.xpMax;
+  state.level++;
+  state.xpMax=Math.floor(state.xpMax*1.4);
+  addFeed("LEVEL UP! LVL "+state.level,"ok");
+ }
+ renderHud();
+}
+function pick(i){
+ if(state.done)return;
+ clearInterval(state.timer);
+ state.qTimeLeft=0;
+ var bs=EL.opts.querySelectorAll(".opt");
+ bs.forEach(function(b,n){b.classList.remove("picked");});
+ bs[i].classList.add("picked");
+ var q=state.qs[state.idx];
+ if(i===q.a){
+  state.correct++;
+  state.streak++;
+  if(state.streak>state.maxStreak)state.maxStreak=state.streak;
+  var earned=10+Math.min(state.streak,5)*2;
+  state.coins+=earned;
+  addXP(15);
+  bs[i].classList.add("correct");
+  addFeed("+"+earned+" COINS","ok");
+  state.answers[state.idx]={i:i,correct:true};
+ }else{
+  state.wrong++;
+  state.streak=0;
+  state.coins=Math.max(0,state.coins-3);
+  addXP(5);
+  bs[i].classList.add("wrong");
+  bs[q.a].classList.add("correct");
+  addFeed("-1 LIFE","bad");
+  state.answers[state.idx]={i:i,correct:false,q:q};
+  state.mistakes.push({q:q,mine:q.o[i],right:q.o[q.a],e:q.e,r:q.r,m:q.m});
+  applyLifeLoss();
+ }
+ renderHud();
+ setTimeout(advance,900);
+}
+function applyLifeLoss(){
+ if(!state.done&&state.wrong>0&&state.wrong%1===0){
+  // lose a life only on actual wrong (handled in pick)
+ }
+}
+// lose life handled when wrong answer picked; decrement lives there instead
+function advance(){
+ if(state.done)return;
+ if(state.idx<state.qs.length-1){
+  state.idx++;
+  render();
+  startQTimer();
+ }else{
+  finish();
+ }
+}
+function finish(){
+ state.done=true;
+ clearInterval(state.timer);
+ var totalSecs=Math.round((Date.now()-state.startTime)/1000);
+ var acc=state.qs.length?Math.round(state.correct/state.qs.length*100):0;
+ EL.big.innerHTML=state.correct+'<span class="slash"> / '+state.qs.length+'</span>';
+ var pct=acc;
+ var msg;
+ if(pct>=90)msg="Elite. Neo-brutalist mastery unlocked.";
+ else if(pct>=75)msg="Strong. One more run and you own it.";
+ else if(pct>=50)msg="Decent. Review the mistakes below.";
+ else msg="Keep drilling. The rules are waiting.";
+ EL.msgBig.textContent=msg;
+ EL.sAcc.textContent=pct+"%";
+ EL.sMistakes.textContent=state.wrong;
+ EL.sTime.textContent=formatTime(totalSecs);
+ EL.accFill.style.width=pct+"%";
+ var html="";
+ if(!state.mistakes.length){html='<p style="margin:0;font-size:14px;color:var(--ink-2)">No mistakes. Perfect run.</p>';}
+ else{
+  state.mistakes.forEach(function(mk,i){
+   html+='<div class="mrow">'+
+    '<div class="s">'+mk.q.s.replace("___",'<span class="bad">'+mk.right+'</span>')+'</div>'+
+    '<div class="tag">'+mk.q.c+'</div>'+
+    '</div>'+
+    '<div style="margin:6px 0 2px;text-align:left;font-size:12px;color:var(--ink-2)"><b>You answered:</b> <span class="bad">'+mk.mine+'</span> &middot; <b>Correct:</b> <span class="ok">'+mk.right+'</span></div>'+
+    '<div style="margin-top:4px;text-align:left;font-size:13px;color:var(--ink-2)">'+mk.e+'</div>';
+   if(mk.m)html+='<div style="margin-top:4px;text-align:left;font-size:13px;background:var(--panel);border:4px solid var(--border);padding:8px 12px;color:var(--ink-2)"><b>Remember:</b> '+mk.m+'</div>';
+   html+='</div>';
+  });
+ }
+ EL.mistakeList.innerHTML=html;
+ EL.question.classList.add("hide");
+ EL.results.classList.remove("hide");
+ EL.results.scrollIntoView({behavior:"smooth"});
+ // award coins for finishing
+ state.coins+=5;
+ renderHud();
+}
+function formatTime(s){
+ var m=Math.floor(s/60),r=s%60;
+ return (m?m+"m ":"")+r+"s";
+}
+document.addEventListener("keydown",function(e){
+ if(state.done)return;
+ if(e.key>="1"&&e.key<="4"){
+  var n=+e.key-1;
+  if(state.qs[state.idx]&&n<state.qs[state.idx].o.length)pick(n);
+ } else if(e.key==="ArrowRight"){skipByTime();}
+ else if(e.key==="ArrowLeft"&&state.idx>0){}
+});
+// category selector
+var catBox=document.createElement("div");
+catBox.style.position="fixed";catBox.style.inset="0";catBox.style.background="rgba(0,0,0,.75)";catBox.style.zIndex="90";catBox.style.display="none";catBox.style.justifyContent="center";catBox.style.alignItems="center";catBox.style.flexDirection="column";catBox.style.gap="14px";
+var catTitle=document.createElement("div");catTitle.style.fontSize="20px";catTitle.style.fontWeight="800";catTitle.style.textTransform="uppercase";catTitle.style.letterSpacing=".1em";catTitle.textContent="CHOOSE CATEGORY";
+var catGrid=document.createElement("div");catGrid.style.display="grid";catGrid.style.gridTemplateColumns="repeat(4,1fr)";catGrid.style.gap="12px";catGrid.style.width="min(700px,92vw)";
+CATS.forEach(function(c){
+ var b=document.createElement("button");
+ b.className="nb btn";
+ b.textContent=c.toUpperCase();
+ b.style.textAlign="center";
+ b.addEventListener("click",function(){
+  state.cat=c;
+  catBox.style.display="none";
+  startQuiz();
+ });
+ catGrid.appendChild(b);
+});
+var closeCat=document.createElement("button");closeCat.className="nb btn";closeCat.textContent="CLOSE";closeCat.style.textAlign="center";closeCat.style.width="min(700px,92vw)";
+closeCat.addEventListener("click",function(){catBox.style.display="none";});
+catBox.appendChild(catTitle);catBox.appendChild(catGrid);catBox.appendChild(closeCat);
+document.body.appendChild(catBox);
+EL.btnCategories.addEventListener("click",function(){catBox.style.display="flex";});
+catBox.addEventListener("click",function(e){if(e.target===catBox)catBox.style.display="none";});
+
+EL.btnAgain.addEventListener("click",startQuiz);
+startQuiz();
+})();
+</script>
+</body>
+</html>

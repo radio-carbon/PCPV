@@ -1,0 +1,323 @@
+{
+  "//": "Manual review decisions for the PSF question bank. rejectExamples: database example sentences not used as questions ('<ID> e1|e2': reason). amendExamples: database-example questions that keep their sentence but accept further answers, or leave some real-but-different answers unscored. approvedAnswers: question ids whose answer is not one of the row's listed prepositional words but was checked by hand. nearMiss: extra answers left unscored on a row's database-example questions, carried over from the 2026-10-30 review.",
+  "rejectExamples": {
+    "M0069 e1": "both 'including' and 'excluding' fit the sentence",
+    "K0134 e1": "the sentence itself contains 'by night', which gives the answer away",
+    "K0073 e1": "the sentence itself contains 'at worst', which gives the answer away",
+    "K0251 e1": "the sentence itself contains 'in practice', which gives the answer away",
+    "K0171 e1": "'not for money' in the same sentence gives the answer away",
+    "K0129 e1": "'by accident' in the same sentence gives the answer away",
+    "K0500 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0484 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0486 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0408 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0403 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0404 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0414 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0415 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0507 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0233 e1": "both the phrase and its opposite fit the bare sentence",
+    "K0518 e1": "'to the point' and 'beside the point' fit as well as 'off the point'",
+    "D0251 e1": "'way' is a noun, not a preposition or particle (2026-11-19 audit); the row is tested on 'give way TO'"
+  },
+  "approvedAnswers": {
+    "D-0251|blank-typed|a18on329": "give way TO sb/sth (yield to): 'to' is the preposition this idiom takes; 'way' itself is a noun (2026-11-19)",
+    "D-0251|blank-typed|a4cyyn3": "give way TO sb/sth (yield to): 'to' is the preposition this idiom takes; 'way' itself is a noun (2026-11-19)"
+  },
+  "nearMiss": {
+    "A-0180": {
+      "add": [
+        "with"
+      ],
+      "reason": "suffer with asthma is acceptable, especially in BrE"
+    },
+    "B-0045": {
+      "add": [
+        "at"
+      ],
+      "reason": "disappointed at the results is standard"
+    },
+    "B-0117": {
+      "add": [
+        "at",
+        "by"
+      ],
+      "reason": "pleased at / pleased by the results are both standard"
+    },
+    "C-0054": {
+      "add": [
+        "for",
+        "from"
+      ],
+      "reason": "consequences for/from climate change are grammatical (different focus)"
+    },
+    "C-0063": {
+      "add": [
+        "from"
+      ],
+      "reason": "the danger from fire is standard"
+    },
+    "C-0081": {
+      "add": [
+        "about"
+      ],
+      "reason": "enthusiasm about teaching is standard"
+    },
+    "C-0153": {
+      "add": [
+        "from"
+      ],
+      "reason": "the risk from infection is used"
+    },
+    "C-0180": {
+      "add": [
+        "of"
+      ],
+      "reason": "a witness of the crime is acceptable"
+    },
+    "F-0028": {
+      "add": [
+        "to"
+      ],
+      "reason": "draw comparisons to her earlier work is common"
+    },
+    "F-0042": {
+      "add": [
+        "in"
+      ],
+      "reason": "have a look in your notes is grammatical (look inside)"
+    },
+    "F-0067": {
+      "add": [
+        "about"
+      ],
+      "reason": "make arrangements about the trip is grammatical"
+    },
+    "F-0085": {
+      "add": [
+        "for"
+      ],
+      "reason": "raise awareness for a cause is common current usage"
+    },
+    "K-0045": {
+      "add": [
+        "in"
+      ],
+      "reason": "in behalf of is an older AmE variant"
+    }
+  },
+  "amendExamples": {
+    "M0015 e1": {
+      "accept": [
+        "in"
+      ],
+      "reason": "BrE also says 'in the team'"
+    },
+    "M0017 e1": {
+      "unscored": [
+        "about"
+      ],
+      "reason": "'a talk about wildlife' is correct but less formal; the row teaches 'on'"
+    },
+    "M0024 e1": {
+      "accept": [
+        "below"
+      ]
+    },
+    "M0035 e1": {
+      "accept": [
+        "above"
+      ],
+      "unscored": [
+        "past"
+      ]
+    },
+    "M0052 e1": {
+      "accept": [
+        "from"
+      ],
+      "reason": "die of / from are both standard"
+    },
+    "M0053 e1": {
+      "unscored": [
+        "by"
+      ],
+      "reason": "'poems by Tagore' is equally correct English"
+    },
+    "M0070 e1": {
+      "unscored": [
+        "despite"
+      ]
+    },
+    "M0075 e1": {
+      "accept": [
+        "on"
+      ]
+    },
+    "M0076 e1": {
+      "unscored": [
+        "to"
+      ],
+      "reason": "'threw a stone to the dog' is grammatical with a different meaning"
+    },
+    "M0086 e1": {
+      "accept": [
+        "upon"
+      ]
+    },
+    "M0088 e1": {
+      "accept": [
+        "beside"
+      ],
+      "unscored": [
+        "near"
+      ]
+    },
+    "M0104 e1": {
+      "accept": [
+        "till",
+        "until"
+      ]
+    },
+    "M0106 e1": {
+      "unscored": [
+        "of"
+      ]
+    },
+    "M0112 e1": {
+      "unscored": [
+        "to",
+        "than"
+      ],
+      "reason": "different to (BrE) / than (AmE) exist; the row teaches 'from'"
+    },
+    "M0147 e1": {
+      "accept": [
+        "under"
+      ]
+    },
+    "K0188 e1": {
+      "accept": [
+        "in"
+      ],
+      "reason": "'in ages' is equally idiomatic"
+    },
+    "K0343 e1": {
+      "unscored": [
+        "off"
+      ]
+    },
+    "K0584 e1": {
+      "unscored": [
+        "close"
+      ],
+      "reason": "'close at hand' is the same idiom; left unscored rather than marked wrong"
+    },
+    "K0524 e1": {
+      "accept": [
+        "on"
+      ],
+      "reason": "'on and off' is the same idiom"
+    },
+    "K0431 e1": {
+      "accept": [
+        "in"
+      ]
+    },
+    "K0465 e1": {
+      "accept": [
+        "for"
+      ],
+      "unscored": [
+        "despite"
+      ]
+    },
+    "K0174 e1": {
+      "accept": [
+        "with"
+      ],
+      "unscored": [
+        "despite"
+      ]
+    },
+    "K0468 e1": {
+      "accept": [
+        "beyond"
+      ]
+    },
+    "K0478 e1": {
+      "accept": [
+        "in"
+      ]
+    },
+    "K0481 e1": {
+      "accept": [
+        "in"
+      ]
+    },
+    "K0493 e1": {
+      "unscored": [
+        "ahead of"
+      ]
+    },
+    "K0502 e1": {
+      "accept": [
+        "beyond"
+      ]
+    },
+    "K0516 e1": {
+      "accept": [
+        "on"
+      ]
+    },
+    "K0517 e1": {
+      "unscored": [
+        "on"
+      ]
+    },
+    "K0534 e1": {
+      "accept": [
+        "of"
+      ]
+    },
+    "K0539 e1": {
+      "accept": [
+        "into"
+      ]
+    },
+    "K0360 e1": {
+      "unscored": [
+        "off"
+      ]
+    },
+    "K0393 e1": {
+      "accept": [
+        "at"
+      ]
+    },
+    "K0235 e1": {
+      "unscored": [
+        "out of"
+      ]
+    },
+    "K0406 e1": {
+      "unscored": [
+        "beyond"
+      ]
+    },
+    "K0509 e1": {
+      "unscored": [
+        "through"
+      ]
+    },
+    "C0213 e1": {
+      "accept": [
+        "of"
+      ],
+      "unscored": [
+        "as to"
+      ],
+      "reason": "'as to' is two words and cannot fill a one-word blank (2026-11-19): left unscored"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "//": "Manual review of generated multiple-choice blanks (2026-10-30): prepositions that are also acceptable English in the item's sentence. Each word is added to the blank's near misses, so it is never offered as a wrong option and a typed answer using it is left unscored instead of marked wrong. The import fails if an entry is missing or a word is already an accepted answer.",
+  "items": {
+    "A-0180": { "add": ["with"], "reason": "suffer with asthma is acceptable, especially in BrE" },
+    "B-0045": { "add": ["at"], "reason": "disappointed at the results is standard" },
+    "B-0117": { "add": ["at", "by"], "reason": "pleased at / pleased by the results are both standard" },
+    "C-0054": { "add": ["for", "from"], "reason": "consequences for/from climate change are grammatical (different focus)" },
+    "C-0063": { "add": ["from"], "reason": "the danger from fire is standard" },
+    "C-0081": { "add": ["about"], "reason": "enthusiasm about teaching is standard" },
+    "C-0153": { "add": ["from"], "reason": "the risk from infection is used" },
+    "C-0180": { "add": ["of"], "reason": "a witness of the crime is acceptable" },
+    "F-0028": { "add": ["to"], "reason": "draw comparisons to her earlier work is common" },
+    "F-0042": { "add": ["in"], "reason": "have a look in your notes is grammatical (look inside)" },
+    "F-0067": { "add": ["about"], "reason": "make arrangements about the trip is grammatical" },
+    "F-0085": { "add": ["for"], "reason": "raise awareness for a cause is common current usage" },
+    "K-0045": { "add": ["in"], "reason": "in behalf of is an older AmE variant" }
+  }
+}

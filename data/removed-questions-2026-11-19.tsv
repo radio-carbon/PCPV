@@ -1,0 +1,103 @@
+# Questions removed from data/psf-questions.tsv on 2026-11-19 (PCPV_DATABASE migration).
+# Columns: ID, sentence, cue (may be empty), reason
+P0001	Between you and [!me], I do not think the plan will work.	Supply the correct form of the pronoun 'I'.	not a preposition test (answer is not a preposition)
+P0001	The headmaster sent for Arun and [!me].	Supply the correct form of the pronoun 'I'.	not a preposition test (answer is not a preposition)
+P0002	He is so proud that he thinks only of [!himself].	Supply the pronoun that refers back to the subject.	not a preposition test (answer is not a preposition)
+P0003	The traveller looked around [!him] but saw no one.	Supply the pronoun that refers back to the subject (not a reflexive).	not a preposition test (answer is not a preposition)
+P0003	She closed the door behind [!her] and locked it.	Supply the pronoun that refers back to the subject (not a reflexive).	not a preposition test (answer is not a preposition)
+P0014	She insisted [Ø] that she had already paid the bill.	no preposition required in this sentence
+P0014	We are all aware [Ø] that the task is a difficult one.	no preposition required in this sentence
+L0036	We requested [Ø] an extension of time.	no preposition required in this sentence
+L0038	He told [Ø] me the whole story on the way home.	no preposition required in this sentence
+K0548	Like any business, ours has had its [!ups] and downs.	not a preposition test (answer is not a preposition)
+K0548	The old couple faced the ups and [!downs] of life together.	not a preposition test (answer is not a preposition)
+J0003	I met her two years [!ago], and we have been friends ever since.	not a preposition test (answer is not a preposition)
+J0008	It is getting late; I must go [Ø] home now.	no preposition required in this sentence
+J0010	The competition is open to children [!aged] ten to fourteen.	not a preposition test (answer is not a preposition)
+J0043	Sri Lanka lies [Ø~to the] south of India.	no preposition required in this sentence
+J0069	All members are requested to attend [Ø] the meeting.	= be present at	no preposition required in this sentence
+N0029	The old man has trouble [in|Ø] climbing the stairs.	no preposition required in this sentence
+N0029	The children were busy [Ø] decorating the hall.	no preposition required in this sentence
+T0027	She told [Ø] her mother that she was hungry.	Rewrite in indirect speech: She said to her mother, 'I am hungry.'	no preposition required in this sentence
+T0027	The teacher told [Ø] the boys that the earth is round.	Rewrite in indirect speech: The teacher said to the boys, 'The earth is round.'	no preposition required in this sentence
+T0033	It is no use [Ø] waiting for him any longer.	no preposition required in this sentence
+A0011	The two brothers agreed [Ø] that the house should be sold.	no preposition required in this sentence
+A0011	Everyone agrees [Ø] that the plan is too costly.	no preposition required in this sentence
+A0117	The doctor insisted [Ø] that the patient should rest for a week.	no preposition required in this sentence
+A0117	He still insists [Ø] that he saw a ghost.	no preposition required in this sentence
+C0039	I never had a chance [Ø] to thank him for his help.	no preposition required in this sentence
+C0039	The trip gave the children a chance [Ø] to see the sea.	no preposition required in this sentence
+L0007	As the ship approached [Ø] the harbour, the passengers cheered.	no preposition required in this sentence
+L0007	A stranger approached [Ø] me and asked the way to the station.	no preposition required in this sentence
+L0013	The committee discussed [Ø] the problem for two hours.	no preposition required in this sentence
+L0013	We must discuss [Ø] the matter with your parents.	no preposition required in this sentence
+L0015	Everyone stood up when the judge entered [Ø] the court.	no preposition required in this sentence
+L0015	The thieves entered [Ø] the house through the back door.	no preposition required in this sentence
+L0028	The speaker did not mention [Ø] the cost of the scheme.	no preposition required in this sentence
+L0028	She mentioned [Ø] your name in her letter.	no preposition required in this sentence
+L0034	We reached [Ø] the village just before dark.	no preposition required in this sentence
+L0034	The climbers reached [Ø] the summit at noon.	no preposition required in this sentence
+L0037	The boy closely resembles [Ø] his grandfather.	no preposition required in this sentence
+L0037	The shape of the island resembles [Ø] a pear.	no preposition required in this sentence
+L0044	The prince married [Ø] the woodcutter's daughter.	no preposition required in this sentence
+L0044	She is going to marry [Ø] a doctor from Pune.	no preposition required in this sentence
+L0045	All members must attend [Ø] the annual meeting.	no preposition required in this sentence
+L0045	How many pupils attended [Ø] the lecture?	no preposition required in this sentence
+L0046	The prisoners are awaiting [Ø] their trial.	no preposition required in this sentence
+L0046	We anxiously await [Ø] your reply.	no preposition required in this sentence
+L0047	Can you describe [Ø] the man who took your bag?	no preposition required in this sentence
+L0047	The traveller described [Ø] the city in great detail.	no preposition required in this sentence
+L0048	The teacher explained [Ø] the rule twice.	no preposition required in this sentence
+L0048	The speaker emphasised [Ø] the importance of clean water.	no preposition required in this sentence
+L0049	We ordered [Ø] two plates of rice and a bowl of dal.	no preposition required in this sentence
+L0049	The school has ordered [Ø] new desks for the classrooms.	no preposition required in this sentence
+L0050	The workers demanded [Ø] higher wages.	no preposition required in this sentence
+L0050	The customer demanded [Ø] his money back.	no preposition required in this sentence
+L0051	The police are investigating [Ø] the robbery.	no preposition required in this sentence
+L0051	The committee will consider [Ø] your request next week.	no preposition required in this sentence
+L0052	The house comprises [Ø] six rooms and a kitchen.	no preposition required in this sentence
+L0052	The team comprises [Ø] eleven players and two reserves.	no preposition required in this sentence
+L0053	The plan lacks [Ø] detail.	no preposition required in this sentence
+L0053	The young player does not lack [Ø] courage.	no preposition required in this sentence
+L0054	My brother has joined [Ø] the navy.	no preposition required in this sentence
+L0054	Twenty new members joined [Ø] the club this year.	no preposition required in this sentence
+L0055	Children must obey [Ø] their parents.	no preposition required in this sentence
+L0055	Please inform [Ø] the office if you change your address.	no preposition required in this sentence
+L0057	Please contact [Ø] me if you need any help.	no preposition required in this sentence
+L0057	I shall telephone [Ø] you as soon as I arrive.	no preposition required in this sentence
+L0058	A small boy accompanied [Ø] the old man to the market.	no preposition required in this sentence
+L0058	Follow [Ø] me; I know the way.	no preposition required in this sentence
+L0059	The two leaders signed [Ø] the treaty in Delhi.	no preposition required in this sentence
+L0059	The children crossed [Ø] the road carefully.	no preposition required in this sentence
+L0060	Everyone in the village admires [Ø] the old doctor.	no preposition required in this sentence
+L0060	The poor man was so honest that even his enemies respected [Ø] him.	no preposition required in this sentence
+L0062	It was midnight when we got [Ø] home.	no preposition required in this sentence
+L0062	After the match, the players went [Ø] home.	no preposition required in this sentence
+L0063	Her brother has gone [Ø] abroad to study.	no preposition required in this sentence
+L0063	The children ran [Ø] upstairs to their room.	no preposition required in this sentence
+L0064	We visited Shimla [Ø] last summer.	no preposition required in this sentence
+L0064	I shall see you again [Ø] next week.	no preposition required in this sentence
+L0065	The results will be announced [Ø] tomorrow.	no preposition required in this sentence
+L0065	I met your brother in the market [Ø] yesterday.	no preposition required in this sentence
+L0066	It rained [Ø] all day without stopping.	no preposition required in this sentence
+L0066	The baby cried [Ø] all night.	no preposition required in this sentence
+L0067	[Ø|At] what time does the train leave?	no preposition required in this sentence
+L0067	[Ø|At] what time did you get home last night?	no preposition required in this sentence
+L0068	The patient returned [Ø] to the hospital for a check-up.	no preposition required in this sentence
+L0068	Please do not repeat [Ø] this to anyone.	no preposition required in this sentence
+L0070	Raise [Ø] your hand if you know the answer.	no preposition required in this sentence
+L0070	The sun rises [Ø] in the east.	no preposition required in this sentence
+L0071	Despite [Ø] his age, he walks five miles a day.	no preposition required in this sentence
+L0072	The children were waiting outside [Ø] the gate.	no preposition required in this sentence
+L0072	There is a bank opposite [Ø] the hotel.	no preposition required in this sentence
+L0073	The school was built fifty years [!ago].	not a preposition test (answer is not a preposition)
+L0073	My grandfather died three years [!ago].	not a preposition test (answer is not a preposition)
+L0074	I consider [Ø] him the best player in the team.	no preposition required in this sentence
+L0074	Everyone considered [Ø] the plan a failure.	no preposition required in this sentence
+L0075	The class elected [Ø] her monitor.	no preposition required in this sentence
+L0075	They named [Ø] the baby Arjun.	no preposition required in this sentence
+L0078	The farmer sold a dozen [Ø] eggs at the market.	no preposition required in this sentence
+L0080	This old painting is worth [Ø] a fortune.	no preposition required in this sentence
+L0080	The book is worth [Ø] reading.	no preposition required in this sentence
+J0003	When we met, he told me that he had left school two years [before~ago~earlier].		'before' and 'ago' are adverbs here: no preposition is tested
+D0251	Drivers on the side road must give [way] to traffic on the main road.		'way' is a noun: replaced by a blank on 'to' (give way to)

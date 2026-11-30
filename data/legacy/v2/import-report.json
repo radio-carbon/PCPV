@@ -1,0 +1,1492 @@
+{
+  "dataVersion": "2.0.0+07be7c28",
+  "workbook": "PCPV_ICSE_FILTERED_DATABASE.xlsx",
+  "sheetRows": {
+    "ACTIVE_DATABASE": 904,
+    "EXCLUDED_ENTRIES": 434,
+    "REVIEW_REQUIRED": 36,
+    "CLASSIFICATION_AUDIT": 1375,
+    "STATISTICS": 99
+  },
+  "workbookStatistics": {
+    "Total original entries (12 source section sheets)": 1375,
+    "Classified RETAIN_PREPOSITION": 729,
+    "Classified RETAIN_PREPOSITIONAL_COLLOCATION": 56,
+    "Classified RETAIN_PREPOSITIONAL_VERB": 53,
+    "Classified RETAIN_PHRASAL_PREPOSITIONAL_VERB": 67,
+    "Total retained (all RETAIN_ statuses)": 905,
+    "of which merged into another active entry (duplicate)": 1,
+    "Active database rows (retained minus merged)": 904,
+    "Total excluded (EXCLUDE_NO_PREPOSITION)": 434,
+    "Rows on EXCLUDED_ENTRIES sheet": 434,
+    "Total requiring review (REVIEW_REQUIRED)": 36,
+    "Rows on REVIEW_REQUIRED sheet": 36,
+    "Retention rate (active rows / original entries)": 0.657454545454545,
+    "Preposition": 729,
+    "Collocation": 56,
+    "Phrasal Verb": 119,
+    "Total": 904,
+    "Adjective + preposition": 168,
+    "Common error / confusable (preposition)": 8,
+    "Complex preposition / fixed prepositional phrase": 20,
+    "Fixed prepositional expression": 36,
+    "Fixed prepositional phrase": 1,
+    "Noun + preposition": 179,
+    "Phrasal-prepositional verb": 66,
+    "Preposition contrast": 61,
+    "Prepositional verb": 53,
+    "Verb + noun + preposition": 28,
+    "Verb + noun/adjective + preposition": 7,
+    "Verb + preposition": 277,
+    "Easy": 149,
+    "Intermediate": 518,
+    "Advanced": 237,
+    "ICSE syllabus relevance (topic-level: prepositions)": 739,
+    "ICSE exam relevance (topic-level: phrasal/prepositional verbs)": 94,
+    "General English usage": 35,
+    "Supplementary material": 36,
+    "Verified": 849,
+    "Requires Review": 55,
+    "Exact duplicates detected": 0,
+    "Formatting duplicates detected": 0,
+    "Records merged as true duplicates": 1,
+    "Probable-duplicate pairs reviewed and kept separate": 20,
+    "Source records involved in any probable duplicate": 39,
+    "Grammatical-variant pairs (not duplicates)": 21,
+    "Same-expression / different-meaning groups": 55,
+    "Source records with incomplete core information": 0,
+    "Source records with ≥1 optional field blank (—)": 1302,
+    "Source records with every field populated": 73,
+    "Active records passing all validation checks": 895,
+    "Active records failing ≥1 validation check": 9,
+    "of which: example does not show the preposition (V9)": 6,
+    "of which: open QA flag on source content (V11)": 9,
+    "Active rows with an empty Expression, Category, Preposition, Meaning or Example 1": 0
+  },
+  "activeRows": 904,
+  "entries": 904,
+  "quizzable": 895,
+  "held": [
+    {
+      "id": "A-0107",
+      "workbookId": "PCPV-A0107",
+      "term": "graduate from sth (in sth)",
+      "reason": "Common-error field reads 'graduate university (BrE)'; the BrE label appears misattributed (the source's own Alternative field gives the 'from'-less use as AmE informal: 'graduate high school'). Check before teaching."
+    },
+    {
+      "id": "A-0128",
+      "workbookId": "PCPV-A0128",
+      "term": "lend sth to sb / lend sb sth",
+      "reason": "Example uses the double-object variant ('lend me £10'); 'lend sth to sb' is not illustrated."
+    },
+    {
+      "id": "B-0034",
+      "workbookId": "PCPV-B0034",
+      "term": "connected with/to sth",
+      "reason": "Example sentence ('the two crimes are connected') does not show the preposition; the pattern 'connected with/to' is not illustrated."
+    },
+    {
+      "id": "B-0126",
+      "workbookId": "PCPV-B0126",
+      "term": "related to sb/sth",
+      "reason": "Example 1 ('Stress-related illnesses') is a compound adjective with no preposition; only Example 2 illustrates 'related to'."
+    },
+    {
+      "id": "F-0058",
+      "workbookId": "PCPV-F0058",
+      "term": "make a difference (to sth)",
+      "reason": "Example ('made a real difference') does not show the 'to' complement."
+    },
+    {
+      "id": "F-0077",
+      "workbookId": "PCPV-F0077",
+      "term": "pay sb a visit / pay a visit to sb",
+      "reason": "Example uses the double-object variant ('paid my aunt a visit'); the 'to' variant is not illustrated."
+    },
+    {
+      "id": "F-0095",
+      "workbookId": "PCPV-F0095",
+      "term": "set an example (to/for sb)",
+      "reason": "Example ('set a good example') does not show the 'to/for' complement."
+    },
+    {
+      "id": "K-0054",
+      "workbookId": "PCPV-K0054",
+      "term": "out of the question vs out of question",
+      "reason": "Source states 'out of question' (no article) = 'certain'. This sense is archaic/rare; most current learner's dictionaries treat 'out of question' as non-standard. Verify before teaching the contrast."
+    },
+    {
+      "id": "L-0026",
+      "workbookId": "PCPV-L0026",
+      "term": "listen to (deliberate) vs hear (perceive)",
+      "reason": "Example ('I heard a noise, so I listened carefully.') uses intransitive 'listened' with no object, so 'listen to' + object is not illustrated."
+    }
+  ],
+  "retiredByDisposition": {
+    "review": 36,
+    "excluded": 434,
+    "merged": 1,
+    "not-in-workbook": 9
+  },
+  "curatedItems": 94,
+  "curatedKept": 75,
+  "curatedDropped": [
+    {
+      "id": "Q-036",
+      "entryId": "P-0001",
+      "reason": "tests P-0001, a core entry created from the bank that is not in the filtered database"
+    },
+    {
+      "id": "Q-060",
+      "entryId": "D-0020",
+      "reason": "tests D-0020 (call sth off), excluded in the filtered database"
+    },
+    {
+      "id": "Q-063",
+      "entryId": "D-0012",
+      "reason": "tests D-0012 (break out), excluded in the filtered database"
+    },
+    {
+      "id": "Q-066",
+      "entryId": "D-0156",
+      "reason": "tests D-0156 (turn out (prove/result)), excluded in the filtered database"
+    },
+    {
+      "id": "Q-067",
+      "entryId": "D-0017",
+      "reason": "tests D-0017 (bring sb up (raise)), excluded in the filtered database"
+    },
+    {
+      "id": "Q-069",
+      "entryId": "D-0046",
+      "reason": "tests D-0046 (fall through), excluded in the filtered database"
+    },
+    {
+      "id": "Q-071",
+      "entryId": "P-0002",
+      "reason": "tests P-0002, a core entry created from the bank that is not in the filtered database"
+    },
+    {
+      "id": "Q-072",
+      "entryId": "P-0003",
+      "reason": "tests P-0003, a core entry created from the bank that is not in the filtered database"
+    },
+    {
+      "id": "Q-074",
+      "entryId": "D-0110",
+      "reason": "tests D-0110 (put sth forward), excluded in the filtered database"
+    },
+    {
+      "id": "Q-075",
+      "entryId": "L-0013",
+      "reason": "tests L-0013 (discuss sth (no preposition)), review in the filtered database"
+    },
+    {
+      "id": "Q-076",
+      "entryId": "L-0015",
+      "reason": "tests L-0015 (enter a place (no preposition)), review in the filtered database"
+    },
+    {
+      "id": "Q-077",
+      "entryId": "L-0034",
+      "reason": "tests L-0034 (reach a place (no preposition)), review in the filtered database"
+    },
+    {
+      "id": "Q-078",
+      "entryId": "P-0004",
+      "reason": "tests P-0004, a core entry created from the bank that is not in the filtered database"
+    },
+    {
+      "id": "Q-079",
+      "entryId": "P-0005",
+      "reason": "tests P-0005, a core entry created from the bank that is not in the filtered database"
+    },
+    {
+      "id": "Q-080",
+      "entryId": "P-0006",
+      "reason": "tests P-0006, a core entry created from the bank that is not in the filtered database"
+    },
+    {
+      "id": "Q-082",
+      "entryId": "P-0007",
+      "reason": "tests P-0007, a core entry created from the bank that is not in the filtered database"
+    },
+    {
+      "id": "Q-083",
+      "entryId": "P-0008",
+      "reason": "tests P-0008, a core entry created from the bank that is not in the filtered database"
+    },
+    {
+      "id": "Q-085",
+      "entryId": "P-0009",
+      "reason": "tests P-0009, a core entry created from the bank that is not in the filtered database"
+    },
+    {
+      "id": "Q-088",
+      "entryId": "D-0112",
+      "reason": "tests D-0112 (put sth off (postpone)), excluded in the filtered database"
+    }
+  ],
+  "probableDuplicates": [
+    {
+      "key": "adapt",
+      "ids": [
+        "A-0004",
+        "A-0005"
+      ]
+    },
+    {
+      "key": "agree",
+      "ids": [
+        "A-0009",
+        "A-0010",
+        "A-0012",
+        "A-0013"
+      ]
+    },
+    {
+      "key": "apply",
+      "ids": [
+        "A-0018",
+        "A-0020"
+      ]
+    },
+    {
+      "key": "ask",
+      "ids": [
+        "A-0028",
+        "A-0029"
+      ]
+    },
+    {
+      "key": "benefit",
+      "ids": [
+        "A-0035",
+        "C-0031"
+      ]
+    },
+    {
+      "key": "blame",
+      "ids": [
+        "A-0036",
+        "A-0037"
+      ]
+    },
+    {
+      "key": "care",
+      "ids": [
+        "A-0040",
+        "A-0041"
+      ]
+    },
+    {
+      "key": "charge",
+      "ids": [
+        "A-0043",
+        "A-0044",
+        "K-0023"
+      ]
+    },
+    {
+      "key": "comment",
+      "ids": [
+        "A-0050",
+        "C-0046"
+      ]
+    },
+    {
+      "key": "compare",
+      "ids": [
+        "A-0052",
+        "A-0053"
+      ]
+    },
+    {
+      "key": "compete",
+      "ids": [
+        "A-0055",
+        "A-0056"
+      ]
+    },
+    {
+      "key": "complain",
+      "ids": [
+        "A-0058",
+        "A-0059"
+      ]
+    },
+    {
+      "key": "consist",
+      "ids": [
+        "A-0067",
+        "A-0068"
+      ]
+    },
+    {
+      "key": "correspond",
+      "ids": [
+        "A-0075",
+        "A-0076"
+      ]
+    },
+    {
+      "key": "cure",
+      "ids": [
+        "A-0077",
+        "C-0061"
+      ]
+    },
+    {
+      "key": "differ",
+      "ids": [
+        "A-0085",
+        "A-0086"
+      ]
+    },
+    {
+      "key": "excuse",
+      "ids": [
+        "A-0101",
+        "C-0086"
+      ]
+    },
+    {
+      "key": "against fight",
+      "ids": [
+        "A-0104",
+        "C-0094"
+      ]
+    },
+    {
+      "key": "hear",
+      "ids": [
+        "A-0108",
+        "A-0109"
+      ]
+    },
+    {
+      "key": "hope",
+      "ids": [
+        "A-0112",
+        "C-0098"
+      ]
+    },
+    {
+      "key": "interfere",
+      "ids": [
+        "A-0119",
+        "A-0120"
+      ]
+    },
+    {
+      "key": "keep",
+      "ids": [
+        "A-0125",
+        "E-0063",
+        "E-0064"
+      ]
+    },
+    {
+      "key": "lead",
+      "ids": [
+        "A-0127",
+        "E-0065"
+      ]
+    },
+    {
+      "key": "provide",
+      "ids": [
+        "A-0145",
+        "A-0146"
+      ]
+    },
+    {
+      "key": "qualify",
+      "ids": [
+        "A-0148",
+        "A-0149"
+      ]
+    },
+    {
+      "key": "remind",
+      "ids": [
+        "A-0156",
+        "A-0157"
+      ]
+    },
+    {
+      "key": "reply",
+      "ids": [
+        "A-0158",
+        "C-0143"
+      ]
+    },
+    {
+      "key": "result",
+      "ids": [
+        "A-0162",
+        "A-0163",
+        "C-0151"
+      ]
+    },
+    {
+      "key": "search",
+      "ids": [
+        "A-0166",
+        "C-0156"
+      ]
+    },
+    {
+      "key": "substitute",
+      "ids": [
+        "A-0178",
+        "C-0161"
+      ]
+    },
+    {
+      "key": "supply",
+      "ids": [
+        "A-0181",
+        "C-0163"
+      ]
+    },
+    {
+      "key": "think",
+      "ids": [
+        "A-0186",
+        "A-0187"
+      ]
+    },
+    {
+      "key": "trust",
+      "ids": [
+        "A-0190",
+        "C-0174"
+      ]
+    },
+    {
+      "key": "wait",
+      "ids": [
+        "A-0193",
+        "E-0108"
+      ]
+    },
+    {
+      "key": "free",
+      "ids": [
+        "A-0229",
+        "B-0064"
+      ]
+    },
+    {
+      "key": "limit",
+      "ids": [
+        "A-0247",
+        "C-0114"
+      ]
+    },
+    {
+      "key": "live",
+      "ids": [
+        "A-0248",
+        "E-0066"
+      ]
+    },
+    {
+      "key": "subject",
+      "ids": [
+        "A-0270",
+        "B-0149"
+      ]
+    },
+    {
+      "key": "angry",
+      "ids": [
+        "B-0007",
+        "B-0008"
+      ]
+    },
+    {
+      "key": "anxious",
+      "ids": [
+        "B-0010",
+        "B-0011"
+      ]
+    },
+    {
+      "key": "bad",
+      "ids": [
+        "B-0018",
+        "B-0019"
+      ]
+    },
+    {
+      "key": "concerned",
+      "ids": [
+        "B-0030",
+        "B-0031"
+      ]
+    },
+    {
+      "key": "confident",
+      "ids": [
+        "B-0032",
+        "B-0033"
+      ]
+    },
+    {
+      "key": "engaged",
+      "ids": [
+        "B-0049",
+        "B-0050"
+      ]
+    },
+    {
+      "key": "familiar",
+      "ids": [
+        "B-0059",
+        "B-0060"
+      ]
+    },
+    {
+      "key": "good",
+      "ids": [
+        "B-0070",
+        "B-0071",
+        "B-0072",
+        "B-0073",
+        "K-0015"
+      ]
+    },
+    {
+      "key": "guilty",
+      "ids": [
+        "B-0075",
+        "B-0076"
+      ]
+    },
+    {
+      "key": "happy",
+      "ids": [
+        "B-0077",
+        "B-0078"
+      ]
+    },
+    {
+      "key": "kind",
+      "ids": [
+        "B-0096",
+        "B-0097"
+      ]
+    },
+    {
+      "key": "known",
+      "ids": [
+        "B-0098",
+        "B-0099"
+      ]
+    },
+    {
+      "key": "mad",
+      "ids": [
+        "B-0103",
+        "B-0104"
+      ]
+    },
+    {
+      "key": "responsible",
+      "ids": [
+        "B-0132",
+        "B-0133"
+      ]
+    },
+    {
+      "key": "tired",
+      "ids": [
+        "B-0157",
+        "B-0158"
+      ]
+    },
+    {
+      "key": "advance",
+      "ids": [
+        "C-0005",
+        "K-0022"
+      ]
+    },
+    {
+      "key": "cause",
+      "ids": [
+        "C-0037",
+        "C-0038"
+      ]
+    },
+    {
+      "key": "change",
+      "ids": [
+        "C-0041",
+        "C-0042"
+      ]
+    },
+    {
+      "key": "check",
+      "ids": [
+        "C-0043",
+        "E-0016"
+      ]
+    },
+    {
+      "key": "danger",
+      "ids": [
+        "C-0063",
+        "K-0025"
+      ]
+    },
+    {
+      "key": "increase",
+      "ids": [
+        "C-0102",
+        "C-0103"
+      ]
+    },
+    {
+      "key": "request",
+      "ids": [
+        "C-0145",
+        "L-0036"
+      ]
+    },
+    {
+      "key": "risk",
+      "ids": [
+        "C-0153",
+        "K-0006"
+      ]
+    },
+    {
+      "key": "way",
+      "ids": [
+        "C-0179",
+        "J-0054"
+      ]
+    },
+    {
+      "key": "get",
+      "ids": [
+        "D-0053",
+        "E-0039",
+        "E-0044"
+      ]
+    },
+    {
+      "key": "give",
+      "ids": [
+        "D-0058",
+        "E-0050"
+      ]
+    },
+    {
+      "key": "account",
+      "ids": [
+        "E-0001",
+        "E-0002",
+        "K-0043"
+      ]
+    },
+    {
+      "key": "catch",
+      "ids": [
+        "E-0013",
+        "E-0014"
+      ]
+    },
+    {
+      "key": "across come",
+      "ids": [
+        "E-0017",
+        "E-0018"
+      ]
+    },
+    {
+      "key": "come",
+      "ids": [
+        "E-0019",
+        "E-0021",
+        "E-0023"
+      ]
+    },
+    {
+      "key": "fall",
+      "ids": [
+        "E-0034",
+        "E-0035"
+      ]
+    },
+    {
+      "key": "get through",
+      "ids": [
+        "E-0048",
+        "E-0049"
+      ]
+    },
+    {
+      "key": "into",
+      "ids": [
+        "E-0054",
+        "J-0030"
+      ]
+    },
+    {
+      "key": "through",
+      "ids": [
+        "E-0056",
+        "E-0057"
+      ]
+    },
+    {
+      "key": "look",
+      "ids": [
+        "E-0068",
+        "E-0071",
+        "E-0073",
+        "E-0077"
+      ]
+    },
+    {
+      "key": "make",
+      "ids": [
+        "E-0078",
+        "E-0079"
+      ]
+    },
+    {
+      "key": "put",
+      "ids": [
+        "E-0086",
+        "E-0088"
+      ]
+    },
+    {
+      "key": "stand",
+      "ids": [
+        "E-0097",
+        "E-0098",
+        "E-0099"
+      ]
+    }
+  ],
+  "byTopic": {
+    "preposition": 729,
+    "phrasal-prepositional-verb": 66,
+    "prepositional-verb": 53,
+    "collocation": 56
+  },
+  "byCategory": {
+    "Verb + preposition": 277,
+    "Adjective + preposition": 168,
+    "Noun + preposition": 179,
+    "Phrasal-prepositional verb": 66,
+    "Prepositional verb": 53,
+    "Verb + noun + preposition": 35,
+    "Fixed prepositional expression": 37,
+    "Preposition contrast": 61,
+    "Complex preposition": 20,
+    "Common error / confusable": 8
+  },
+  "byDifficulty": {
+    "1": 149,
+    "2": 518,
+    "3": 237
+  },
+  "byRelevance": {
+    "icse-exam-pattern": 833,
+    "supplementary": 36,
+    "high-frequency": 35
+  },
+  "usageVaries": 47,
+  "withBlank": 843,
+  "withPlacement": 25,
+  "withWrongCollocation": 19,
+  "blankIssues": [
+    {
+      "id": "A-0202",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "A-0210",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "A-0228",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "A-0235",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "A-0128",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "A-0251",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "A-0148",
+      "issue": "pattern has no preposition slot (e.g. to-infinitive)"
+    },
+    {
+      "id": "B-0034",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "B-0044",
+      "issue": "pattern has no preposition slot (e.g. to-infinitive)"
+    },
+    {
+      "id": "B-0098",
+      "issue": "pattern has no preposition slot (e.g. to-infinitive)"
+    },
+    {
+      "id": "E-0011",
+      "issue": "particle not found after the verb in any example"
+    },
+    {
+      "id": "F-0058",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "F-0077",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "F-0095",
+      "issue": "no slot preposition found within five words after the headword"
+    },
+    {
+      "id": "J-0001",
+      "issue": "row contrasts several separate pairs; a blank could have more than one answer"
+    },
+    {
+      "id": "J-0005",
+      "issue": "no example contains exactly one member of the contrast set"
+    },
+    {
+      "id": "J-0007",
+      "issue": "usage varies: both members can be correct"
+    },
+    {
+      "id": "J-0008",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0009",
+      "issue": "usage varies: both members can be correct"
+    },
+    {
+      "id": "J-0010",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0013",
+      "issue": "row contrasts several separate pairs; a blank could have more than one answer"
+    },
+    {
+      "id": "J-0016",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0021",
+      "issue": "no example contains exactly one member of the contrast set"
+    },
+    {
+      "id": "J-0023",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0024",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0025",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0026",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0027",
+      "issue": "no example contains exactly one member of the contrast set"
+    },
+    {
+      "id": "J-0028",
+      "issue": "no example contains exactly one member of the contrast set"
+    },
+    {
+      "id": "J-0029",
+      "issue": "usage varies: both members can be correct"
+    },
+    {
+      "id": "J-0031",
+      "issue": "row contrasts several separate pairs; a blank could have more than one answer"
+    },
+    {
+      "id": "J-0033",
+      "issue": "usage varies: both members can be correct"
+    },
+    {
+      "id": "J-0035",
+      "issue": "row contrasts several separate pairs; a blank could have more than one answer"
+    },
+    {
+      "id": "J-0037",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0038",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0039",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0041",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0042",
+      "issue": "row contrasts several separate pairs; a blank could have more than one answer"
+    },
+    {
+      "id": "J-0043",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0044",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0045",
+      "issue": "row contrasts several separate pairs; a blank could have more than one answer"
+    },
+    {
+      "id": "J-0047",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0048",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0050",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0051",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0055",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0056",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0057",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "J-0059",
+      "issue": "usage varies: both members can be correct"
+    },
+    {
+      "id": "J-0060",
+      "issue": "contrast set is not a list of distinct single prepositions"
+    },
+    {
+      "id": "K-0010",
+      "issue": "expression not found verbatim in example"
+    },
+    {
+      "id": "K-0017",
+      "issue": "expression not found verbatim in example"
+    },
+    {
+      "id": "K-0049",
+      "issue": "expression not found verbatim in example"
+    },
+    {
+      "id": "L-0001",
+      "issue": "confusable row: practised through meaning and error items, not a blank"
+    },
+    {
+      "id": "L-0008",
+      "issue": "confusable row: practised through meaning and error items, not a blank"
+    },
+    {
+      "id": "L-0026",
+      "issue": "confusable row: practised through meaning and error items, not a blank"
+    },
+    {
+      "id": "L-0027",
+      "issue": "confusable row: practised through meaning and error items, not a blank"
+    },
+    {
+      "id": "L-0030",
+      "issue": "confusable row: practised through meaning and error items, not a blank"
+    },
+    {
+      "id": "L-0031",
+      "issue": "confusable row: practised through meaning and error items, not a blank"
+    },
+    {
+      "id": "L-0036",
+      "issue": "confusable row: practised through meaning and error items, not a blank"
+    },
+    {
+      "id": "L-0038",
+      "issue": "confusable row: practised through meaning and error items, not a blank"
+    }
+  ],
+  "reviewFlagged": [
+    {
+      "id": "A-0010",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0016",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0042",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0052",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0053",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0065",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0069",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0073",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0084",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0107",
+      "flags": [
+        "QA flag (workbook): Common-error field reads 'graduate university (BrE)'; the BrE label appears misattributed (the source's own Alternative field gives the 'from'-less use as AmE informal: 'graduate high school'). Check before teaching.",
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0115",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0128",
+      "flags": [
+        "QA flag (workbook): Example uses the double-object variant ('lend me £10'); 'lend sth to sb' is not illustrated."
+      ]
+    },
+    {
+      "id": "A-0136",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0144",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0178",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0196",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0202",
+      "flags": [
+        "headword not found in example (irregular form or variant)"
+      ]
+    },
+    {
+      "id": "A-0209",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0210",
+      "flags": [
+        "headword not found in example (irregular form or variant)"
+      ]
+    },
+    {
+      "id": "A-0224",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0228",
+      "flags": [
+        "headword not found in example (irregular form or variant)"
+      ]
+    },
+    {
+      "id": "A-0235",
+      "flags": [
+        "headword not found in example (irregular form or variant)"
+      ]
+    },
+    {
+      "id": "A-0244",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0249",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "A-0251",
+      "flags": [
+        "headword not found in example (irregular form or variant)"
+      ]
+    },
+    {
+      "id": "B-0008",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "B-0020",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "B-0034",
+      "flags": [
+        "QA flag (workbook): Example sentence ('the two crimes are connected') does not show the preposition; the pattern 'connected with/to' is not illustrated."
+      ]
+    },
+    {
+      "id": "B-0044",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "B-0055",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "B-0095",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "B-0126",
+      "flags": [
+        "QA flag (workbook): Example 1 ('Stress-related illnesses') is a compound adjective with no preposition; only Example 2 illustrates 'related to'."
+      ]
+    },
+    {
+      "id": "B-0159",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "C-0099",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "C-0117",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "C-0159",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "E-0038",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "E-0060",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "F-0058",
+      "flags": [
+        "QA flag (workbook): Example ('made a real difference') does not show the 'to' complement."
+      ]
+    },
+    {
+      "id": "F-0077",
+      "flags": [
+        "QA flag (workbook): Example uses the double-object variant ('paid my aunt a visit'); the 'to' variant is not illustrated."
+      ]
+    },
+    {
+      "id": "F-0095",
+      "flags": [
+        "QA flag (workbook): Example ('set a good example') does not show the 'to/for' complement."
+      ]
+    },
+    {
+      "id": "J-0001",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0007",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0009",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0016",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0029",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0031",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0033",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0039",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0041",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0050",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0051",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "J-0059",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "K-0007",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "K-0010",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "K-0016",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "K-0028",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "K-0054",
+      "flags": [
+        "QA flag (workbook): Source states 'out of question' (no article) = 'certain'. This sense is archaic/rare; most current learner's dictionaries treat 'out of question' as non-standard. Verify before teaching the contrast."
+      ]
+    },
+    {
+      "id": "K-0061",
+      "flags": [
+        "usage varies: read notes before treating as a rule",
+        "usage varies: read notes before treating as a rule"
+      ]
+    },
+    {
+      "id": "L-0026",
+      "flags": [
+        "QA flag (workbook): Example ('I heard a noise, so I listened carefully.') uses intransitive 'listened' with no object, so 'listen to' + object is not illustrated."
+      ]
+    }
+  ],
+  "curatedReviewLog": [
+    "Q9: also accepting \"by\" (by = beside is grammatical and natural)",
+    "Q13: also accepting \"on\" (climb on is standard English)",
+    "Q14: also accepting \"from\" (ran from the house is grammatical)",
+    "Q27: replaced option \"owing to\" with \"owing\" (owing to after be is accepted by many modern guides)",
+    "Q32: replaced option \"over\" with \"against\" (prefer X over Y is common)",
+    "Q34: also accepting \"to\" (workbook A-0031 attend to sb)",
+    "Q38: also accepting \"from\" (die from pneumonia is accepted)",
+    "Q39: also accepting \"of\" (die of wounds is idiomatic)",
+    "Q43: replaced option \"for\" with \"with\" (congratulate for is usage-varies)",
+    "Q46: replaced option \"than\" with \"of\" (different to/than are regional variants, not errors)",
+    "Q46: replaced option \"to\" with \"at\" (different to/than are regional variants, not errors)",
+    "Q48: replaced option \"at\" with \"to\" (angry at sb is valid)",
+    "Q51: replaced option \"for\" with \"at\" (anxious for sb = worried for them is valid)",
+    "Q54: replaced option \"of\" with \"at\" (control of is valid)",
+    "Q55: replaced option \"for\" with \"with\" (solution for is usage-varies)",
+    "Q61: replaced option \"through\" with \"up\" (get through a fever (= endure it) is plausible)",
+    "Q83: replaced option \"on behalf of\" with \"by means of\" (acting head on behalf of the principal is plausible)",
+    "Q90: also accepting \"from\" (differ from you is also standard)",
+    "Q91: replaced option \"to\" with \"of\" (compare to/against are both used)",
+    "Q91: replaced option \"against\" with \"from\" (compare to/against are both used)",
+    "Q93: replaced option \"by\" with \"on\" (absorbed by the novel is valid passive)"
+  ],
+  "workbookErrors": [],
+  "validation": [],
+  "passRate": 100
+}
